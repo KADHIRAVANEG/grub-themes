@@ -50,6 +50,11 @@ Each theme ships its original background image, bundled GRUB font, selection ass
 | 25 | `win95`       | Classic 1995 beveled desktop dialog & Start taskbar         | ✅ |
 | 26 | `cassette`    | 90s Walkman chrome cassette tape & printed SIDE A J-card    | ✅ |
 | 27 | `blueprint`   | Prussian blue CAD motherboard schematic & DWG title block   | ✅ |
+| 28 | `nothing`     | Matte OLED black, DotGothic heading & Glyph LED matrix      | ✅ |
+| 29 | `synth`       | Anodized hardware synth deck, encoders & recessed OLED menu | ✅ |
+| 30 | `amber`       | Vintage CRT amber phosphor mainframe & oscilloscope trace   | ✅ |
+| 31 | `kyoto`       | Warm washi paper, sumi-e bamboo scroll & vermilion seal     | ✅ |
+| 32 | `neobrutal`   | Thick black borders, pastel window stack & hard shadows     | ✅ |
 
 ✅ = fully working (GRUB2 standard vertical) | 🔧 = maintenance (horizontal dock / rEFInd companion)
 

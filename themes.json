@@ -20,7 +20,7 @@
     ],
     "menu": {
       "title": "01 / miku.boot",
-      "timeout": "auto · 5s",
+      "timeout": "auto \u00b7 5s",
       "entries": [
         "CachyOS Linux",
         "Advanced options",
@@ -35,7 +35,7 @@
   {
     "slug": "penguin",
     "title": "Penguin",
-    "tagline": "ASCII Tux terminal — classic GNU/Linux feel.",
+    "tagline": "ASCII Tux terminal \u2014 classic GNU/Linux feel.",
     "background": "./penguin/background.png",
     "palette": [
       "#101418",
@@ -86,7 +86,7 @@
       "gaming"
     ],
     "menu": {
-      "title": "▼ SELECT GAME ▼",
+      "title": "\u25bc SELECT GAME \u25bc",
       "timeout": "P1 PRESS START",
       "entries": [
         "CachyOS Linux",
@@ -120,7 +120,7 @@
       "maintenance"
     ],
     "menu": {
-      "title": "boot · nimbus",
+      "title": "boot \u00b7 nimbus",
       "timeout": "8s",
       "entries": [
         "NixOS",
@@ -145,7 +145,7 @@
       "#f0d2ff"
     ],
     "layout": "street",
-    "layoutLabel": "Right rail · neon",
+    "layoutLabel": "Right rail \u00b7 neon",
     "font": "Share Tech Mono",
     "tags": [
       "cyberpunk",
@@ -168,7 +168,7 @@
   {
     "slug": "gas_station",
     "title": "Gas Station",
-    "tagline": "Retro pump display — select your fuel and roll (companion rEFInd dock available).",
+    "tagline": "Retro pump display \u2014 select your fuel and roll (companion rEFInd dock available).",
     "background": "./gas_station/background_ui.png",
     "palette": [
       "#2a1408",
@@ -187,7 +187,7 @@
       "maintenance"
     ],
     "menu": {
-      "title": "PUMP 04 · SELECT FUEL",
+      "title": "PUMP 04 \u00b7 SELECT FUEL",
       "timeout": "auto in 7s",
       "entries": [
         "Arch",
@@ -203,7 +203,7 @@
   {
     "slug": "bmw",
     "title": "BMW",
-    "tagline": "Cinematic automotive HUD — telemetry strip with throttle bars.",
+    "tagline": "Cinematic automotive HUD \u2014 telemetry strip with throttle bars.",
     "background": "./bmw/background.jpg",
     "video": "./bmw/background.mp4.asset.json",
     "palette": [
@@ -222,7 +222,7 @@
     ],
     "menu": {
       "title": "M:// IGNITION SEQUENCE",
-      "timeout": "GEAR ▲ 04",
+      "timeout": "GEAR \u25b2 04",
       "entries": [
         "CachyOS Linux",
         "Advanced options",
@@ -256,14 +256,14 @@
       "maintenance"
     ],
     "menu": {
-      "title": "CELEBRATE  ·  DIVERSITY",
+      "title": "CELEBRATE  \u00b7  DIVERSITY",
       "timeout": "no rush",
       "entries": [
-        "TEQUILA — Arch",
-        "VODKA — Debian",
-        "WHISKEY — Fedora",
-        "RUM — Windows",
-        "GIN — UEFI"
+        "TEQUILA \u2014 Arch",
+        "VODKA \u2014 Debian",
+        "WHISKEY \u2014 Fedora",
+        "RUM \u2014 Windows",
+        "GIN \u2014 UEFI"
       ],
       "selected": 2
     },
@@ -296,10 +296,10 @@
       "title": "OMNITRIX // SELECT FORM",
       "timeout": "T-10s",
       "entries": [
-        "XLR8 · Arch",
-        "HEATBLAST · Fedora",
-        "DIAMONDHEAD · Win",
-        "GHOSTFREAK · BIOS"
+        "XLR8 \u00b7 Arch",
+        "HEATBLAST \u00b7 Fedora",
+        "DIAMONDHEAD \u00b7 Win",
+        "GHOSTFREAK \u00b7 BIOS"
       ],
       "selected": 0
     },
@@ -309,7 +309,7 @@
   {
     "slug": "noir",
     "title": "Noir",
-    "tagline": "Spider-Noir comic panel — halftone rain, hard-boiled menu.",
+    "tagline": "Spider-Noir comic panel \u2014 halftone rain, hard-boiled menu.",
     "background": "./noir/background.jpg",
     "palette": [
       "#000000",
@@ -327,7 +327,7 @@
       "editorial"
     ],
     "menu": {
-      "title": "CHAPTER I · THE BOOT",
+      "title": "CHAPTER I \u00b7 THE BOOT",
       "timeout": "MIDNIGHT 00:00",
       "entries": [
         "CachyOS Linux",
@@ -696,7 +696,7 @@
   {
     "slug": "wiz",
     "title": "Wiz",
-    "tagline": "Bright cloud canvas inspired by Wiz — cobalt selectors, pink-blue line art, and coffee-sipping wizard illustration.",
+    "tagline": "Bright cloud canvas inspired by Wiz \u2014 cobalt selectors, pink-blue line art, and coffee-sipping wizard illustration.",
     "background": "./wiz/background.png",
     "palette": [
       "#f7f9ff",
@@ -730,7 +730,7 @@
   {
     "slug": "epaper",
     "title": "E-Paper",
-    "tagline": "Pure #FFFFFF & #000000 reMarkable E-Ink sketchbook — hand-drawn architectural ink artwork, pen-tool rail, and crisp inverted selector.",
+    "tagline": "Pure #FFFFFF & #000000 reMarkable E-Ink sketchbook \u2014 hand-drawn architectural ink artwork, pen-tool rail, and crisp inverted selector.",
     "background": "./epaper/background.png",
     "palette": [
       "#ffffff",
@@ -800,7 +800,7 @@
   {
     "slug": "win95",
     "title": "Win95",
-    "tagline": "Classic 1995 beveled desktop dialog — #008080 teal desktop, sunken boot list, raised 3D buttons, and bottom Start taskbar.",
+    "tagline": "Classic 1995 beveled desktop dialog \u2014 #008080 teal desktop, sunken boot list, raised 3D buttons, and bottom Start taskbar.",
     "background": "./win95/background.png",
     "palette": [
       "#008080",
@@ -868,7 +868,7 @@
   {
     "slug": "blueprint",
     "title": "Blueprint",
-    "tagline": "Prussian blue CAD schematic — 1920x1080 dimension arrows, isometric motherboard wireframe, and DWG title block.",
+    "tagline": "Prussian blue CAD schematic \u2014 1920x1080 dimension arrows, isometric motherboard wireframe, and DWG title block.",
     "background": "./blueprint/background.png",
     "palette": [
       "#0b3d91",
@@ -892,6 +892,177 @@
       "entries": [
         "Arch Linux",
         "Ubuntu",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "status": "working"
+  },
+  {
+    "slug": "nothing",
+    "title": "Nothing",
+    "tagline": "OLED matte black Glyph console \u2014 dot-matrix heading, concentric LED rings, and red accent bar.",
+    "background": "./nothing/background.png",
+    "palette": [
+      "#09090b",
+      "#f4f4f5",
+      "#d71921",
+      "#27272e"
+    ],
+    "layout": "nothing",
+    "layoutLabel": "Glyph matrix",
+    "font": "Space Grotesk",
+    "tags": [
+      "nothing",
+      "dotmatrix",
+      "dark",
+      "minimal"
+    ],
+    "menu": {
+      "title": "NOTHING // GLYPH BOOT",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "status": "working"
+  },
+  {
+    "slug": "synth",
+    "title": "OP-Boot Synth",
+    "tagline": "Anodized aluminum hardware chassis \u2014 rotary encoders, tape reels, recessed OLED screen, and 16-step keys.",
+    "background": "./synth/background.png",
+    "palette": [
+      "#e3e1dc",
+      "#141518",
+      "#ff5500",
+      "#00a8e8"
+    ],
+    "layout": "synth",
+    "layoutLabel": "Hardware deck",
+    "font": "IBM Plex Mono",
+    "tags": [
+      "synth",
+      "hardware",
+      "light",
+      "industrial"
+    ],
+    "menu": {
+      "title": "OP-BOOT // FIELD-01",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "status": "working"
+  },
+  {
+    "slug": "amber",
+    "title": "Amber 3270",
+    "tagline": "Vintage P3 phosphor CRT mainframe \u2014 scanlines, double-line frame, oscilloscope trace, and inverted block.",
+    "background": "./amber/background.png",
+    "palette": [
+      "#0a0703",
+      "#ffb000",
+      "#cc8c00",
+      "#7a5200"
+    ],
+    "layout": "amber",
+    "layoutLabel": "CRT terminal",
+    "font": "Share Tech Mono",
+    "tags": [
+      "amber",
+      "crt",
+      "terminal",
+      "dark",
+      "retro"
+    ],
+    "menu": {
+      "title": "IBM-3270 // BOOT MONITOR",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "status": "working"
+  },
+  {
+    "slug": "kyoto",
+    "title": "Kyoto",
+    "tagline": "Washi paper editorial \u2014 sumi-e bamboo scroll, vertical kanji calligraphy, and vermilion hanko seal.",
+    "background": "./kyoto/background.png",
+    "palette": [
+      "#f2ece0",
+      "#171614",
+      "#c73a26",
+      "#c9c0ad"
+    ],
+    "layout": "kyoto",
+    "layoutLabel": "Sumi-e scroll",
+    "font": "Cinzel",
+    "tags": [
+      "kyoto",
+      "japanese",
+      "light",
+      "editorial"
+    ],
+    "menu": {
+      "title": "KYOTO // SYSTEM ENTRY",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "status": "working"
+  },
+  {
+    "slug": "neobrutal",
+    "title": "Neo-Brutal",
+    "tagline": "Stacked OS window aesthetic \u2014 thick black borders, electric yellow titlebar, mint selector, and hard shadows.",
+    "background": "./neobrutal/background.png",
+    "palette": [
+      "#fff9ec",
+      "#0a0a0a",
+      "#ffe14d",
+      "#3ce6b1"
+    ],
+    "layout": "neobrutal",
+    "layoutLabel": "Window stack",
+    "font": "Space Grotesk",
+    "tags": [
+      "neobrutal",
+      "brutalist",
+      "light",
+      "pastel"
+    ],
+    "menu": {
+      "title": "SYSTEM_BOOT.EXE",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Advanced options",
+        "Ubuntu 24.04 LTS",
         "Windows Boot Manager",
         "UEFI Firmware"
       ],

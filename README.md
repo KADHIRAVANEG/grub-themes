@@ -224,6 +224,36 @@ Each theme ships its original background image, bundled GRUB font, selection ass
       <sub>CAD motherboard schematic</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./docs/previews/nothing.jpg"><img src="./docs/previews/nothing.jpg" alt="nothing" width="280"/></a><br/>
+      <b>28 · <code>nothing</code></b><br/>
+      <sub>Matte OLED &amp; Glyph LED matrix</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/synth.jpg"><img src="./docs/previews/synth.jpg" alt="synth" width="280"/></a><br/>
+      <b>29 · <code>synth</code></b><br/>
+      <sub>Anodized hardware synth deck</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/amber.jpg"><img src="./docs/previews/amber.jpg" alt="amber" width="280"/></a><br/>
+      <b>30 · <code>amber</code></b><br/>
+      <sub>Vintage CRT amber phosphor</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./docs/previews/kyoto.jpg"><img src="./docs/previews/kyoto.jpg" alt="kyoto" width="280"/></a><br/>
+      <b>31 · <code>kyoto</code></b><br/>
+      <sub>Washi paper &amp; sumi-e scroll</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/neobrutal.jpg"><img src="./docs/previews/neobrutal.jpg" alt="neobrutal" width="280"/></a><br/>
+      <b>32 · <code>neobrutal</code></b><br/>
+      <sub>Pastel window stack &amp; hard shadows</sub>
+    </td>
+    <td width="33%"></td>
+  </tr>
 </table>
 
 ---

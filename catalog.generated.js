@@ -825,5 +825,145 @@ window.GRUB_THEME_CATALOG = [
     },
     "status": "working",
     "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#0E131B\"\n\n+ boot_menu {\n  left = 6%\n  top = 32%\n  width = 43%\n  height = 46%\n  item_font = \"IBM Plex Mono Regular 20\"\n  item_color = \"#D8E0EC\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 60\n  item_padding = 8\n  item_spacing = 12\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 6%\n  top = 82%\n  width = 43%\n  height = 8\n  fg_color = \"#A855F7\"\n  bg_color = \"#1B2331\"\n  border_color = \"#2E3A4E\"\n  text_color = \"#D8E0EC\"\n  text = \"\"\n  font = \"IBM Plex Mono Regular 16\"\n}\n"
+  },
+  {
+    "slug": "win95",
+    "title": "Win95",
+    "tagline": "Classic 1995 beveled desktop dialog — #008080 teal desktop, sunken boot list, raised 3D buttons, and bottom Start taskbar.",
+    "background": "./win95/background.png",
+    "palette": [
+      "#008080",
+      "#c0c0c0",
+      "#000080",
+      "#ffffff"
+    ],
+    "layout": "win95",
+    "layoutLabel": "95 Desktop Dialog",
+    "font": "Liberation Sans",
+    "tags": [
+      "win95",
+      "retro",
+      "desktop",
+      "bevel",
+      "teal"
+    ],
+    "menu": {
+      "title": "Boot Manager.exe",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Ubuntu",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "status": "working",
+    "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#008080\"\n\n+ boot_menu {\n  left = 27%\n  top = 27%\n  width = 46%\n  height = 38%\n  item_font = \"Liberation Sans Regular 20\"\n  item_color = \"#000000\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 50\n  item_padding = 10\n  item_spacing = 6\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 33%\n  top = 70%\n  width = 24%\n  height = 20\n  fg_color = \"#000080\"\n  bg_color = \"#FFFFFF\"\n  border_color = \"#808080\"\n  text_color = \"#000000\"\n  text = \"\"\n  font = \"Liberation Sans Regular 16\"\n}\n"
+  },
+  {
+    "slug": "cassette",
+    "title": "Cassette",
+    "tagline": "90s Walkman chrome cassette tape over brushed aluminum deck with a printed SIDE A J-card tracklist.",
+    "background": "./cassette/background.png",
+    "palette": [
+      "#2c2e32",
+      "#f6f1e2",
+      "#c83a22",
+      "#141414"
+    ],
+    "layout": "cassette",
+    "layoutLabel": "Cassette J-Card",
+    "font": "DejaVu Sans Mono",
+    "tags": [
+      "cassette",
+      "retro",
+      "analog",
+      "audio",
+      "tape"
+    ],
+    "menu": {
+      "title": "SIDE A // BOOT TRACKLIST",
+      "timeout": "15s",
+      "entries": [
+        "01  Arch Linux",
+        "02  Ubuntu",
+        "03  Windows Boot Manager",
+        "04  UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "status": "working",
+    "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#2C2E32\"\n\n+ boot_menu {\n  left = 24%\n  top = 59%\n  width = 52%\n  height = 31%\n  item_font = \"DejaVu Sans Mono Regular 20\"\n  item_color = \"#141414\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 54\n  item_padding = 12\n  item_spacing = 8\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 24%\n  top = 92%\n  width = 52%\n  height = 8\n  fg_color = \"#C83A22\"\n  bg_color = \"#DED8C6\"\n  border_color = \"#141414\"\n  text_color = \"#141414\"\n  text = \"\"\n  font = \"DejaVu Sans Mono Regular 16\"\n}\n"
+  },
+  {
+    "slug": "blueprint",
+    "title": "Blueprint",
+    "tagline": "Prussian blue CAD schematic — 1920x1080 dimension arrows, isometric motherboard wireframe, and DWG title block.",
+    "background": "./blueprint/background.png",
+    "palette": [
+      "#0b3d91",
+      "#e8f2ff",
+      "#1652b2",
+      "#ffffff"
+    ],
+    "layout": "blueprint",
+    "layoutLabel": "CAD Schematic",
+    "font": "DejaVu Sans Mono",
+    "tags": [
+      "blueprint",
+      "cad",
+      "engineering",
+      "technical",
+      "blue"
+    ],
+    "menu": {
+      "title": "GRUB2 BOOT MENU",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Ubuntu",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "status": "working",
+    "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#0B3D91\"\n\n+ boot_menu {\n  left = 54%\n  top = 24%\n  width = 39%\n  height = 25%\n  item_font = \"DejaVu Sans Mono Regular 20\"\n  item_color = \"#D4E4FF\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 48\n  item_padding = 12\n  item_spacing = 6\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 54%\n  top = 51%\n  width = 39%\n  height = 8\n  fg_color = \"#FFFFFF\"\n  bg_color = \"#0B3D91\"\n  border_color = \"#E8F2FF\"\n  text_color = \"#FFFFFF\"\n  text = \"\"\n  font = \"DejaVu Sans Mono Regular 16\"\n}\n"
+  },
+  {
+    "slug": "lcars",
+    "title": "LCARS",
+    "tagline": "Starfleet LCARS command console — pure black canvas, swept tangerine & lilac elbow brackets, and pill selectors.",
+    "background": "./lcars/background.png",
+    "palette": [
+      "#000000",
+      "#ff9900",
+      "#cc99cc",
+      "#99ccff"
+    ],
+    "layout": "lcars",
+    "layoutLabel": "LCARS Console",
+    "font": "DejaVu Sans Condensed",
+    "tags": [
+      "lcars",
+      "scifi",
+      "starfleet",
+      "dark",
+      "console"
+    ],
+    "menu": {
+      "title": "LCARS BOOT CONSOLE // GRUB2",
+      "timeout": "15s",
+      "entries": [
+        "ARCH LINUX",
+        "UBUNTU",
+        "WINDOWS BOOT MANAGER",
+        "UEFI FIRMWARE"
+      ],
+      "selected": 0
+    },
+    "status": "working",
+    "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#000000\"\n\n+ boot_menu {\n  left = 26%\n  top = 26%\n  width = 66%\n  height = 46%\n  item_font = \"DejaVu Sans Bold 22\"\n  item_color = \"#99CCFF\"\n  selected_item_color = \"#000000\"\n  item_height = 64\n  item_padding = 28\n  item_spacing = 14\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 26%\n  top = 77%\n  width = 46%\n  height = 44\n  fg_color = \"#FF9900\"\n  bg_color = \"#1A1A1A\"\n  border_color = \"#99CCFF\"\n  text_color = \"#000000\"\n  text = \"\"\n  font = \"DejaVu Sans Mono Regular 16\"\n}\n"
   }
 ];

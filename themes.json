@@ -796,5 +796,141 @@
       "selected": 0
     },
     "status": "working"
+  },
+  {
+    "slug": "win95",
+    "title": "Win95",
+    "tagline": "Classic 1995 beveled desktop dialog — #008080 teal desktop, sunken boot list, raised 3D buttons, and bottom Start taskbar.",
+    "background": "./win95/background.png",
+    "palette": [
+      "#008080",
+      "#c0c0c0",
+      "#000080",
+      "#ffffff"
+    ],
+    "layout": "win95",
+    "layoutLabel": "95 Desktop Dialog",
+    "font": "Liberation Sans",
+    "tags": [
+      "win95",
+      "retro",
+      "desktop",
+      "bevel",
+      "teal"
+    ],
+    "menu": {
+      "title": "Boot Manager.exe",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Ubuntu",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "status": "working"
+  },
+  {
+    "slug": "cassette",
+    "title": "Cassette",
+    "tagline": "90s Walkman chrome cassette tape over brushed aluminum deck with a printed SIDE A J-card tracklist.",
+    "background": "./cassette/background.png",
+    "palette": [
+      "#2c2e32",
+      "#f6f1e2",
+      "#c83a22",
+      "#141414"
+    ],
+    "layout": "cassette",
+    "layoutLabel": "Cassette J-Card",
+    "font": "DejaVu Sans Mono",
+    "tags": [
+      "cassette",
+      "retro",
+      "analog",
+      "audio",
+      "tape"
+    ],
+    "menu": {
+      "title": "SIDE A // BOOT TRACKLIST",
+      "timeout": "15s",
+      "entries": [
+        "01  Arch Linux",
+        "02  Ubuntu",
+        "03  Windows Boot Manager",
+        "04  UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "status": "working"
+  },
+  {
+    "slug": "blueprint",
+    "title": "Blueprint",
+    "tagline": "Prussian blue CAD schematic — 1920x1080 dimension arrows, isometric motherboard wireframe, and DWG title block.",
+    "background": "./blueprint/background.png",
+    "palette": [
+      "#0b3d91",
+      "#e8f2ff",
+      "#1652b2",
+      "#ffffff"
+    ],
+    "layout": "blueprint",
+    "layoutLabel": "CAD Schematic",
+    "font": "DejaVu Sans Mono",
+    "tags": [
+      "blueprint",
+      "cad",
+      "engineering",
+      "technical",
+      "blue"
+    ],
+    "menu": {
+      "title": "GRUB2 BOOT MENU",
+      "timeout": "15s",
+      "entries": [
+        "Arch Linux",
+        "Ubuntu",
+        "Windows Boot Manager",
+        "UEFI Firmware"
+      ],
+      "selected": 0
+    },
+    "status": "working"
+  },
+  {
+    "slug": "lcars",
+    "title": "LCARS",
+    "tagline": "Starfleet LCARS command console — pure black canvas, swept tangerine & lilac elbow brackets, and pill selectors.",
+    "background": "./lcars/background.png",
+    "palette": [
+      "#000000",
+      "#ff9900",
+      "#cc99cc",
+      "#99ccff"
+    ],
+    "layout": "lcars",
+    "layoutLabel": "LCARS Console",
+    "font": "DejaVu Sans Condensed",
+    "tags": [
+      "lcars",
+      "scifi",
+      "starfleet",
+      "dark",
+      "console"
+    ],
+    "menu": {
+      "title": "LCARS BOOT CONSOLE // GRUB2",
+      "timeout": "15s",
+      "entries": [
+        "ARCH LINUX",
+        "UBUNTU",
+        "WINDOWS BOOT MANAGER",
+        "UEFI FIRMWARE"
+      ],
+      "selected": 0
+    },
+    "status": "working"
   }
 ]

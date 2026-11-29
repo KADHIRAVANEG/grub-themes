@@ -47,6 +47,10 @@ Each theme ships its original background image, bundled GRUB font, selection ass
 | 22 | `wiz`         | Cloud-white Wiz canvas, cobalt selector & wizard artwork    | ✅ |
 | 23 | `epaper`      | Matte monochrome EPD reader, inverted ink & ridge engraving | ✅ |
 | 24 | `blocks`      | Dark pixel grid over world map canvas & foreground blocks   | ✅ |
+| 25 | `win95`       | Classic 1995 beveled desktop dialog & Start taskbar         | ✅ |
+| 26 | `cassette`    | 90s Walkman chrome cassette tape & printed SIDE A J-card    | ✅ |
+| 27 | `blueprint`   | Prussian blue CAD motherboard schematic & DWG title block   | ✅ |
+| 28 | `lcars`       | Starfleet LCARS swept elbow brackets & pill boot selectors  | ✅ |
 
 ✅ = fully working (GRUB2 standard vertical) | 🔧 = maintenance (horizontal dock / rEFInd companion)
 
@@ -198,6 +202,32 @@ Each theme ships its original background image, bundled GRUB font, selection ass
       <b>24 · <code>blocks</code></b><br/>
       <sub>Dark pixel grid &amp; world map</sub>
     </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./docs/previews/win95.jpg"><img src="./docs/previews/win95.jpg" alt="win95" width="280"/></a><br/>
+      <b>25 · <code>win95</code></b><br/>
+      <sub>1995 beveled desktop dialog</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/cassette.jpg"><img src="./docs/previews/cassette.jpg" alt="cassette" width="280"/></a><br/>
+      <b>26 · <code>cassette</code></b><br/>
+      <sub>Chrome tape &amp; SIDE A J-card</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/blueprint.jpg"><img src="./docs/previews/blueprint.jpg" alt="blueprint" width="280"/></a><br/>
+      <b>27 · <code>blueprint</code></b><br/>
+      <sub>CAD motherboard schematic</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./docs/previews/lcars.jpg"><img src="./docs/previews/lcars.jpg" alt="lcars" width="280"/></a><br/>
+      <b>28 · <code>lcars</code></b><br/>
+      <sub>Starfleet LCARS console</sub>
+    </td>
+    <td width="33%"></td>
+    <td width="33%"></td>
   </tr>
 </table>
 

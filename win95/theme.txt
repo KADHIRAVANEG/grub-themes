@@ -1,0 +1,35 @@
+title-text: ""
+desktop-image: "background.png"
+desktop-image-scale-method: "stretch"
+desktop-color: "#008080"
+
++ boot_menu {
+  left = 27%
+  top = 27%
+  width = 46%
+  height = 38%
+  item_font = "Liberation Sans Regular 20"
+  item_color = "#000000"
+  selected_item_color = "#FFFFFF"
+  item_height = 50
+  item_padding = 10
+  item_spacing = 6
+  menu_pixmap_style = "box/frame_*.png"
+  item_pixmap_style = "box/item_*.png"
+  selected_item_pixmap_style = "box/sel_*.png"
+  scrollbar = false
+}
+
++ progress_bar {
+  id = "__timeout__"
+  left = 33%
+  top = 70%
+  width = 24%
+  height = 20
+  fg_color = "#000080"
+  bg_color = "#FFFFFF"
+  border_color = "#808080"
+  text_color = "#000000"
+  text = ""
+  font = "Liberation Sans Regular 16"
+}

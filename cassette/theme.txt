@@ -4,10 +4,10 @@ desktop-image-scale-method: "stretch"
 desktop-color: "#2C2E32"
 
 + boot_menu {
-  left = 24.2%
-  top = 63.0%
-  width = 51.6%
-  height = 28.0%
+  left = 24%
+  top = 63%
+  width = 52%
+  height = 28%
   item_font = "DejaVu Sans Mono Regular 20"
   item_color = "#141414"
   selected_item_color = "#FFFFFF"
@@ -22,9 +22,9 @@ desktop-color: "#2C2E32"
 
 + progress_bar {
   id = "__timeout__"
-  left = 24.2%
-  top = 91.2%
-  width = 51.6%
+  left = 24%
+  top = 91%
+  width = 52%
   height = 6
   fg_color = "#C83A22"
   bg_color = "#DED8C6"

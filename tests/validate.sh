@@ -76,6 +76,10 @@ while IFS= read -r theme_file; do
     printf 'unsupported GRUB property "bottom" in %s (GRUB only supports "top")\n' "$theme_file" >&2
     errors=1
   fi
+  if grep -nE '[0-9]+\.[0-9]+%' "$theme_file" >/dev/null; then
+    printf 'invalid decimal percentage in %s (GRUB parse_proportional_spec requires integer %%)\n' "$theme_file" >&2
+    errors=1
+  fi
 done < <(find . -mindepth 2 -maxdepth 2 -name theme.txt | sort)
 
 while IFS=$'\t' read -r slug status background; do

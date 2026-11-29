@@ -894,7 +894,7 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
-    "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#2C2E32\"\n\n+ boot_menu {\n  left = 24%\n  top = 59%\n  width = 52%\n  height = 31%\n  item_font = \"DejaVu Sans Mono Regular 20\"\n  item_color = \"#141414\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 54\n  item_padding = 12\n  item_spacing = 8\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 24%\n  top = 92%\n  width = 52%\n  height = 8\n  fg_color = \"#C83A22\"\n  bg_color = \"#DED8C6\"\n  border_color = \"#141414\"\n  text_color = \"#141414\"\n  text = \"\"\n  font = \"DejaVu Sans Mono Regular 16\"\n}\n"
+    "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#2C2E32\"\n\n+ boot_menu {\n  left = 24.2%\n  top = 63.0%\n  width = 51.6%\n  height = 28.0%\n  item_font = \"DejaVu Sans Mono Regular 20\"\n  item_color = \"#141414\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 52\n  item_padding = 14\n  item_spacing = 8\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 24.2%\n  top = 91.2%\n  width = 51.6%\n  height = 6\n  fg_color = \"#C83A22\"\n  bg_color = \"#DED8C6\"\n  border_color = \"#141414\"\n  text_color = \"#141414\"\n  text = \"\"\n  font = \"DejaVu Sans Mono Regular 16\"\n}\n"
   },
   {
     "slug": "blueprint",
@@ -929,41 +929,6 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
-    "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#0B3D91\"\n\n+ boot_menu {\n  left = 54%\n  top = 24%\n  width = 39%\n  height = 25%\n  item_font = \"DejaVu Sans Mono Regular 20\"\n  item_color = \"#D4E4FF\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 48\n  item_padding = 12\n  item_spacing = 6\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 54%\n  top = 51%\n  width = 39%\n  height = 8\n  fg_color = \"#FFFFFF\"\n  bg_color = \"#0B3D91\"\n  border_color = \"#E8F2FF\"\n  text_color = \"#FFFFFF\"\n  text = \"\"\n  font = \"DejaVu Sans Mono Regular 16\"\n}\n"
-  },
-  {
-    "slug": "lcars",
-    "title": "LCARS",
-    "tagline": "Starfleet LCARS command console — pure black canvas, swept tangerine & lilac elbow brackets, and pill selectors.",
-    "background": "./lcars/background.png",
-    "palette": [
-      "#000000",
-      "#ff9900",
-      "#cc99cc",
-      "#99ccff"
-    ],
-    "layout": "lcars",
-    "layoutLabel": "LCARS Console",
-    "font": "DejaVu Sans Condensed",
-    "tags": [
-      "lcars",
-      "scifi",
-      "starfleet",
-      "dark",
-      "console"
-    ],
-    "menu": {
-      "title": "LCARS BOOT CONSOLE // GRUB2",
-      "timeout": "15s",
-      "entries": [
-        "ARCH LINUX",
-        "UBUNTU",
-        "WINDOWS BOOT MANAGER",
-        "UEFI FIRMWARE"
-      ],
-      "selected": 0
-    },
-    "status": "working",
-    "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#000000\"\n\n+ boot_menu {\n  left = 26%\n  top = 26%\n  width = 66%\n  height = 46%\n  item_font = \"DejaVu Sans Bold 22\"\n  item_color = \"#99CCFF\"\n  selected_item_color = \"#000000\"\n  item_height = 64\n  item_padding = 28\n  item_spacing = 14\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 26%\n  top = 77%\n  width = 46%\n  height = 44\n  fg_color = \"#FF9900\"\n  bg_color = \"#1A1A1A\"\n  border_color = \"#99CCFF\"\n  text_color = \"#000000\"\n  text = \"\"\n  font = \"DejaVu Sans Mono Regular 16\"\n}\n"
+    "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#0B3D91\"\n\n+ boot_menu {\n  left = 54.5%\n  top = 26.5%\n  width = 38.0%\n  height = 24.0%\n  item_font = \"DejaVu Sans Mono Regular 20\"\n  item_color = \"#D8E8FF\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 48\n  item_padding = 14\n  item_spacing = 6\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 54.5%\n  top = 51.5%\n  width = 38.0%\n  height = 6\n  fg_color = \"#FFFFFF\"\n  bg_color = \"#0B3D91\"\n  border_color = \"#E8F2FF\"\n  text_color = \"#FFFFFF\"\n  text = \"\"\n  font = \"DejaVu Sans Mono Regular 16\"\n}\n"
   }
 ];

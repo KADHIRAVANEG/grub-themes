@@ -1,19 +1,19 @@
 title-text: ""
 desktop-image: "background.png"
 desktop-image-scale-method: "stretch"
-desktop-color: "#E9E7E0"
+desktop-color: "#FFFFFF"
 
 + boot_menu {
-  left = 6%
-  top = 34%
-  width = 52%
-  height = 44%
+  left = 5%
+  top = 32%
+  width = 36%
+  height = 48%
   item_font = "Space Grotesk Regular 20"
-  item_color = "#181817"
-  selected_item_color = "#E9E7E0"
+  item_color = "#000000"
+  selected_item_color = "#FFFFFF"
   item_height = 60
-  item_padding = 8
-  item_spacing = 12
+  item_padding = 10
+  item_spacing = 10
   menu_pixmap_style = "box/frame_*.png"
   item_pixmap_style = "box/item_*.png"
   selected_item_pixmap_style = "box/sel_*.png"
@@ -22,14 +22,14 @@ desktop-color: "#E9E7E0"
 
 + progress_bar {
   id = "__timeout__"
-  left = 7%
-  top = 82%
-  width = 50%
-  height = 8
-  fg_color = "#181817"
-  bg_color = "#D6D3CA"
-  border_color = "#181817"
-  text_color = "#181817"
+  left = 5%
+  top = 84%
+  width = 36%
+  height = 6
+  fg_color = "#000000"
+  bg_color = "#E5E5E5"
+  border_color = "#000000"
+  text_color = "#000000"
   text = ""
   font = "IBM Plex Mono Regular 16"
 }

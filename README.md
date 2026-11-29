@@ -50,7 +50,6 @@ Each theme ships its original background image, bundled GRUB font, selection ass
 | 25 | `win95`       | Classic 1995 beveled desktop dialog & Start taskbar         | ✅ |
 | 26 | `cassette`    | 90s Walkman chrome cassette tape & printed SIDE A J-card    | ✅ |
 | 27 | `blueprint`   | Prussian blue CAD motherboard schematic & DWG title block   | ✅ |
-| 28 | `lcars`       | Starfleet LCARS swept elbow brackets & pill boot selectors  | ✅ |
 
 ✅ = fully working (GRUB2 standard vertical) | 🔧 = maintenance (horizontal dock / rEFInd companion)
 
@@ -219,15 +218,6 @@ Each theme ships its original background image, bundled GRUB font, selection ass
       <b>27 · <code>blueprint</code></b><br/>
       <sub>CAD motherboard schematic</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <a href="./docs/previews/lcars.jpg"><img src="./docs/previews/lcars.jpg" alt="lcars" width="280"/></a><br/>
-      <b>28 · <code>lcars</code></b><br/>
-      <sub>Starfleet LCARS console</sub>
-    </td>
-    <td width="33%"></td>
-    <td width="33%"></td>
   </tr>
 </table>
 

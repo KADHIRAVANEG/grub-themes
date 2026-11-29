@@ -898,39 +898,5 @@
       "selected": 0
     },
     "status": "working"
-  },
-  {
-    "slug": "lcars",
-    "title": "LCARS",
-    "tagline": "Starfleet LCARS command console — pure black canvas, swept tangerine & lilac elbow brackets, and pill selectors.",
-    "background": "./lcars/background.png",
-    "palette": [
-      "#000000",
-      "#ff9900",
-      "#cc99cc",
-      "#99ccff"
-    ],
-    "layout": "lcars",
-    "layoutLabel": "LCARS Console",
-    "font": "DejaVu Sans Condensed",
-    "tags": [
-      "lcars",
-      "scifi",
-      "starfleet",
-      "dark",
-      "console"
-    ],
-    "menu": {
-      "title": "LCARS BOOT CONSOLE // GRUB2",
-      "timeout": "15s",
-      "entries": [
-        "ARCH LINUX",
-        "UBUNTU",
-        "WINDOWS BOOT MANAGER",
-        "UEFI FIRMWARE"
-      ],
-      "selected": 0
-    },
-    "status": "working"
   }
 ]

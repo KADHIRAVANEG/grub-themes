@@ -60,6 +60,149 @@ Each theme ships its original background image, bundled GRUB font, selection ass
 
 ---
 
+## Theme Previews
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./docs/previews/miku.jpg"><img src="./docs/previews/miku.jpg" alt="miku" width="280"/></a><br/>
+      <b>01 · <code>miku</code></b><br/>
+      <sub>Centered cyan hologram panel</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/penguin.jpg"><img src="./docs/previews/penguin.jpg" alt="penguin" width="280"/></a><br/>
+      <b>02 · <code>penguin</code></b><br/>
+      <sub>ASCII Tux terminal</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/nes.jpg"><img src="./docs/previews/nes.jpg" alt="nes" width="280"/></a><br/>
+      <b>03 · <code>nes</code></b><br/>
+      <sub>8-bit cartridge select screen</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./docs/previews/street.jpg"><img src="./docs/previews/street.jpg" alt="street" width="280"/></a><br/>
+      <b>04 · <code>street</code></b><br/>
+      <sub>Cyberpunk right-rail terminal</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/noir.jpg"><img src="./docs/previews/noir.jpg" alt="noir" width="280"/></a><br/>
+      <b>05 · <code>noir</code></b><br/>
+      <sub>Spider-Noir comic panel</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/bmw.jpg"><img src="./docs/previews/bmw.jpg" alt="bmw" width="280"/></a><br/>
+      <b>06 · <code>bmw</code></b><br/>
+      <sub>Cinematic automotive HUD</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./docs/previews/nimbus.jpg"><img src="./docs/previews/nimbus.jpg" alt="nimbus" width="280"/></a><br/>
+      <b>07 · <code>nimbus</code></b><br/>
+      <sub>Soft-sky bottom menu (rEFInd 🔧)</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/gas_station.jpg"><img src="./docs/previews/gas_station.jpg" alt="gas_station" width="280"/></a><br/>
+      <b>08 · <code>gas_station</code></b><br/>
+      <sub>Retro pump display (rEFInd 🔧)</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/celebrate.jpg"><img src="./docs/previews/celebrate.jpg" alt="celebrate" width="280"/></a><br/>
+      <b>09 · <code>celebrate</code></b><br/>
+      <sub>Hand-drawn lineup (rEFInd 🔧)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./docs/previews/ben.jpg"><img src="./docs/previews/ben.jpg" alt="ben" width="280"/></a><br/>
+      <b>10 · <code>ben</code></b><br/>
+      <sub>Ben 10 Omnitrix dial (rEFInd 🔧)</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/motorcycle.jpg"><img src="./docs/previews/motorcycle.jpg" alt="motorcycle" width="280"/></a><br/>
+      <b>11 · <code>motorcycle</code></b><br/>
+      <sub>Framed ignition console</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/spider.jpg"><img src="./docs/previews/spider.jpg" alt="spider" width="280"/></a><br/>
+      <b>12 · <code>spider</code></b><br/>
+      <sub>Angled right-side hero rail</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./docs/previews/comic_spider.jpg"><img src="./docs/previews/comic_spider.jpg" alt="comic_spider" width="280"/></a><br/>
+      <b>13 · <code>comic_spider</code></b><br/>
+      <sub>Offset comic issue frame</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/bmw_gtr.jpg"><img src="./docs/previews/bmw_gtr.jpg" alt="bmw_gtr" width="280"/></a><br/>
+      <b>14 · <code>bmw_gtr</code></b><br/>
+      <sub>Right telemetry console</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/money.jpg"><img src="./docs/previews/money.jpg" alt="money" width="280"/></a><br/>
+      <b>15 · <code>money</code></b><br/>
+      <sub>Circular fortune dial</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./docs/previews/yorha.jpg"><img src="./docs/previews/yorha.jpg" alt="yorha" width="280"/></a><br/>
+      <b>16 · <code>yorha</code></b><br/>
+      <sub>Translucent monochrome readout</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/batman_signal.jpg"><img src="./docs/previews/batman_signal.jpg" alt="batman_signal" width="280"/></a><br/>
+      <b>17 · <code>batman_signal</code></b><br/>
+      <sub>Angular signal-response console</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/whisky.jpg"><img src="./docs/previews/whisky.jpg" alt="whisky" width="280"/></a><br/>
+      <b>18 · <code>whisky</code></b><br/>
+      <sub>Double-bordered vintage reserve</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./docs/previews/batman_city.jpg"><img src="./docs/previews/batman_city.jpg" alt="batman_city" width="280"/></a><br/>
+      <b>19 · <code>batman_city</code></b><br/>
+      <sub>Low cinematic command strip</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/thugs.jpg"><img src="./docs/previews/thugs.jpg" alt="thugs" width="280"/></a><br/>
+      <b>20 · <code>thugs</code></b><br/>
+      <sub>Full-height afterlife terminal</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/brutalist.jpg"><img src="./docs/previews/brutalist.jpg" alt="brutalist" width="280"/></a><br/>
+      <b>21 · <code>brutalist</code></b><br/>
+      <sub>Swiss-Brutalist cream canvas</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="./docs/previews/wiz.jpg"><img src="./docs/previews/wiz.jpg" alt="wiz" width="280"/></a><br/>
+      <b>22 · <code>wiz</code></b><br/>
+      <sub>Cloud-white Wiz &amp; cobalt selector</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/epaper.jpg"><img src="./docs/previews/epaper.jpg" alt="epaper" width="280"/></a><br/>
+      <b>23 · <code>epaper</code></b><br/>
+      <sub>Matte monochrome EPD reader</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="./docs/previews/blocks.jpg"><img src="./docs/previews/blocks.jpg" alt="blocks" width="280"/></a><br/>
+      <b>24 · <code>blocks</code></b><br/>
+      <sub>Dark pixel grid &amp; world map</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## How it works
 
 `install.sh`:

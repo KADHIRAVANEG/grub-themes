@@ -730,16 +730,16 @@
   {
     "slug": "epaper",
     "title": "E-Paper",
-    "tagline": "Matte monochrome EPD reader — warm e-ink paper, inverted ink selector, and ridge engraving.",
+    "tagline": "Pure #FFFFFF & #000000 reMarkable E-Ink sketchbook — hand-drawn architectural ink artwork, pen-tool rail, and crisp inverted selector.",
     "background": "./epaper/background.png",
     "palette": [
-      "#e9e7e0",
-      "#181817",
-      "#c4c1b8",
-      "#66645e"
+      "#ffffff",
+      "#000000",
+      "#d2d2d2",
+      "#6e6e6e"
     ],
     "layout": "epaper",
-    "layoutLabel": "E-Paper folio",
+    "layoutLabel": "E-Ink Sketchbook",
     "font": "Space Grotesk",
     "tags": [
       "epaper",

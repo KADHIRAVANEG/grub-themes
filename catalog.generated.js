@@ -757,16 +757,16 @@ window.GRUB_THEME_CATALOG = [
   {
     "slug": "epaper",
     "title": "E-Paper",
-    "tagline": "Matte monochrome EPD reader — warm e-ink paper, inverted ink selector, and ridge engraving.",
+    "tagline": "Pure #FFFFFF & #000000 reMarkable E-Ink sketchbook — hand-drawn architectural ink artwork, pen-tool rail, and crisp inverted selector.",
     "background": "./epaper/background.png",
     "palette": [
-      "#e9e7e0",
-      "#181817",
-      "#c4c1b8",
-      "#66645e"
+      "#ffffff",
+      "#000000",
+      "#d2d2d2",
+      "#6e6e6e"
     ],
     "layout": "epaper",
-    "layoutLabel": "E-Paper folio",
+    "layoutLabel": "E-Ink Sketchbook",
     "font": "Space Grotesk",
     "tags": [
       "epaper",
@@ -788,7 +788,7 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
-    "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#E9E7E0\"\n\n+ boot_menu {\n  left = 6%\n  top = 34%\n  width = 52%\n  height = 44%\n  item_font = \"Space Grotesk Regular 20\"\n  item_color = \"#181817\"\n  selected_item_color = \"#E9E7E0\"\n  item_height = 60\n  item_padding = 8\n  item_spacing = 12\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 7%\n  top = 82%\n  width = 50%\n  height = 8\n  fg_color = \"#181817\"\n  bg_color = \"#D6D3CA\"\n  border_color = \"#181817\"\n  text_color = \"#181817\"\n  text = \"\"\n  font = \"IBM Plex Mono Regular 16\"\n}\n"
+    "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#FFFFFF\"\n\n+ boot_menu {\n  left = 5%\n  top = 32%\n  width = 36%\n  height = 48%\n  item_font = \"Space Grotesk Regular 20\"\n  item_color = \"#000000\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 60\n  item_padding = 10\n  item_spacing = 10\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 5%\n  top = 84%\n  width = 36%\n  height = 6\n  fg_color = \"#000000\"\n  bg_color = \"#E5E5E5\"\n  border_color = \"#000000\"\n  text_color = \"#000000\"\n  text = \"\"\n  font = \"IBM Plex Mono Regular 16\"\n}\n"
   },
   {
     "slug": "blocks",

@@ -1,0 +1,10 @@
+{
+  "command": "grub-mkfont --name FAMILY --size SIZE --range 0x20-0x7e,0x2190-0x2193 --output OUTPUT SOURCE",
+  "fonts": [
+    {"family":"Orbitron","source":"fonts/src/Orbitron-Bold.ttf","size":16,"themes":["motorcycle","bmw_gtr"]},
+    {"family":"Archivo Black","source":"fonts/src/ArchivoBlack.ttf","size":16,"themes":["spider"]},
+    {"family":"Archivo Black","source":"fonts/src/ArchivoBlack.ttf","size":18,"themes":["spider","batman_signal"]},
+    {"family":"Space Grotesk","source":"fonts/src/SpaceGrotesk.ttf","size":16,"themes":["yorha"]},
+    {"family":"Cinzel","source":"fonts/src/Cinzel.ttf","size":18,"themes":["whisky"]}
+  ]
+}

@@ -3,7 +3,7 @@
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 
-const state = { themes: [], filter: "all", query: "" };
+const state = { themes: [], filter: "all", query: "", engine: "all", resolution: "1920x1080" };
 
 async function loadThemes() {
   if (Array.isArray(window.GRUB_THEME_CATALOG)) {
@@ -62,6 +62,7 @@ function hydrateThemeConfig(theme) {
   theme.bootMenus = parseComponents(theme.themeText, "boot_menu");
   if (!theme.bootMenus.length) throw new Error(`${theme.slug}/theme.txt has no boot_menu component`);
   theme.bootMenu = theme.bootMenus[0];
+  theme.componentOrder = Array.from(theme.themeText.matchAll(/\+\s*(image|boot_menu|label|progress_bar)\s*\{/g), m => m[1]);
   theme.progressBar = parseComponent(theme.themeText, "progress_bar");
   theme.labels = parseComponents(theme.themeText, "label");
   theme.images = parseComponents(theme.themeText, "image");
@@ -76,40 +77,41 @@ function grubCoordinate(value, total, fallback = 0) {
   return value.endsWith("%") ? Number.parseFloat(value) * total / 100 : Number.parseFloat(value);
 }
 
-function styledBoxHtml(theme, pattern, x, y, width, height, edge = 8) {
+function styledBoxHtml(theme, pattern, x, y, width, height) {
   if (!pattern) return "";
-  const asset = (part) => `./${encodeURIComponent(theme.slug)}/${pattern.replace("*", part).split("/").map(encodeURIComponent).join("/")}`;
-  const middleWidth = Math.max(0, width - edge * 2);
-  const middleHeight = Math.max(0, height - edge * 2);
-  const image = (part, px, py, pw, ph) => `<image href="${asset(part)}" x="${px}" y="${py}" width="${pw}" height="${ph}" preserveAspectRatio="none"/>`;
-  return image("nw", x, y, edge, edge) + image("n", x + edge, y, middleWidth, edge) + image("ne", x + width - edge, y, edge, edge)
-    + image("w", x, y + edge, edge, middleHeight) + image("c", x + edge, y + edge, middleWidth, middleHeight) + image("e", x + width - edge, y + edge, edge, middleHeight)
-    + image("sw", x, y + height - edge, edge, edge) + image("s", x + edge, y + height - edge, middleWidth, edge) + image("se", x + width - edge, y + height - edge, edge, edge);
+  const metric = theme.boxMetrics?.[pattern] || { left: 8, right: 8, top: 8, bottom: 8 };
+  const l = Math.min(metric.left, width / 2), r = Math.min(metric.right, width / 2);
+  const t = Math.min(metric.top, height / 2), b = Math.min(metric.bottom, height / 2);
+  const xs = [x, x + l, x + width - r], ys = [y, y + t, y + height - b];
+  const widths = [l, Math.max(0, width - l - r), r], heights = [t, Math.max(0, height - t - b), b];
+  return [["nw", "n", "ne"], ["w", "c", "e"], ["sw", "s", "se"]].map((row, j) => row.map((part, i) => {
+    const asset = `./${encodeURIComponent(theme.slug)}/${pattern.replace("*", part).split("/").map(encodeURIComponent).join("/")}`;
+    return `<image href="${asset}" x="${xs[i]}" y="${ys[j]}" width="${widths[i]}" height="${heights[j]}" preserveAspectRatio="none"/>`;
+  }).join("")).join("");
 }
 
 function actualPreviewHtml(theme, lazy = false, overrideSelected = null, progressRatio = 0.62, scope = "grid") {
+  const [canvasWidth, canvasHeight] = (scope === "sim" ? state.resolution : "1920x1080").split("x").map(Number);
   const selectedIndex = overrideSelected !== null ? overrideSelected : (theme.menu.selected || 0);
   const selected = Math.max(0, Math.min(selectedIndex, theme.menu.entries.length - 1));
   const clipId = `menu-${scope}-${theme.slug.replace(/[^a-zA-Z0-9_-]/g, "")}`;
   const isInteractive = scope === "sim";
   const menuLayers = (theme.bootMenus || [theme.bootMenu]).map((menu, layerIndex) => {
-    const left = grubCoordinate(menu.left, 1920);
-    const top = grubCoordinate(menu.top, 1080);
-    const width = grubCoordinate(menu.width, 1920, 960);
-    const height = grubCoordinate(menu.height, 1080, 540);
+    const left = grubCoordinate(menu.left, canvasWidth);
+    const top = grubCoordinate(menu.top, canvasHeight);
+    const width = grubCoordinate(menu.width, canvasWidth, canvasWidth / 2);
+    const height = grubCoordinate(menu.height, canvasHeight, canvasHeight / 2);
     const itemHeight = Number.parseFloat(menu.item_height) || 52;
     const spacing = Number.parseFloat(menu.item_spacing) || 0;
     const padding = Number.parseFloat(menu.item_padding) || 0;
     const configuredFont = menu.item_font || "Unifont Regular 16";
     const fontSize = Number.parseFloat(configuredFont.match(/(\d+)(?!.*\d)/)?.[1]) || 16;
-    const fontFamily = configuredFont.replace(/\s+(?:Regular|Bold|Italic)?\s*\d+$/i, "");
     const normalColor = menu.item_color || "#ffffff";
     const selectedColor = menu.selected_item_color === "inherit" ? normalColor : (menu.selected_item_color || normalColor);
-    const isSingleSlot = height <= (itemHeight + spacing) * 1.5;
-    const entriesToRender = isSingleSlot
-      ? [{ entry: theme.menu.entries[selected] || theme.menu.entries[0], index: selected, y: top }]
-      : theme.menu.entries.map((entry, index) => ({ entry, index, y: top + index * (itemHeight + spacing) }))
-          .filter(item => item.y < top + height);
+    const capacity = Math.max(1, Math.floor((height + spacing) / (itemHeight + spacing)));
+    const firstVisible = Math.max(0, selected - capacity + 1);
+    const entriesToRender = theme.menu.entries.slice(firstVisible, firstVisible + capacity)
+      .map((entry, offset) => ({ entry, index: firstVisible + offset, y: top + offset * (itemHeight + spacing) }));
 
     const rows = entriesToRender.map(({ entry, index, y }) => {
       const rowStyle = index === selected ? menu.selected_item_pixmap_style : menu.item_pixmap_style;
@@ -117,44 +119,49 @@ function actualPreviewHtml(theme, lazy = false, overrideSelected = null, progres
       const hitTarget = isInteractive
         ? `<rect data-entry-index="${index}" x="${left}" y="${y}" width="${width}" height="${itemHeight}" fill="transparent" style="cursor:pointer"/>`
         : "";
-      return `${rowBox}<text x="${left + padding}" y="${y + itemHeight * 0.67}" fill="${escapeHtml(index === selected ? selectedColor : normalColor)}" font-family="${escapeHtml(fontFamily)}, monospace" font-size="${fontSize}">${escapeHtml(entry)}</text>${hitTarget}`;
+      const rowFont = index === selected ? (menu.selected_item_font || configuredFont) : configuredFont;
+      const rowFontSize = Number.parseFloat(rowFont.match(/(\d+)(?!.*\d)/)?.[1]) || fontSize;
+      const rowFontFamily = rowFont.replace(/\s+(?:Regular|Bold|Italic)?\s*\d+$/i, "");
+      return `${rowBox}<text x="${left + padding}" y="${y + itemHeight * 0.67}" fill="${escapeHtml(index === selected ? selectedColor : normalColor)}" font-family="${escapeHtml(rowFontFamily)}, monospace" font-size="${rowFontSize}">${escapeHtml(entry)}</text>${hitTarget}`;
     }).join("");
     const frame = styledBoxHtml(theme, menu.menu_pixmap_style, left, top, width, height);
     return `${frame}<g clip-path="url(#${clipId}-${layerIndex})">${rows}</g><clipPath id="${clipId}-${layerIndex}"><rect x="${left}" y="${top}" width="${width}" height="${height}"/></clipPath>`;
-  }).join("");
+  });
   const imageLayers = (theme.images || []).map((component) => {
     if (!component.file) return "";
-    const x = grubCoordinate(component.left, 1920);
-    const y = grubCoordinate(component.top, 1080);
+    const x = grubCoordinate(component.left, canvasWidth);
+    const y = grubCoordinate(component.top, canvasHeight);
     const path = component.file.split("/").map(encodeURIComponent).join("/");
-    return `<image href="./${encodeURIComponent(theme.slug)}/${path}" x="${x}" y="${y}"/>`;
-  }).join("");
+    return `<image href="./${encodeURIComponent(theme.slug)}/${path}" x="${x}" y="${y}"${component.width ? ` width="${grubCoordinate(component.width, canvasWidth)}"` : ""}${component.height ? ` height="${grubCoordinate(component.height, canvasHeight)}"` : ""}/>`;
+  });
   const labels = (theme.labels || []).map((label) => {
-    const labelLeft = grubCoordinate(label.left, 1920);
-    const labelTop = grubCoordinate(label.top, 1080);
-    const labelWidth = grubCoordinate(label.width, 1920);
+    const labelLeft = grubCoordinate(label.left, canvasWidth);
+    const labelTop = grubCoordinate(label.top, canvasHeight);
+    const labelWidth = grubCoordinate(label.width, canvasWidth);
     const labelFont = label.font || "Unifont Regular 16";
     const labelSize = Number.parseFloat(labelFont.match(/(\d+)(?!.*\d)/)?.[1]) || 16;
     const labelFamily = labelFont.replace(/\s+(?:Regular|Bold|Italic)?\s*\d+$/i, "");
     const anchor = label.align === "center" ? "middle" : label.align === "right" ? "end" : "start";
     const labelX = label.align === "center" ? labelLeft + labelWidth / 2 : label.align === "right" ? labelLeft + labelWidth : labelLeft;
     return `<text x="${labelX}" y="${labelTop + labelSize}" text-anchor="${anchor}" fill="${escapeHtml(label.color || "#ffffff")}" font-family="${escapeHtml(labelFamily)}, monospace" font-size="${labelSize}">${escapeHtml(label.text || "")}</text>`;
-  }).join("");
+  });
   let progress = "";
   if (theme.progressBar) {
     const bar = theme.progressBar;
-    const barLeft = grubCoordinate(bar.left, 1920);
-    const barWidth = grubCoordinate(bar.width, 1920, 500);
-    const barHeight = grubCoordinate(bar.height, 1080, 4);
-    const barTop = bar.top ? grubCoordinate(bar.top, 1080) : 1080 - grubCoordinate(bar.bottom, 1080) - barHeight;
+    const barLeft = grubCoordinate(bar.left, canvasWidth);
+    const barWidth = grubCoordinate(bar.width, canvasWidth, 500);
+    const barHeight = grubCoordinate(bar.height, canvasHeight, 4);
+    const barTop = bar.top ? grubCoordinate(bar.top, canvasHeight) : canvasHeight - grubCoordinate(bar.bottom, canvasHeight) - barHeight;
     const currentWidth = Math.max(0, Math.min(barWidth, barWidth * progressRatio));
     progress = `<rect x="${barLeft}" y="${barTop}" width="${barWidth}" height="${barHeight}" fill="${escapeHtml(bar.bg_color || "#000000")}" stroke="${escapeHtml(bar.border_color || "#ffffff")}" stroke-width="1"/><rect class="sim-progress-bar-fill" data-max-width="${barWidth}" x="${barLeft}" y="${barTop}" width="${currentWidth}" height="${barHeight}" fill="${escapeHtml(bar.fg_color || "#ffffff")}"/>`;
   }
   const desktopImage = theme.desktopImage.split("/").map(encodeURIComponent).join("/");
-  return `<div class="actual-screen">
+  const queues = { image: [...imageLayers], boot_menu: [...menuLayers], label: [...labels], progress_bar: [progress] };
+  const layers = (theme.componentOrder || []).map(type => queues[type].shift() || "").reverse().join("");
+  return `<div class="actual-screen" style="aspect-ratio:${canvasWidth}/${canvasHeight};--preview-ratio:${canvasWidth / canvasHeight}">
     <img class="actual-preview scale-${escapeHtml(theme.desktopScaleMethod)}" src="./${encodeURIComponent(theme.slug)}/${desktopImage}" alt="${escapeHtml(theme.title)} GRUB boot screen preview" decoding="async"${lazy ? ' loading="lazy"' : ""}>
-    <svg class="actual-menu" viewBox="0 0 1920 1080" aria-hidden="true">
-      ${imageLayers}${menuLayers}${labels}${progress}
+    <svg class="actual-menu" viewBox="0 0 ${canvasWidth} ${canvasHeight}" aria-hidden="true">
+      ${layers}
     </svg>
   </div>`;
 }
@@ -168,9 +175,11 @@ function uniqueTags(themes) {
 function renderTags() {
   const tags = ["all", ...uniqueTags(state.themes)];
   const container = $("#tags");
-  container.innerHTML = tags
-    .map((t) => `<button class="tag${t === state.filter ? " active" : ""}" data-tag="${escapeHtml(t)}">${t === "all" ? "all" : "#" + escapeHtml(t)}</button>`)
-    .join("");
+  const primary = ["all", "minimal", "dark", "light", "anime", "retro", "automotive", "terminal"];
+  const button = t => `<button class="tag${t === state.filter ? " active" : ""}" aria-pressed="${t === state.filter}" data-tag="${escapeHtml(t)}">${t === "all" ? "All styles" : escapeHtml(t)}</button>`;
+  const extra = tags.filter(t => !primary.includes(t));
+  container.innerHTML = tags.filter(t => primary.includes(t)).map(button).join("")
+    + `<details class="more-styles"${extra.includes(state.filter) ? " open" : ""}><summary>More styles</summary><div>${extra.map(button).join("")}</div></details>`;
   $$(".tag", container).forEach((el) =>
     el.addEventListener("click", () => { state.filter = el.dataset.tag; renderTags(); renderGrid(); })
   );
@@ -181,7 +190,7 @@ function filtered() {
   return state.themes.filter((t) => {
     const matchesTag = state.filter === "all" || (t.tags || []).includes(state.filter);
     const matchesQuery = !q || t.title.toLowerCase().includes(q) || t.tagline.toLowerCase().includes(q) || (t.tags || []).some((tag) => tag.includes(q));
-    return matchesTag && matchesQuery;
+    return matchesTag && matchesQuery && (state.engine !== "refind" || t.refind);
   });
 }
 
@@ -193,12 +202,13 @@ function statusBadge(theme) {
   if (theme.status === "maintenance") {
     return `<span class="badge badge-maintenance">🔧 Maintenance</span>`;
   }
-  return `<span class="badge badge-working">✅ Working</span>`;
+  return `<span class="badge badge-working">Available</span>`;
 }
 
 function renderGrid() {
   const items = filtered();
   const grid = $("#theme-grid");
+  $("#result-count").textContent = `${items.length} of ${state.themes.length} themes`;
   if (!items.length) {
     grid.innerHTML = `<div class="empty-state"><span>No configs match current filter or query.</span><button type="button" class="btn btn-ghost btn-sm" id="btn-clear-filters">Clear filters</button></div>`;
     const clearBtn = $("#btn-clear-filters", grid);
@@ -206,6 +216,8 @@ function renderGrid() {
       clearBtn.addEventListener("click", () => {
         state.filter = "all";
         state.query = "";
+        state.engine = "all";
+        $("#engine-filter").value = "all";
         const search = $("#search");
         if (search) search.value = "";
         renderTags();
@@ -215,19 +227,13 @@ function renderGrid() {
     return;
   }
   grid.innerHTML = items.map((t) => {
-    const num = String(state.themes.indexOf(t) + 1).padStart(2, "0");
     const escapedSlug = escapeHtml(t.slug);
     return `
       <article class="card${t.status === "maintenance" ? " card-maintenance" : ""}" data-slug="${escapedSlug}" tabindex="0" role="button" aria-label="Preview ${escapeHtml(t.title)} theme">
-        <div class="card-head">
-          <span>${num} // <b>${escapeHtml(t.title.toUpperCase())}</b></span>
-          ${t.status === "maintenance" ? statusBadge(t) : ""}
-        </div>
-        <div class="card-preview">${actualPreviewHtml(t, true, null, 0.62, "grid")}</div>
-        <div class="card-meta">
-          <span class="name">${escapeHtml(t.tagline)}</span>
-          <span class="cmd">sudo ./install.sh ${escapedSlug}</span>
-        </div>
+        <div class="card-preview">${actualPreviewHtml(t, true, null, 0.62, "grid")}<span class="card-preview-hint" aria-hidden="true">Try the preview ↗</span></div>
+        <div class="card-head"><h3>${escapeHtml(t.title)}</h3><span class="engine-label">${t.refind ? "GRUB + rEFInd" : "GRUB"}</span></div>
+        <div class="card-meta"><span class="name">${escapeHtml(t.layoutLabel)}</span><span class="card-open" aria-hidden="true">↗</span></div>
+        <p class="card-description">${escapeHtml(t.tagline)}</p><code class="card-command">sudo ./install.sh ${escapedSlug}</code>
       </article>`;
   }).join("");
   $$(".card", grid).forEach((card) => {
@@ -318,7 +324,7 @@ function refindPreviewHtml(theme, overrideSelected = 0, timerSeconds = 10) {
     ? `Automatic boot in ${Math.ceil(timerSeconds)} seconds`
     : "Boot timer paused";
 
-  return `<div class="actual-screen">
+  return `<div class="actual-screen" style="aspect-ratio:16/9;--preview-ratio:1.7777778">
     <img class="actual-preview scale-crop" src="./${encodeURIComponent(theme.slug)}/${bannerRel}" alt="${escapeHtml(theme.title)} rEFInd horizontal dock preview" decoding="async">
     <svg class="actual-menu" viewBox="0 0 1920 1080" aria-hidden="true">
       ${tiles}
@@ -350,9 +356,11 @@ function mountSimulator() {
       <div id="sim-screen-container">
         ${html}
       </div>
+      <div id="sim-accessible-menu" class="sim-entry-controls" role="group" aria-label="Preview boot entries"></div>
+      <p id="sim-selection-status" class="sr-only" aria-live="polite"></p>
       <div class="boot-screen-overlay" id="sim-boot-overlay" style="display:none;">
         <div class="boot-terminal">
-          <p class="boot-line" id="boot-terminal-entry">Booting '${escapeHtml(simulatorState.theme.menu.entries[simulatorState.selected] || "Linux")}'...</p>
+          <p class="boot-line" id="boot-terminal-entry" role="status">Booting '${escapeHtml(simulatorState.theme.menu.entries[simulatorState.selected] || "Linux")}'...</p>
           <p class="boot-line">Loading Linux linux...</p>
           <p class="boot-line">Loading initial ramdisk...</p>
           <p class="boot-line boot-cursor">_</p>
@@ -361,6 +369,16 @@ function mountSimulator() {
       </div>
     </div>
   `;
+
+  updateAccessibleMenu();
+  $("#sim-accessible-menu", previewContainer).addEventListener("click", e => {
+    const button = e.target.closest("[data-select-entry]");
+    if (!button) return;
+    stopSimulatorTimer();
+    simulatorState.selected = Number(button.dataset.selectEntry);
+    simulatorState.isBooted = false;
+    updateSimulatorScreen();
+  });
 
   const rebootBtn = $("#btn-reboot-sim", previewContainer);
   if (rebootBtn) {
@@ -396,10 +414,22 @@ function mountSimulator() {
   }
 }
 
+function updateAccessibleMenu() {
+  const controls = $("#sim-accessible-menu");
+  if (!controls || !simulatorState.theme) return;
+  const entries = simulatorState.theme.menu.entries.slice(0, simulatorState.mode === "refind" ? 5 : undefined);
+  if (controls.children.length !== entries.length) {
+    controls.innerHTML = entries.map((entry, index) => `<button type="button" data-select-entry="${index}">${escapeHtml(entry)}</button>`).join("");
+  }
+  Array.from(controls.children).forEach((button, index) => button.setAttribute("aria-pressed", String(index === simulatorState.selected)));
+  $("#sim-selection-status").textContent = `Selected: ${entries[simulatorState.selected] || entries[0]}`;
+}
+
 function updateSimulatorScreen() {
   const screenContainer = document.getElementById("sim-screen-container");
   if (!screenContainer || !simulatorState.theme) return;
   screenContainer.innerHTML = simulatorPreviewHtml();
+  updateAccessibleMenu();
 }
 
 function updateSimulatorTimerTick() {
@@ -431,6 +461,7 @@ function setSimulatorMode(mode) {
   const modal = $("#theme-modal");
   $$(".engine-btn", modal).forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.engine === resolved);
+    btn.setAttribute("aria-pressed", String(btn.dataset.engine === resolved));
   });
 
   const cmdEl = $("[data-field=cmd]", modal);
@@ -579,6 +610,7 @@ function handleSimulatorKey(e) {
   const modal = $("#theme-modal");
   if (!modal || (!modal.open && !modal.hasAttribute("open"))) return;
   if (!simulatorState.theme) return;
+  if (!e.target.closest?.("#sim-viewport") || e.target.closest("button, input, select, textarea, a")) return;
 
   const entryCount = simulatorState.mode === "refind"
     ? Math.min(5, (simulatorState.theme.menu.entries || []).length || 4)
@@ -603,12 +635,12 @@ function handleSimulatorKey(e) {
 
   if (simulatorState.isBooted) return;
 
-  if (e.key === "ArrowDown" || e.key === "ArrowRight") {
+  if (e.key === "ArrowDown" || (simulatorState.mode === "refind" && e.key === "ArrowRight")) {
     e.preventDefault();
     stopSimulatorTimer();
     simulatorState.selected = (simulatorState.selected + 1) % entriesCount;
     updateSimulatorScreen();
-  } else if (e.key === "ArrowUp" || e.key === "ArrowLeft") {
+  } else if (e.key === "ArrowUp" || (simulatorState.mode === "refind" && e.key === "ArrowLeft")) {
     e.preventDefault();
     stopSimulatorTimer();
     simulatorState.selected = (simulatorState.selected - 1 + entriesCount) % entriesCount;
@@ -626,6 +658,12 @@ async function openModal(slug) {
   $("[data-field=title]", modal).innerHTML = `${escapeHtml(theme.title)} ${statusBadge(theme)}`;
   $("[data-field=layout]", modal).textContent = `${theme.layoutLabel} · ${theme.font}`;
   $("[data-field=tagline]", modal).textContent = theme.tagline;
+  const runs = theme.testing?.runs || [];
+  $("#theme-evidence").textContent = runs.length
+    ? `QEMU captures: ${runs.map(r => `${r.engine} ${r.resolution} (${r.status})`).join(", ")}. Captures require visual review; they do not certify OS boot.`
+    : "No recorded QEMU captures yet.";
+  if (theme.testing?.notes) $("#theme-evidence").textContent += ` ${theme.testing.notes}`;
+  $("#theme-attribution").textContent = `Artwork: ${theme.attribution?.artwork?.note || "Attribution pending"} Fonts: ${theme.attribution?.fonts?.note || "License notices pending"}`;
   $("[data-field=cmd]", modal).textContent = `sudo ./install.sh ${theme.slug}`;
 
   const refindEl = $("#modal-refind-note", modal);
@@ -655,6 +693,7 @@ async function openModal(slug) {
 
   if (typeof modal.showModal === "function") modal.showModal();
   else modal.setAttribute("open", "");
+  $("#sim-viewport", modal)?.focus({ preventScroll: true });
 }
 
 function wireModal() {
@@ -720,6 +759,8 @@ function wireModal() {
 }
 
 function wireSearch() {
+  $("#engine-filter").addEventListener("change", e => { state.engine = e.target.value; renderGrid(); });
+  $("#preview-resolution").addEventListener("change", e => { state.resolution = e.target.value; updateSimulatorScreen(); });
   const search = $("#search");
   search.addEventListener("input", (e) => { state.query = e.target.value; renderGrid(); });
   search.addEventListener("keydown", (e) => {
@@ -741,11 +782,77 @@ function wireSearch() {
   });
 }
 
+const heroRotation = { index: 0, timer: null, paused: false };
+
+function renderFeaturedTheme() {
+  const featured = state.themes[heroRotation.index];
+  if (!featured) return;
+  $("#hero-theme-preview").innerHTML = actualPreviewHtml(featured, false, null, 0.62, "hero");
+  $("#hero-theme-preview").setAttribute("aria-label", `Open ${featured.title} preview`);
+  $(".featured-name").textContent = featured.title;
+  $("#featured-position").textContent = `${heroRotation.index + 1} / ${state.themes.length}`;
+  // Warm the next background while the current theme stays on screen.
+  const next = state.themes[(heroRotation.index + 1) % state.themes.length];
+  const image = new Image();
+  image.src = `./${encodeURIComponent(next.slug)}/${next.desktopImage.split("/").map(encodeURIComponent).join("/")}`;
+}
+
+function scheduleHeroRotation() {
+  clearInterval(heroRotation.timer);
+  heroRotation.timer = null;
+  if (heroRotation.paused || document.hidden || state.themes.length < 2) return;
+  heroRotation.timer = setInterval(() => {
+    heroRotation.index = (heroRotation.index + 1) % state.themes.length;
+    renderFeaturedTheme();
+  }, 10000);
+}
+
 function updateCtaCount() {
-  $("#cta-count").textContent = `browse ${state.themes.length}`;
+  $("#cta-count").textContent = `Explore ${state.themes.length}`;
+  const initial = state.themes.findIndex(t => t.slug === "nimbus");
+  heroRotation.index = Math.max(0, initial);
+  renderFeaturedTheme();
+  $("#hero-theme-preview").addEventListener("click", () => {
+    const featured = state.themes[heroRotation.index];
+    if (featured) openModal(featured.slug);
+  });
+  scheduleHeroRotation();
+  $("#hero-autoplay-toggle").addEventListener("click", () => {
+    heroRotation.paused = !heroRotation.paused;
+    $("#hero-autoplay-toggle").textContent = heroRotation.paused ? "Resume slideshow" : "Pause slideshow";
+    scheduleHeroRotation();
+  });
+  document.addEventListener("visibilitychange", scheduleHeroRotation);
+}
+
+function wireColorMode() {
+  const button = $("#color-mode-toggle");
+  const system = matchMedia("(prefers-color-scheme: dark)");
+  let preference = null;
+  try {
+    const saved = localStorage.getItem("grub-color-mode");
+    if (saved === "dark" || saved === "light") preference = saved;
+  } catch { /* Storage may be unavailable when opened locally. */ }
+  const apply = mode => {
+    document.documentElement.dataset.colorMode = mode;
+    const dark = mode === "dark";
+    button.textContent = dark ? "☀ Light mode" : "☾ Dark mode";
+    button.setAttribute("aria-label", `Switch to ${dark ? "light" : "dark"} mode`);
+    button.setAttribute("aria-pressed", String(dark));
+  };
+  apply(preference || (system.matches ? "dark" : "light"));
+  button.addEventListener("click", () => {
+    preference = document.documentElement.dataset.colorMode === "dark" ? "light" : "dark";
+    try { localStorage.setItem("grub-color-mode", preference); } catch {}
+    apply(preference);
+  });
+  system.addEventListener("change", event => {
+    if (!preference) apply(event.matches ? "dark" : "light");
+  });
 }
 
 (async function init() {
+  wireColorMode();
   wireModal();
   wireSearch();
   try {

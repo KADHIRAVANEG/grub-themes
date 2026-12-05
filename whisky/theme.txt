@@ -9,30 +9,33 @@ desktop-color: "#170a04"
  text = "THE RESERVE"
  align = "center"
  color = "#e6c688"
- font = "Cinzel Regular 20"
+ font = "Cinzel Regular 18"
 }
 + label {
  top = 16%
  left = 7%
  width = 34%
- text = "EST. 1898 / SELECT A VINTAGE"
+ text = "EST. 1898 / SELECT VINTAGE"
  align = "center"
  color = "#b06c24"
- font = "Cinzel Regular 20"
+ font = "Cinzel Regular 18"
 }
 + boot_menu {
  left = 7%
  top = 27%
  width = 34%
  height = 43%
- item_font = "Cinzel Regular 20"
+ item_font = "Cinzel Regular 18"
  item_color = "#bfa87e"
  selected_item_color = "#ffffff"
  item_height = 62
- item_padding = 24
+ item_padding = 8
  item_spacing = 8
  menu_pixmap_style = "box/frame_*.png"
  selected_item_pixmap_style = "box/sel_*.png"
+ icon_width = 0
+ icon_height = 0
+ item_icon_space = 0
  scrollbar = false
 }
 + label {
@@ -42,7 +45,7 @@ desktop-color: "#170a04"
  text = "UP / DOWN     ENTER / POUR"
  align = "center"
  color = "#b06c24"
- font = "Cinzel Regular 20"
+ font = "Cinzel Regular 18"
 }
 + progress_bar {
  id = "__timeout__"
@@ -55,7 +58,7 @@ desktop-color: "#170a04"
  border_color = "#b06c24"
  text_color = "#e6c688"
  text = "@TIMEOUT_NOTIFICATION_SHORT@"
- font = "Cinzel Regular 20"
+ font = "Cinzel Regular 18"
 }
 
 + image {

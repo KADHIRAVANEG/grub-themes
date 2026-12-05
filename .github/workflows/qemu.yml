@@ -1,0 +1,19 @@
+name: QEMU theme captures
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y qemu-system-x86 ovmf grub-pc-bin grub-efi-amd64-bin xorriso mtools python3-pil
+      - name: Capture all themes in BIOS and UEFI
+        run: python3 tools/qemu-test.py all --engines grub-bios grub-uefi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: qemu-theme-evidence
+          path: artifacts/qemu

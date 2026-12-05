@@ -1,0 +1,702 @@
+[
+  {
+    "slug": "miku",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "miku/background.png",
+        "sha256": "e03eb3bc26f963f43f6da7fa3d207178194ae3c9f44d5aa2b5c7e36673afc33d",
+        "firstRecordedCommit": "ef78053d243e8d4d9863c31f3df832340ad8271d",
+        "metadataKeys": [
+          "dpi",
+          "gamma",
+          "srgb"
+        ]
+      },
+      {
+        "file": "miku/background_ui.png",
+        "sha256": "52d294308bccc1b362af2988baa70d670f166bcd18f27299a6cffa9fc308ab68",
+        "firstRecordedCommit": "bd853b43ed6247d078936f84e681bacb00acfd0b",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "penguin",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "penguin/background.png",
+        "sha256": "7f779de07df1901ca20fb7da0c6018dca36546c869702bc092c5fc3cd4ca49ee",
+        "firstRecordedCommit": "ef78053d243e8d4d9863c31f3df832340ad8271d",
+        "metadataKeys": []
+      },
+      {
+        "file": "penguin/background_ui.png",
+        "sha256": "bb2cc1111d9e37dd2fcfffe28e2c75aeb6a59f949c86680e013cbf9ef5ff336f",
+        "firstRecordedCommit": "bd853b43ed6247d078936f84e681bacb00acfd0b",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "nes",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "nes/background.jpg",
+        "sha256": "d2ea5b2f5ac8a50d0f9bff2eb33e0a5321348b2ed641fe291d07ea99463f4afd",
+        "firstRecordedCommit": "ef78053d243e8d4d9863c31f3df832340ad8271d",
+        "metadataKeys": [
+          "jfif",
+          "jfif_density",
+          "jfif_unit",
+          "jfif_version"
+        ]
+      },
+      {
+        "file": "nes/background_ui.png",
+        "sha256": "1b3ab973f4da606a729662e0287b38bcd9e655516e184f84b113bf99e25f0a1f",
+        "firstRecordedCommit": "bd853b43ed6247d078936f84e681bacb00acfd0b",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "nimbus",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "nimbus/background.png",
+        "sha256": "8723c9fa8ad5a730a8bf0a5a7933a4f3a9eebab94ba9801258d3bd1dc1a68f6d",
+        "firstRecordedCommit": "c840bf5b5939d01e5b133c32be5c443d47cda204",
+        "metadataKeys": [
+          "Raw profile type gif:xmp dataxmp",
+          "chromaticity",
+          "date:create",
+          "date:modify",
+          "date:timestamp"
+        ]
+      },
+      {
+        "file": "nimbus/background_ui.png",
+        "sha256": "f997b9cb564c1bd329a018488b00f943ddd59115de887ccf79b2e6e2996ba190",
+        "firstRecordedCommit": "bd853b43ed6247d078936f84e681bacb00acfd0b",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "street",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "street/background.png",
+        "sha256": "927807e1c37ea40eae87e539b31a868c27a9d3991bb1bc3b634d275fbcc82581",
+        "firstRecordedCommit": "c840bf5b5939d01e5b133c32be5c443d47cda204",
+        "metadataKeys": [
+          "chromaticity",
+          "date:create",
+          "date:modify",
+          "date:timestamp"
+        ]
+      },
+      {
+        "file": "street/background_ui.png",
+        "sha256": "5027e8c5298c0edf1f1ce887fc68b72da65618638248460e0b2fdc86d953dcac",
+        "firstRecordedCommit": "bd853b43ed6247d078936f84e681bacb00acfd0b",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "gas_station",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "gas_station/background.png",
+        "sha256": "3602ec9ad2e5333c8b78b67c7cde18cd620293e525419d78d421c2a70c5ec402",
+        "firstRecordedCommit": "c840bf5b5939d01e5b133c32be5c443d47cda204",
+        "metadataKeys": [
+          "chromaticity",
+          "date:create",
+          "date:modify",
+          "date:timestamp"
+        ]
+      },
+      {
+        "file": "gas_station/background_ui.png",
+        "sha256": "3af8e79376b9c6192ad9b741c2cd9d01a1d3eba0fd76554f9bf5da5dd021f62c",
+        "firstRecordedCommit": "bd853b43ed6247d078936f84e681bacb00acfd0b",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "bmw",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "bmw/background.jpg",
+        "sha256": "f188f36d649f751f5315d402614a7405e20e8f8668aa2ba237904bf2b7f3fa29",
+        "firstRecordedCommit": "ef78053d243e8d4d9863c31f3df832340ad8271d",
+        "metadataKeys": [
+          "comment",
+          "jfif",
+          "jfif_density",
+          "jfif_unit",
+          "jfif_version"
+        ]
+      },
+      {
+        "file": "bmw/background_ui.png",
+        "sha256": "ab0deabfa5c043f8b709b6469669d9536d522b1cc8720855054cda3793f4ae03",
+        "firstRecordedCommit": "bd853b43ed6247d078936f84e681bacb00acfd0b",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "celebrate",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "celebrate/background.jpg",
+        "sha256": "58c1c8f10102e0360b3594e45734ecf4590ff250e3882596b875afa679b7695d",
+        "firstRecordedCommit": "ef78053d243e8d4d9863c31f3df832340ad8271d",
+        "metadataKeys": [
+          "comment",
+          "jfif",
+          "jfif_density",
+          "jfif_unit",
+          "jfif_version"
+        ]
+      },
+      {
+        "file": "celebrate/background_ui.png",
+        "sha256": "b8a7b10d2b67483196485def7c80c0cd997101fde9c3d3a001a0f2db824899ba",
+        "firstRecordedCommit": "bd853b43ed6247d078936f84e681bacb00acfd0b",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "ben",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "ben/background.jpg",
+        "sha256": "3582a1f0961890e3a8917348b409617dabb34df6e8514f4b9fbc57e5740136f5",
+        "firstRecordedCommit": "ef78053d243e8d4d9863c31f3df832340ad8271d",
+        "metadataKeys": [
+          "jfif",
+          "jfif_density",
+          "jfif_unit",
+          "jfif_version"
+        ]
+      },
+      {
+        "file": "ben/background_ui.png",
+        "sha256": "aeeebfe0cba34b088a5720ab1533409ee522d4b56327e074cb1201fb055486eb",
+        "firstRecordedCommit": "bd853b43ed6247d078936f84e681bacb00acfd0b",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "noir",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "noir/background.jpg",
+        "sha256": "d2f1a458b869066cb0af9182bb8eb65072c89c764728e96129f7de9e0822c937",
+        "firstRecordedCommit": "ef78053d243e8d4d9863c31f3df832340ad8271d",
+        "metadataKeys": [
+          "adobe",
+          "adobe_transform",
+          "dpi",
+          "exif",
+          "xmp"
+        ]
+      },
+      {
+        "file": "noir/background_ui.png",
+        "sha256": "d96de6de978ff9e62f225fefb193f226b9403f9b05fe67daf1d7e8eb07f8658c",
+        "firstRecordedCommit": "bd853b43ed6247d078936f84e681bacb00acfd0b",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "motorcycle",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "motorcycle/background.jpg",
+        "sha256": "aff4f8c25549c9a4fbf52646ed5fa0fbb2c4fd5e4ba50d1ba1383184436e18a5",
+        "firstRecordedCommit": "e94f5c66aec0bfe17b12daec94109173a4e85a2a",
+        "metadataKeys": [
+          "dpi",
+          "jfif",
+          "jfif_density",
+          "jfif_unit",
+          "jfif_version"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "spider",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "spider/background.jpg",
+        "sha256": "bc5d3045fe3d48ab78e80b4c303a21192b1f9d68177b24f41e2cd5380407c8fa",
+        "firstRecordedCommit": "e94f5c66aec0bfe17b12daec94109173a4e85a2a",
+        "metadataKeys": [
+          "comment",
+          "dpi",
+          "jfif",
+          "jfif_density",
+          "jfif_unit",
+          "jfif_version"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "comic_spider",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "comic_spider/background.jpg",
+        "sha256": "8007e843ef3dac36f5213bfda79acfb889e961c04bdeefbf5072b8f2e0f5e361",
+        "firstRecordedCommit": "e94f5c66aec0bfe17b12daec94109173a4e85a2a",
+        "metadataKeys": [
+          "jfif",
+          "jfif_density",
+          "jfif_unit",
+          "jfif_version"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "bmw_gtr",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "bmw_gtr/background.jpg",
+        "sha256": "f6ecec1ee27428f32e1c99f5b17f411a05674ea8383e843dd68ea20221745e98",
+        "firstRecordedCommit": "e94f5c66aec0bfe17b12daec94109173a4e85a2a",
+        "metadataKeys": [
+          "jfif",
+          "jfif_density",
+          "jfif_unit",
+          "jfif_version"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "money",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "money/background.jpg",
+        "sha256": "e2e0285133b56dfcaa9dd95877965fdd3bee8513c5c58d0736e8656202c7c799",
+        "firstRecordedCommit": "e94f5c66aec0bfe17b12daec94109173a4e85a2a",
+        "metadataKeys": [
+          "jfif",
+          "jfif_density",
+          "jfif_unit",
+          "jfif_version"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "yorha",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "yorha/background.jpg",
+        "sha256": "3dd587ad18d8e90f45c68b398f4ac3d87ca2f924c083bd9df4fdec59478fbaf7",
+        "firstRecordedCommit": "e94f5c66aec0bfe17b12daec94109173a4e85a2a",
+        "metadataKeys": [
+          "jfif",
+          "jfif_density",
+          "jfif_unit",
+          "jfif_version"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "batman_signal",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "batman_signal/background.jpg",
+        "sha256": "856e41092db0c7eb57035242c9b70e5dbb345e9a939d0d3306b6e022bfeace16",
+        "firstRecordedCommit": "e94f5c66aec0bfe17b12daec94109173a4e85a2a",
+        "metadataKeys": [
+          "dpi",
+          "jfif",
+          "jfif_density",
+          "jfif_unit",
+          "jfif_version"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "whisky",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "whisky/background.jpg",
+        "sha256": "75feb6a5b56dfafc34787a8b42ba0492c472077ab081505617412f7f5d4e27ca",
+        "firstRecordedCommit": "e94f5c66aec0bfe17b12daec94109173a4e85a2a",
+        "metadataKeys": [
+          "dpi",
+          "jfif",
+          "jfif_density",
+          "jfif_unit",
+          "jfif_version"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "batman_city",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "batman_city/background.jpg",
+        "sha256": "b898a5609d99e261b54227066e436809088fcfdd00582c9b9e4d0300cb7bf658",
+        "firstRecordedCommit": "e94f5c66aec0bfe17b12daec94109173a4e85a2a",
+        "metadataKeys": [
+          "dpi",
+          "jfif",
+          "jfif_density",
+          "jfif_unit",
+          "jfif_version"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "thugs",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "thugs/background.png",
+        "sha256": "eb6e08570c453533772565f890ef44d8635aaf14a100b08a5dc35b8e8ab8b5d7",
+        "firstRecordedCommit": "e94f5c66aec0bfe17b12daec94109173a4e85a2a",
+        "metadataKeys": [
+          "dpi",
+          "gamma",
+          "srgb"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "brutalist",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "brutalist/background.png",
+        "sha256": "c9866435fb06c1dc89dd554ddd1158513c230d9f5a3a731f014c54ea0bcc3ab2",
+        "firstRecordedCommit": "43eb33af220bb159c0b659ccdbe1fd6cd8e7af32",
+        "metadataKeys": [
+          "chromaticity",
+          "date:create",
+          "date:modify",
+          "date:timestamp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "wiz",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "wiz/background.png",
+        "sha256": "1448476e965400ede9513a7bf43e0af28bd144797a13907ccd73ee5a6b429d70",
+        "firstRecordedCommit": "31b4117ffc85e603164525eb946b412fee20ba39",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "epaper",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "epaper/background.png",
+        "sha256": "8aae50340c00e9b6249b2352e924de9b5fd6f979eb4870ceef07e81817eed86c",
+        "firstRecordedCommit": "da88e6508812b4ed17c1013ce77dd6eb32afdb1f",
+        "metadataKeys": [
+          "chromaticity",
+          "date:create",
+          "date:modify",
+          "date:timestamp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "blocks",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "blocks/background.png",
+        "sha256": "62cad869c1444ea4f6a02d6216b788c3a18f619f2ba500d7807feec863543aed",
+        "firstRecordedCommit": "d1043c466901c253c485e3a8081c67dd5d31d34a",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "win95",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "win95/background.png",
+        "sha256": "6ba22385be3b3490710dc32a3ddc5d63c0b5af85e66dd0d47da0c9d2fd411296",
+        "firstRecordedCommit": "f599cb279e1708979692fcfd231e35ddb6e6b4e4",
+        "metadataKeys": [
+          "chromaticity",
+          "date:create",
+          "date:modify",
+          "date:timestamp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cassette",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "cassette/background.png",
+        "sha256": "f4338a83e9dedf815ba25478042012b671f5bbcd2b223bbbb0f4da957eaef0de",
+        "firstRecordedCommit": "f599cb279e1708979692fcfd231e35ddb6e6b4e4",
+        "metadataKeys": [
+          "chromaticity",
+          "date:create",
+          "date:modify",
+          "date:timestamp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "blueprint",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "blueprint/background.png",
+        "sha256": "c2f8573b3bd7dc7ca8d76348a501be002f89742e64f6e4fe4d8085428b09c4ba",
+        "firstRecordedCommit": "f599cb279e1708979692fcfd231e35ddb6e6b4e4",
+        "metadataKeys": [
+          "chromaticity",
+          "date:create",
+          "date:modify",
+          "date:timestamp"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nothing",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "nothing/background.png",
+        "sha256": "a791ccce3b0b4d9c14950006c1190dbaa096a9a47884afe499d41510ee753d76",
+        "firstRecordedCommit": "d4d260182f0ebbc22631c0632f534b9fa72c56e2",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "synth",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "synth/background.png",
+        "sha256": "b0bdbcd70425c414c92d99e11c7f93c153713f3f0d95502fec867ed408f4de41",
+        "firstRecordedCommit": "d4d260182f0ebbc22631c0632f534b9fa72c56e2",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "amber",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "amber/background.png",
+        "sha256": "8d2068736431624064f283f6591c6283a75b006df45480dba6d597eb57d55d5f",
+        "firstRecordedCommit": "d4d260182f0ebbc22631c0632f534b9fa72c56e2",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "kyoto",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "kyoto/background.png",
+        "sha256": "9a574a57d2d80eeb382109174622bf552427524ac584d440f1f539dd845d53b8",
+        "firstRecordedCommit": "d4d260182f0ebbc22631c0632f534b9fa72c56e2",
+        "metadataKeys": []
+      }
+    ]
+  },
+  {
+    "slug": "neobrutal",
+    "status": "owner-confirmed",
+    "artist": "KADHIRAVANEG",
+    "originalSource": "Repository owner confirmation during project review, 2026-12-05",
+    "license": "Included in this project with the repository owner\u2019s permission; no separate standard artwork license specified.",
+    "evidence": "Artwork credited to KADHIRAVANEG, based on the repository owner\u2019s confirmation on 2026-12-05.",
+    "assets": [
+      {
+        "file": "neobrutal/background.png",
+        "sha256": "7de334d01e51bbd32d08f5b051ac37e4fa5a9dc5de3cf66b075a3a0f641582c0",
+        "firstRecordedCommit": "d4d260182f0ebbc22631c0632f534b9fa72c56e2",
+        "metadataKeys": []
+      }
+    ]
+  }
+]

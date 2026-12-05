@@ -9,7 +9,7 @@ desktop-color: "#000000"
  text = "ROAD KING"
  align = "left"
  color = "#a01222"
- font = "Orbitron Regular 20"
+ font = "Orbitron Regular 16"
 }
 + label {
  top = 13%
@@ -18,31 +18,34 @@ desktop-color: "#000000"
  text = "IGNITION / READY"
  align = "left"
  color = "#101018"
- font = "Orbitron Regular 20"
+ font = "Orbitron Regular 16"
 }
 + boot_menu {
  left = 4%
  top = 21%
  width = 28%
  height = 39%
- item_font = "Orbitron Regular 20"
+ item_font = "Orbitron Regular 16"
  item_color = "#101018"
  selected_item_color = "#ffffff"
  item_height = 58
- item_padding = 18
+ item_padding = 8
  item_spacing = 7
  menu_pixmap_style = "box/frame_*.png"
  selected_item_pixmap_style = "box/sel_*.png"
+ icon_width = 0
+ icon_height = 0
+ item_icon_space = 0
  scrollbar = false
 }
 + label {
  top = 64%
  left = 4%
  width = 28%
- text = "UP/DOWN  SELECT     ENTER  RIDE"
+ text = "UP/DOWN SELECT / ENTER"
  align = "left"
  color = "#101018"
- font = "Orbitron Regular 20"
+ font = "Orbitron Regular 16"
 }
 + progress_bar {
  id = "__timeout__"
@@ -55,7 +58,7 @@ desktop-color: "#000000"
  border_color = "#101018"
  text_color = "#101018"
  text = "@TIMEOUT_NOTIFICATION_SHORT@"
- font = "Orbitron Regular 20"
+ font = "Orbitron Regular 16"
 }
 
 + image {

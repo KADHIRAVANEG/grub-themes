@@ -38,7 +38,7 @@ Do not bake menu UI, dimming, color grading, or generated artwork into a supplie
 }
 ```
 
-Place the image component before labels and menus so the interactive content is drawn above it. The current layered themes use a 1920×1080 overlay matching their source backgrounds.
+Place the image component after labels and menus: GRUB paints canvas children in reverse source order, so the decorative panel is drawn behind the interactive content. The current layered themes use a 1920×1080 overlay matching their source backgrounds.
 
 ## Creating visibly different layouts
 
@@ -133,3 +133,18 @@ The validation checks backgrounds, referenced image components, styled-box slice
 - No installer or reboot command is used during code-level validation.
 
 GRUB theme syntax reference: <https://www.gnu.org/software/grub/manual/grub/html_node/Theme-file-format.html>
+
+## Manifest integrity and provenance
+
+The generator validates unique safe slugs, required display fields, nonempty
+menu entries, selected-index bounds, rEFInd companion flags, asset containment,
+and a one-to-one match between theme directories and manifest entries.
+
+Each entry records `attribution.artwork` and `attribution.fonts` with a `status`
+(`verified`, `unverified`, or `owner-confirmed` for artwork) and a factual `note`. Do not invent an artist or
+license: leave missing evidence explicitly unverified. Add original source
+URLs and upstream license notices when they are available.
+
+`testing.runs` records engine, resolution, date, and status. The automated VM
+harness creates `captured` entries; reserve `reviewed` for actual visual review.
+See [Testing](TESTING.md) for the complete commands and evidence limitations.

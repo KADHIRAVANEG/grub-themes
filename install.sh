@@ -10,6 +10,7 @@
 #   sudo ./install.sh -u           # uninstall (restore backup of /etc/default/grub)
 #   sudo ./install.sh -u --purge   # uninstall AND delete theme assets from /boot
 #   sudo ./install.sh -r <theme>   # install rEFInd companion theme (native horizontal dock)
+#   sudo ./install.sh --uninstall-refind # disable managed rEFInd theme
 #   sudo ./install.sh -h           # show this help
 #
 # Run from the cloned repo root so it can find theme folders alongside this script.
@@ -23,14 +24,23 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # Theme folders live alongside install.sh at the repo root (miku/, penguin/, etc.)
 THEMES_SRC="$SCRIPT_DIR"
 
-GRUB_DEFAULTS="/etc/default/grub"
+# Tests use an explicit isolated root; normal installs always use system paths.
+SYSTEM_ROOT="${GORGEOUS_ROOT:-}"
+if [[ -n "$SYSTEM_ROOT" ]]; then
+  [[ "$SYSTEM_ROOT" == /* && "$SYSTEM_ROOT" != / && -d "$SYSTEM_ROOT" ]] || { printf 'GORGEOUS_ROOT must be an existing absolute sandbox directory\n' >&2; exit 1; }
+  SYSTEM_ROOT="$(realpath "$SYSTEM_ROOT")"
+  [[ "$SYSTEM_ROOT" != / ]] || { printf "sandbox root cannot resolve to /\n" >&2; exit 1; }
+fi
+GRUB_DEFAULTS="$SYSTEM_ROOT/etc/default/grub"
 BACKUP="$GRUB_DEFAULTS.gorgeous.bak"
 
 # Resolve GRUB boot directory — Debian/Ubuntu/Arch vs Fedora/RHEL
-if   [[ -d /boot/grub  ]]; then GRUB_DIR="/boot/grub";  GRUB_CFG="/boot/grub/grub.cfg"
-elif [[ -d /boot/grub2 ]]; then GRUB_DIR="/boot/grub2"; GRUB_CFG="/boot/grub2/grub.cfg"
-else                             GRUB_DIR="/boot/grub";  GRUB_CFG="/boot/grub/grub.cfg"
+if [[ -d "$SYSTEM_ROOT/boot/grub2" && ! -d "$SYSTEM_ROOT/boot/grub" ]]; then
+  GRUB_DIR="$SYSTEM_ROOT/boot/grub2"
+else
+  GRUB_DIR="$SYSTEM_ROOT/boot/grub"
 fi
+GRUB_CFG="$GRUB_DIR/grub.cfg"
 
 THEMES_DST="$GRUB_DIR/themes"
 
@@ -50,43 +60,105 @@ ok()   { printf "%b %s\n" "${c_grn}✓${c_rst}" "$*"; }
 warn() { printf "%b %s\n" "${c_ylw}!${c_rst}" "$*"; }
 
 require_root() {
-  [[ "$(id -u)" -eq 0 ]] || die "must be run as root — try: sudo $0"
+  [[ -n "$SYSTEM_ROOT" || "$(id -u)" -eq 0 ]] || die "must be run as root — try: sudo $0"
 }
 
 # ── Cleanup trap ─────────────────────────────────────────────────────────────
 # If the script aborts mid-copy, remove the partially-written theme dir so
 # /boot is never left in a broken state.
 
+# One journal covers GRUB install/uninstall and rEFInd. Keep snapshots until commit.
+_TX_DIR=""
+_TX_CONFIG=""
+_TX_CFG=""
+_TX_CFG_EXISTED=0
 _INSTALL_DST=""
 _INSTALL_NEW=""
 _INSTALL_OLD=""
 _INSTALL_SWAPPED=0
-_GRUB_CONFIG_SNAPSHOT=""
-_GRUB_CFG_SNAPSHOT=""
+
+begin_transaction() {
+  local config="$1" generated="${2:-}"
+  _TX_DIR=$(mktemp -d "$(dirname "$config")/.gorgeous-tx.XXXXXX")
+  cp -a -- "$config" "$_TX_DIR/defaults"
+  _TX_CONFIG="$config"
+  _TX_CFG_EXISTED=0
+  if [[ -n "$generated" && -f "$generated" ]]; then
+    cp -a -- "$generated" "$_TX_DIR/generated"
+    _TX_CFG_EXISTED=1
+  fi
+  _TX_CFG="$generated"
+}
+
+commit_transaction() {
+  # Stop rollback before disposing of snapshots: cleanup failure must not undo a commit.
+  _TX_CONFIG=""
+  _TX_CFG=""
+  _INSTALL_SWAPPED=0
+  [[ -z "$_INSTALL_OLD" ]] || rm -rf -- "${_INSTALL_OLD%/theme}"
+  [[ -z "$_TX_DIR" ]] || rm -rf -- "$_TX_DIR"
+  _TX_DIR=""
+  _INSTALL_DST=""
+  _INSTALL_OLD=""
+}
+
 _cleanup() {
-  local ec=$?
-  if [[ $ec -ne 0 && -n "$_INSTALL_DST" ]]; then
-    warn "install failed — rolling back theme files and configuration"
-    [[ -n "$_INSTALL_NEW" && -e "$_INSTALL_NEW" ]] && rm -rf -- "$_INSTALL_NEW"
-    if (( _INSTALL_SWAPPED == 1 )); then
-      [[ -e "$_INSTALL_DST" ]] && rm -rf -- "$_INSTALL_DST"
-      if [[ -n "$_INSTALL_OLD" && -e "$_INSTALL_OLD" ]]; then
-        mv -- "$_INSTALL_OLD" "$_INSTALL_DST"
+  local ec=$? rollback_failed=0
+  trap - EXIT
+  if (( ec != 0 )); then
+    set +e
+    if [[ -n "$_TX_CONFIG" ]]; then
+      cp -a -- "$_TX_DIR/defaults" "$_TX_CONFIG" || rollback_failed=1
+    fi
+    if [[ -n "$_TX_CFG" ]]; then
+      if (( _TX_CFG_EXISTED )); then
+        cp -a -- "$_TX_DIR/generated" "$_TX_CFG" || rollback_failed=1
+      else
+        rm -f -- "$_TX_CFG" || rollback_failed=1
       fi
     fi
-    if [[ -n "$_GRUB_CONFIG_SNAPSHOT" && -f "$_GRUB_CONFIG_SNAPSHOT" ]]; then
-      cp -a -- "$_GRUB_CONFIG_SNAPSHOT" "$GRUB_DEFAULTS"
-      rm -f -- "$_GRUB_CONFIG_SNAPSHOT"
+    if (( _INSTALL_SWAPPED )); then rm -rf -- "$_INSTALL_DST" || rollback_failed=1; fi
+    if [[ -n "$_INSTALL_OLD" && -d "$_INSTALL_OLD" && ! -e "$_INSTALL_DST" ]]; then
+      mv -- "$_INSTALL_OLD" "$_INSTALL_DST" || rollback_failed=1
+      rmdir -- "${_INSTALL_OLD%/theme}" || rollback_failed=1
     fi
-    if [[ -n "$_GRUB_CFG_SNAPSHOT" && -f "$_GRUB_CFG_SNAPSHOT" ]]; then
-      cp -a -- "$_GRUB_CFG_SNAPSHOT" "$GRUB_CFG"
-      rm -f -- "$_GRUB_CFG_SNAPSHOT"
+    if (( rollback_failed )); then
+      warn "rollback incomplete; recovery snapshots retained at $_TX_DIR; previous assets: $_INSTALL_OLD"
+    elif [[ -n "$_TX_CONFIG$_INSTALL_DST" ]]; then
+      warn "operation failed; restored previous configuration and theme"
     fi
   fi
-  [[ -n "${_GRUB_CONFIG_SNAPSHOT:-}" && -f "$_GRUB_CONFIG_SNAPSHOT" ]] && rm -f -- "$_GRUB_CONFIG_SNAPSHOT"
-  [[ -n "${_GRUB_CFG_SNAPSHOT:-}" && -f "$_GRUB_CFG_SNAPSHOT" ]] && rm -f -- "$_GRUB_CFG_SNAPSHOT"
+  [[ -z "$_INSTALL_NEW" ]] || rm -rf -- "$_INSTALL_NEW"
+  if (( rollback_failed == 0 )) && [[ -n "$_TX_DIR" ]]; then rm -rf -- "$_TX_DIR"; fi
+  exit "$ec"
 }
 trap _cleanup EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+
+validate_slug() {
+  [[ "$1" =~ ^[a-zA-Z0-9][a-zA-Z0-9_-]*$ ]] || die "invalid theme name: '$1'"
+}
+
+stage_theme() {
+  local theme="$1" parent="$2"
+  mkdir -p -- "$parent"
+  _INSTALL_DST="$parent/$theme"
+  _INSTALL_NEW=$(mktemp -d "$parent/.gorgeous-$theme.new.XXXXXX")
+  cp -rL -- "$THEMES_SRC/$theme/." "$_INSTALL_NEW/"
+  [[ -n "$SYSTEM_ROOT" ]] || chown -R root:root "$_INSTALL_NEW"
+  chmod -R u=rwX,go=rX "$_INSTALL_NEW"
+  [[ -s "$_INSTALL_NEW/theme.txt" ]] || die "copied theme failed validation"
+  if [[ -e "$_INSTALL_DST" ]]; then
+    local holder
+    holder=$(mktemp -d "$parent/.gorgeous-$theme.old.XXXXXX")
+    _INSTALL_OLD="$holder/theme"
+    mv -- "$_INSTALL_DST" "$_INSTALL_OLD"
+  fi
+  mv -- "$_INSTALL_NEW" "$_INSTALL_DST"
+  _INSTALL_NEW=""
+  _INSTALL_SWAPPED=1
+}
 
 # ── Theme discovery ──────────────────────────────────────────────────────────
 
@@ -105,7 +177,10 @@ list_themes() {
 
 _UPDATE_CMD=()
 detect_update_cmd() {
-  if   command -v update-grub    >/dev/null 2>&1; then _UPDATE_CMD=(update-grub)
+  if [[ -n "$SYSTEM_ROOT" ]]; then
+    [[ -n "${GORGEOUS_UPDATE_CMD:-}" && -x "$GORGEOUS_UPDATE_CMD" ]] || die "sandbox requires GORGEOUS_UPDATE_CMD"
+    _UPDATE_CMD=("$GORGEOUS_UPDATE_CMD")
+  elif command -v update-grub    >/dev/null 2>&1; then _UPDATE_CMD=(update-grub)
   elif command -v grub-mkconfig  >/dev/null 2>&1; then _UPDATE_CMD=(grub-mkconfig  -o "$GRUB_CFG")
   elif command -v grub2-mkconfig >/dev/null 2>&1; then _UPDATE_CMD=(grub2-mkconfig -o "$GRUB_CFG")
   else die "no GRUB config tool found (need update-grub, grub-mkconfig, or grub2-mkconfig)"
@@ -199,40 +274,9 @@ install_theme() {
     warn "Use 'sudo $0 -u' to restore your original config at any time."
   fi
 
-  # Stage alongside the destination and retain the old copy until grub-mkconfig
-  # succeeds, so an interrupted reinstall can be rolled back.
-  local dst="$THEMES_DST/$theme"
-  local new_dst old_dst
-  new_dst=$(mktemp -d "${THEMES_DST}/.gorgeous-${theme}.new.XXXXXX")
-  old_dst=$(mktemp -u "${THEMES_DST}/.gorgeous-${theme}.old.XXXXXX")
-  _INSTALL_DST="$dst"
-  _INSTALL_NEW="$new_dst"
-  _INSTALL_OLD=""
-  _INSTALL_SWAPPED=0
-
-  install -d -m 0755 "$new_dst"
-  cp -rL "$src_dir/." "$new_dst/"
-  chown -R root:root "$new_dst"
-  chmod -R u=rwX,go=rX "$new_dst"
-  [[ -s "$new_dst/theme.txt" ]] || die "copied theme failed validation"
-  if [[ -e "$dst" ]]; then
-    mv -- "$dst" "$old_dst"
-    _INSTALL_OLD="$old_dst"
-  fi
-  mv -- "$new_dst" "$dst"
-  _INSTALL_NEW=""
-  _INSTALL_SWAPPED=1
-  ok "installed theme assets → $dst"
-
-  # Update /etc/default/grub with transaction snapshot
-  _GRUB_CONFIG_SNAPSHOT=$(mktemp "${GRUB_DEFAULTS}.gorgeous.snapshot.XXXXXX")
-  cp -a -- "$GRUB_DEFAULTS" "$_GRUB_CONFIG_SNAPSHOT"
-
-  # Snapshot existing grub.cfg in case grub-mkconfig fails
-  if [[ -f "$GRUB_CFG" ]]; then
-    _GRUB_CFG_SNAPSHOT=$(mktemp "${GRUB_DIR}/.gorgeous-grub-cfg.snapshot.XXXXXX")
-    cp -a -- "$GRUB_CFG" "$_GRUB_CFG_SNAPSHOT"
-  fi
+  begin_transaction "$GRUB_DEFAULTS" "$GRUB_CFG"
+  stage_theme "$theme" "$THEMES_DST"
+  local dst="$_INSTALL_DST"
 
   set_grub_var GRUB_THEME            "$dst/theme.txt" "$GRUB_DEFAULTS"
   if [[ -n "${BOOT_TIMEOUT:-}" ]]; then
@@ -255,14 +299,7 @@ install_theme() {
   warn "then run: sudo update-grub"
 
   run_update_grub
-  [[ -n "$_INSTALL_OLD" && -e "$_INSTALL_OLD" ]] && rm -rf -- "$_INSTALL_OLD"
-  rm -f -- "$_GRUB_CONFIG_SNAPSHOT"
-  [[ -n "$_GRUB_CFG_SNAPSHOT" && -f "$_GRUB_CFG_SNAPSHOT" ]] && rm -f -- "$_GRUB_CFG_SNAPSHOT"
-  _INSTALL_DST=""
-  _INSTALL_OLD=""
-  _INSTALL_SWAPPED=0
-  _GRUB_CONFIG_SNAPSHOT=""
-  _GRUB_CFG_SNAPSHOT=""
+  commit_transaction
   ok "theme '$theme' is active — reboot to see it!"
 }
 
@@ -271,6 +308,9 @@ install_theme() {
 uninstall() {
   local purge="${1:-}"
   require_root
+  [[ -z "$purge" || "$purge" == --purge ]] || die "unknown uninstall option: $purge"
+  detect_update_cmd
+  begin_transaction "$GRUB_DEFAULTS" "$GRUB_CFG"
 
   if [[ -f "$BACKUP" ]]; then
     cp -a "$BACKUP" "$GRUB_DEFAULTS"
@@ -283,10 +323,17 @@ uninstall() {
     fi
   fi
 
+  run_update_grub
+  commit_transaction
+
   if [[ "$purge" == "--purge" ]]; then
     local theme removed=0
     while IFS= read -r theme; do
       if [[ -d "$THEMES_DST/$theme" ]]; then
+        if sed -n '/^[[:space:]]*GRUB_THEME=/p' "$GRUB_DEFAULTS" | grep -Fq -- "/themes/$theme/"; then
+          warn "retaining '$theme': restored configuration still uses it"
+          continue
+        fi
         rm -rf -- "${THEMES_DST:?}/${theme:?}"
         ok "removed $THEMES_DST/$theme"
         removed=1
@@ -298,7 +345,6 @@ uninstall() {
     info "  sudo $0 -u --purge"
   fi
 
-  run_update_grub
   ok "GRUB config regenerated."
 }
 
@@ -334,42 +380,50 @@ interactive_pick() {
 # ── Usage ─────────────────────────────────────────────────────────────────────
 
 usage() {
-  sed -n '2,13p' "$0" | sed 's/^# \{0,1\}//'
+  sed -n '2,14p' "$0" | sed 's/^# \{0,1\}//'
+}
+
+find_refind() {
+  local cand
+  for cand in "$SYSTEM_ROOT/boot/efi/EFI/refind" "$SYSTEM_ROOT/boot/EFI/refind" "$SYSTEM_ROOT/efi/EFI/refind"; do
+    if [[ -f "$cand/refind.conf" ]]; then printf '%s\n' "$cand"; return; fi
+  done
+  die "rEFInd installation with refind.conf not found"
+}
+
+# Only replace includes owned by this installer; retain unrelated user includes.
+remove_refind_include() {
+  local conf="$1"
+  sed -i '/^# BEGIN Gorgeous GRUB$/,/^# END Gorgeous GRUB$/d' "$conf"
+  # Migrate legacy includes only when immediately preceded by our old marker.
+  sed -i '/^# Gorgeous rEFInd Theme$/{N; /\ninclude themes\/[a-zA-Z0-9_-]*\/refind\/theme.conf$/d;}' "$conf"
 }
 
 install_refind() {
-  local theme="${1:-nimbus}"
-  local src_dir="$THEMES_SRC/$theme"
+  local theme="${1:-nimbus}" refind_dir conf
+  validate_slug "$theme"
   require_root
+  [[ -s "$THEMES_SRC/$theme/refind/theme.conf" ]] || die "theme '$theme' has no rEFInd companion"
+  refind_dir=$(find_refind)
+  conf="$refind_dir/refind.conf"
+  [[ -f "$conf.gorgeous.bak" ]] || cp -a -- "$conf" "$conf.gorgeous.bak"
+  begin_transaction "$conf"
+  stage_theme "$theme" "$refind_dir/themes"
+  remove_refind_include "$conf"
+  printf '\n# BEGIN Gorgeous GRUB\ninclude themes/%s/refind/theme.conf\n# END Gorgeous GRUB\n' "$theme" >> "$conf"
+  commit_transaction
+  ok "rEFInd theme '$theme' activated"
+}
 
-  [[ -d "$src_dir" ]] || die "unknown theme: '$theme'"
-  [[ -d "$src_dir/refind" ]] || die "theme '$theme' does not have a rEFInd companion configuration"
-
-  local refind_dir=""
-  local cand
-  for cand in /boot/efi/EFI/refind /boot/EFI/refind /efi/EFI/refind; do
-    if [[ -d "$cand" ]]; then
-      refind_dir="$cand"
-      break
-    fi
-  done
-
-  [[ -n "$refind_dir" ]] || die "rEFInd installation not found in /boot/efi/EFI/refind or /efi/EFI/refind"
-
-  local target_theme_dir="$refind_dir/themes/$theme"
-  install -d -m 0755 "$target_theme_dir"
-  cp -rL "$src_dir/." "$target_theme_dir/"
-  chown -R root:root "$target_theme_dir"
-  chmod -R u=rwX,go=rX "$target_theme_dir"
-
-  local conf="$refind_dir/refind.conf"
-  if [[ -f "$conf" ]]; then
-    if ! grep -qE "include[[:space:]]+themes/${theme}/" "$conf"; then
-      printf '\n# Gorgeous rEFInd Theme\ninclude themes/%s/refind/theme.conf\n' "$theme" >> "$conf"
-      ok "added include directive to $conf"
-    fi
-  fi
-  ok "rEFInd companion theme '$theme' installed to $target_theme_dir"
+uninstall_refind() {
+  local refind_dir conf
+  require_root
+  refind_dir=$(find_refind)
+  conf="$refind_dir/refind.conf"
+  begin_transaction "$conf"
+  remove_refind_include "$conf"
+  commit_transaction
+  ok "removed managed rEFInd theme include; assets retained"
 }
 
 # ── Entry point ───────────────────────────────────────────────────────────────
@@ -390,6 +444,7 @@ main() {
         ;;
     -l|--list)      list_themes ;;
     -r|--refind)    install_refind "${2:-nimbus}" ;;
+    --uninstall-refind) uninstall_refind ;;
     -u|--uninstall) uninstall "${2:-}" ;;
     -h|--help)      usage ;;
     "")             interactive_pick ;;
@@ -398,4 +453,4 @@ main() {
   esac
 }
 
-main "$@"
+if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then main "$@"; fi

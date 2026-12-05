@@ -1,41 +1,18 @@
-name: ShellCheck
-
-on:
-  push:
-    paths:
-      - 'install.sh'
-      - 'tests/validate.sh'
-      - 'themes.json'
-      - '*/theme.txt'
-      - 'app.js'
-      - 'catalog.generated.js'
-      - 'tools/generate-catalog.mjs'
-      - '.github/workflows/shellcheck.yml'
-  pull_request:
-    paths:
-      - 'install.sh'
-      - 'tests/validate.sh'
-      - 'themes.json'
-      - '*/theme.txt'
-      - 'app.js'
-      - 'catalog.generated.js'
-      - 'tools/generate-catalog.mjs'
-
+name: Validate
+on: [push, pull_request, workflow_call]
+permissions:
+  contents: read
 jobs:
-  shellcheck:
-    name: Lint install.sh
+  validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Run ShellCheck
-        uses: ludeeus/action-shellcheck@00cae500b08a931fb5698e11e79bfbd38e612a38 # v2.0.0
-        env:
-          # SC2034 = unused variable (false positives on colour vars when TTY check strips them)
-          SHELLCHECK_OPTS: -e SC2034
+      - uses: actions/setup-node@v4
         with:
-          scandir: '.'
-          severity: warning
-
-      - name: Validate theme assets and manifest
-        run: bash tests/validate.sh
+          node-version: '22'
+          cache: npm
+      - run: sudo apt-get update && sudo apt-get install -y shellcheck jq
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: bash tools/test-env.sh check
+      - run: npm run test:browser

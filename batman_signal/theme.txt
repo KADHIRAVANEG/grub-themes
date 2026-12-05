@@ -9,7 +9,7 @@ desktop-color: "#000000"
  text = "GOTHAM"
  align = "left"
  color = "#e8940c"
- font = "Archivo Black Regular 24"
+ font = "Archivo Black Regular 18"
 }
 + label {
  top = 27%
@@ -18,20 +18,23 @@ desktop-color: "#000000"
  text = "THE SIGNAL IS ACTIVE"
  align = "left"
  color = "#eeeeee"
- font = "Archivo Black Regular 24"
+ font = "Archivo Black Regular 18"
 }
 + boot_menu {
  left = 8%
  top = 38%
  width = 31%
  height = 36%
- item_font = "Archivo Black Regular 24"
+ item_font = "Archivo Black Regular 18"
  item_color = "#777777"
  selected_item_color = "#111111"
  item_height = 56
- item_padding = 16
+ item_padding = 8
  item_spacing = 6
  selected_item_pixmap_style = "box/sel_*.png"
+ icon_width = 0
+ icon_height = 0
+ item_icon_space = 0
  scrollbar = false
 }
 + label {
@@ -41,7 +44,7 @@ desktop-color: "#000000"
  text = "ENTER / ANSWER THE CALL"
  align = "left"
  color = "#e8940c"
- font = "Archivo Black Regular 24"
+ font = "Archivo Black Regular 18"
 }
 + progress_bar {
  id = "__timeout__"
@@ -54,7 +57,7 @@ desktop-color: "#000000"
  border_color = "#e8940c"
  text_color = "#eeeeee"
  text = "@TIMEOUT_NOTIFICATION_SHORT@"
- font = "Archivo Black Regular 24"
+ font = "Archivo Black Regular 18"
 }
 
 + image {

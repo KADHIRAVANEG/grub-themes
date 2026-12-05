@@ -8,55 +8,68 @@
   <meta name="description" content="A curated collection of GRUB configurations and themes for Linux. Pick one, copy a single command, reboot beautifully." />
   <meta property="og:title" content="Gorgeous GRUB" />
   <meta property="og:description" content="Hand-crafted GRUB2 boot menu themes with a one-command installer." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&family=VT323&family=Press+Start+2P&family=Orbitron:wght@500;700;900&family=Major+Mono+Display&family=Share+Tech+Mono&family=Cinzel:wght@600;800&family=DotGothic16&family=IBM+Plex+Mono:wght@400;600&family=Archivo+Black&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=5" />
+  <script>
+    (() => {
+      let mode;
+      try { mode = localStorage.getItem('grub-color-mode'); } catch {}
+      document.documentElement.dataset.colorMode = mode === 'dark' || mode === 'light'
+        ? mode : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css?v=15" />
 </head>
 <body>
+  <a class="skip-link" href="#themes">Skip to themes</a>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="#top" id="top">
-        <span class="brand-bar"></span>
+        <span class="brand-symbol" aria-hidden="true">g<span>_</span></span>
         <span class="brand-stack">
-          <span class="brand-name">JOKER53's GRUB</span>
-          <span class="brand-sub">a curated collection</span>
+          <span class="brand-name">JOKER53’s GRUB</span>
+          <span class="brand-sub">Boot with character.</span>
         </span>
       </a>
       <nav class="site-nav">
-        <a href="#themes" class="active">BROWSE</a>
-        <a href="#install">INSTALL</a>
-        <a href="https://github.com/KADHIRAVANEG/grub-themes/" target="_blank" rel="noreferrer">GITHUB <span class="arrow">↗</span></a>
+        <a href="#themes" class="active">Themes</a>
+        <a href="#install">How to install</a>
+        <a href="https://github.com/KADHIRAVANEG/grub-themes/" target="_blank" rel="noreferrer">GitHub <span class="arrow">↗</span></a>
+        <button type="button" id="color-mode-toggle" class="color-mode-toggle" aria-label="Switch to dark mode" aria-pressed="false">Dark mode</button>
       </nav>
     </div>
   </header>
 
   <main>
     <section class="hero">
-      <div class="wrap">
-        <p class="path-marker"><span class="bar"></span><span class="cursor">_</span> /boot/grub/themes</p>
-        <h1 class="hero-title">Boot <span class="accent">beautifully.</span></h1>
-        <p class="lede">
-          A curated collection of GRUB configurations and themes for Linux.
-          Pick one, copy a single command, and your bootloader is reborn
-          before the next power cycle.
-        </p>
-        <div class="cta">
-          <a class="btn btn-primary" href="#install">$ ./install.sh</a>
-          <a class="btn btn-ghost" href="#themes"><span id="cta-count">browse</span> configs</a>
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="hero-intro"><span class="status-dot" aria-hidden="true"></span> A little personality, before the OS.</p>
+          <h1 class="hero-title">Your machine.<br>Your first<br>impression.</h1>
+          <p class="lede">A collection of boot screens for people who make Linux their own. Find your style. Take it for a test drive.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#themes"><span id="cta-count">Browse</span> themes <span aria-hidden="true">↗</span></a>
+            <a class="hero-install-link" href="#install">Installation guide</a>
+          </div>
         </div>
+        <figure class="hero-display">
+          <div class="monitor-shell"><div class="monitor-bar"><span></span><span></span><span></span><span class="monitor-title">A different kind of startup screen</span></div><button type="button" id="hero-theme-preview" class="hero-theme-preview" aria-label="Open featured theme preview"></button><div class="monitor-chin"><span></span></div></div>
+          <div class="monitor-stand" aria-hidden="true"></div>
+          <figcaption><span class="featured-name">Nimbus</span><span class="featured-controls"><span id="featured-position"></span><button type="button" id="hero-autoplay-toggle">Pause slideshow</button></span></figcaption>
+        </figure>
       </div>
     </section>
-
-    <hr class="rule" />
+    <div class="collection-note wrap"><span>Small change. A much better boot.</span><p>GRUB themes <span aria-hidden="true">/</span> rEFInd companions <span aria-hidden="true">/</span> Open source</p></div>
 
     <section id="themes" class="themes">
       <div class="wrap">
+        <div class="collection-heading"><div><h2>The collection</h2><p>Pick a screen that feels like you.</p></div><a href="#install">New to GRUB? Start here <span aria-hidden="true">↗</span></a></div>
         <div class="filter-bar">
-          <input id="search" type="search" class="search" placeholder="grep configs... (press /)" autocomplete="off" />
-          <div class="tags" id="tags"></div>
+          <div class="search-control"><label for="search">Find a theme</label>
+          <input id="search" type="search" class="search" placeholder="Name, style, or color… ( / to search )" autocomplete="off" /></div>
+          <div class="engine-control"><label for="engine-filter">Bootloader</label><select id="engine-filter"><option value="all">All themes</option><option value="refind">With rEFInd companion</option></select></div>
+
         </div>
 
+        <div class="browse-summary"><div class="tags" id="tags" aria-label="Theme styles"></div><p id="result-count" role="status"></p></div>
         <div class="grid" id="theme-grid" aria-live="polite">
           <p class="loading">Loading themes…</p>
         </div>
@@ -65,8 +78,8 @@
 
     <section id="install" class="install">
       <div class="wrap">
-        <h2><span class="hash">##</span> Install</h2>
-        <p class="section-sub">Cards show the static 1920×1080 image used by GRUB. GIF motion in source artwork is website-only: standard GRUB themes do not animate backgrounds. The installer backs up <code>/etc/default/grub</code> automatically.</p>
+        <h2>A fresh start.<br>Three commands away.</h2>
+        <p class="section-sub">Previews combine each theme’s artwork and configuration. Browser fonts and rendering can differ from GRUB; use the QEMU test tools to inspect the real bootloader. GIF motion in source artwork is website-only: standard GRUB themes do not animate backgrounds. The installer backs up <code>/etc/default/grub</code> automatically.</p>
         <pre class="block"><code>git clone https://github.com/KADHIRAVANEG/grub-themes gorgeous-grub
 cd gorgeous-grub
 chmod +x install.sh
@@ -86,21 +99,22 @@ sudo ./install.sh -u             <span class="cmt"># restore previous config</sp
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <span>MIT · backgrounds belong to their respective artists</span>
+      <span>Code: MIT · artwork: KADHIRAVANEG</span>
       <span>made for the linux community</span>
     </div>
   </footer>
 
   <!-- Theme detail modal -->
-  <dialog id="theme-modal" class="modal">
+  <dialog id="theme-modal" class="modal" aria-labelledby="theme-modal-title">
     <article class="modal-card">
       <header class="modal-head">
         <div>
           <p class="modal-eyebrow" data-field="layout"></p>
-          <h3 data-field="title"></h3>
+          <h3 id="theme-modal-title" data-field="title"></h3>
         </div>
         <button type="button" class="modal-close" aria-label="Close" data-close>×</button>
       </header>
+      <div class="preview-toolbar"><label for="preview-resolution">GRUB preview resolution</label><select id="preview-resolution"><option value="1920x1080">1920 × 1080</option><option value="1280x720">1280 × 720</option><option value="1024x768">1024 × 768</option></select><span>Browser approximation</span></div>
       <div class="modal-preview" data-field="preview"></div>
       <div class="test-drive-bar">
         <div class="test-drive-controls">
@@ -114,6 +128,7 @@ sudo ./install.sh -u             <span class="cmt"># restore previous config</sp
       </div>
       <div class="modal-body">
         <p data-field="tagline"></p>
+        <details class="theme-details"><summary>Test evidence and asset credits</summary><p id="theme-evidence"></p><p id="theme-attribution"></p></details>
         <div id="modal-refind-note" class="refind-callout" style="display:none"></div>
         <h4>Install just this theme</h4>
         <div class="cmd-row">
@@ -126,7 +141,7 @@ sudo ./install.sh -u             <span class="cmt"># restore previous config</sp
     </article>
   </dialog>
 
-  <script src="./catalog.generated.js?v=5"></script>
-  <script src="./app.js?v=5"></script>
+  <script src="./catalog.generated.js?v=15"></script>
+  <script src="./app.js?v=15"></script>
 </body>
 </html>

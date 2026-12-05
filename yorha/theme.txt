@@ -9,7 +9,7 @@ desktop-color: "#eeeeee"
  text = "YoRHa"
  align = "right"
  color = "#202025"
- font = "Space Grotesk Regular 20"
+ font = "Space Grotesk Regular 16"
 }
 + label {
  top = 15%
@@ -17,21 +17,24 @@ desktop-color: "#eeeeee"
  width = 22%
  text = "BOOT SEQUENCE 2B"
  align = "right"
- color = "#77777c"
- font = "Space Grotesk Regular 20"
+ color = "#303036"
+ font = "Space Grotesk Regular 16"
 }
 + boot_menu {
  left = 71%
  top = 29%
  width = 23%
  height = 39%
- item_font = "Space Grotesk Regular 20"
- item_color = "#77777c"
+ item_font = "Space Grotesk Regular 16"
+ item_color = "#303036"
  selected_item_color = "#ffffff"
  item_height = 42
- item_padding = 16
+ item_padding = 8
  item_spacing = 18
  selected_item_pixmap_style = "box/sel_*.png"
+ icon_width = 0
+ icon_height = 0
+ item_icon_space = 0
  scrollbar = false
 }
 + label {
@@ -41,7 +44,7 @@ desktop-color: "#eeeeee"
  text = "SYSTEM CHECK / COMPLETE"
  align = "right"
  color = "#202025"
- font = "Space Grotesk Regular 20"
+ font = "Space Grotesk Regular 16"
 }
 + progress_bar {
  id = "__timeout__"
@@ -54,7 +57,7 @@ desktop-color: "#eeeeee"
  border_color = "#202025"
  text_color = "#202025"
  text = "@TIMEOUT_NOTIFICATION_SHORT@"
- font = "Space Grotesk Regular 20"
+ font = "Space Grotesk Regular 16"
 }
 
 + image {

@@ -1,3 +1,4 @@
+import { validateManifest } from "./manifest.mjs";
 import { existsSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
@@ -7,7 +8,20 @@ const repoDir = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const output = resolve(process.argv[2] || resolve(repoDir, "catalog.generated.js"));
 const themes = JSON.parse(await readFile(resolve(repoDir, "themes.json"), "utf8"));
 
+validateManifest(themes, repoDir);
+
 for (const theme of themes) {
+  theme.boxMetrics = {};
+  for (const match of (await readFile(resolve(repoDir, theme.slug, "theme.txt"), "utf8")).matchAll(/(?:menu_pixmap_style|(?:selected_)?item_pixmap_style)\s*=\s*"([^"]+)"/g)) {
+    const pattern = match[1];
+    const dimensions = async part => {
+      const png = await readFile(resolve(repoDir, theme.slug, pattern.replace("*", part)));
+      if (png.subarray(1, 4).toString() !== "PNG") throw new Error(`Expected PNG styled box: ${pattern}`);
+      return [png.readUInt32BE(16), png.readUInt32BE(20)];
+    };
+    const nw = await dimensions("nw"), se = await dimensions("se");
+    theme.boxMetrics[pattern] = { left: nw[0], top: nw[1], right: se[0], bottom: se[1] };
+  }
   theme.themeText = await readFile(resolve(repoDir, theme.slug, "theme.txt"), "utf8");
   const refindPath = resolve(repoDir, theme.slug, "refind", "theme.conf");
   if (existsSync(refindPath)) {

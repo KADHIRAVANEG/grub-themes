@@ -32,6 +32,81 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Major Mono Display. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "miku/fonts/MajorMono-14.pf2",
+            "family": "Major Mono Display",
+            "license": "OFL-1.1",
+            "notice": "miku/fonts/licenses/MajorMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/majormonodisplay/OFL.txt"
+          },
+          {
+            "file": "miku/fonts/MajorMono-18.pf2",
+            "family": "Major Mono Display",
+            "license": "OFL-1.1",
+            "notice": "miku/fonts/licenses/MajorMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/majormonodisplay/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/miku-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/miku-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/miku-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/miku-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text:    \"\"\ndesktop-image: \"background_ui.png\"\ndesktop-color: \"#0a0a1a\"\n\n+ boot_menu {\n    left                       = 33%\n    top                        = 20%\n    width                      = 35%\n    height                     = 36%\n    item_font                  = \"Major Mono Display Regular 18\"\n    item_color                 = \"#cfefff\"\n    selected_item_color        = \"#000000\"\n    item_height                = 52\n    item_padding               = 14\n    item_spacing               = 4\n    selected_item_pixmap_style = \"box/sel_*.png\"\n    scrollbar                  = false\n}\n+ progress_bar {\n    id           = \"__timeout__\"\n    left         = 33%\n    top          = 94%\n    width        = 35%\n    height       = 4\n    fg_color     = \"#00f0ff\"\n    bg_color     = \"#0a1a2a\"\n    border_color = \"#86f6ff\"\n    text_color   = \"#86f6ff\"\n    text         = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n    font         = \"Major Mono Display Regular 14\"\n}\n"
   },
   {
@@ -66,6 +141,81 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "penguin/fonts/IBMPlex-18.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "penguin/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "penguin/fonts/IBMPlex-24.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "penguin/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/penguin-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/penguin-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/penguin-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/penguin-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text:    \"\"\ndesktop-image: \"background_ui.png\"\ndesktop-color: \"#101418\"\n\n+ boot_menu {\n    left                       = 30%\n    top                        = 21%\n    width                      = 38%\n    height                     = 49%\n    item_font                  = \"IBM Plex Mono Regular 18\"\n    item_color                 = \"#dddddd\"\n    selected_item_color        = \"#ffffff\"\n    item_height                = 52\n    item_padding               = 14\n    item_spacing               = 4\n    selected_item_pixmap_style = \"box/sel_*.png\"\n    scrollbar                  = false\n}\n+ progress_bar {\n    id           = \"__timeout__\"\n    left         = 30%\n    top          = 95%\n    width        = 38%\n    height       = 4\n    fg_color     = \"#ff7a18\"\n    bg_color     = \"#1a1e22\"\n    border_color = \"#ffb86b\"\n    text_color   = \"#ffb86b\"\n    text         = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n    font         = \"IBM Plex Mono Regular 18\"\n}\n"
   },
   {
@@ -100,6 +250,81 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Press Start 2P. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "nes/fonts/PressStart-16.pf2",
+            "family": "Press Start 2P",
+            "license": "OFL-1.1",
+            "notice": "nes/fonts/licenses/PressStart2P-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/pressstart2p/OFL.txt"
+          },
+          {
+            "file": "nes/fonts/PressStart-24.pf2",
+            "family": "Press Start 2P",
+            "license": "OFL-1.1",
+            "notice": "nes/fonts/licenses/PressStart2P-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/pressstart2p/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/nes-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/nes-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/nes-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/nes-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text:    \"\"\ndesktop-image: \"background_ui.png\"\ndesktop-color: \"#000000\"\n\n+ boot_menu {\n    left                       = 27%\n    top                        = 23%\n    width                      = 46%\n    height                     = 45%\n    item_font                  = \"Press Start 2P Regular 16\"\n    item_color                 = \"#fff200\"\n    selected_item_color        = \"#ffffff\"\n    item_height                = 58\n    item_padding               = 14\n    item_spacing               = 6\n    selected_item_pixmap_style = \"box/sel_*.png\"\n    scrollbar                  = false\n}\n+ progress_bar {\n    id           = \"__timeout__\"\n    left         = 27%\n    top          = 96%\n    width        = 46%\n    height       = 5\n    fg_color     = \"#ff2e2e\"\n    bg_color     = \"#1a0000\"\n    border_color = \"#fff200\"\n    text_color   = \"#fff200\"\n    text         = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n    font         = \"Press Start 2P Regular 16\"\n}\n"
   },
   {
@@ -136,6 +361,90 @@ window.GRUB_THEME_CATALOG = [
     },
     "status": "maintenance",
     "refind": true,
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Space Grotesk. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "nimbus/fonts/SpaceGrotesk-24.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "nimbus/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/nimbus-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/nimbus-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/nimbus-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/nimbus-grub-uefi-1024x768.png"
+        },
+        {
+          "engine": "refind-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/nimbus-refind-uefi-1920x1080.png"
+        },
+        {
+          "engine": "refind-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/nimbus-refind-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text:    \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"crop\"\ndesktop-color: \"#1a2438\"\n\n+ label {\n    top    = 66%\n    left   = 0\n    width  = 100%\n    align  = \"center\"\n    text   = \"↑ ↓ TO SELECT TARGET  ·  ENTER TO BOOT\"\n    color  = \"#9fbce6\"\n    font   = \"Space Grotesk Regular 18\"\n}\n\n+ boot_menu {\n    left                = 30%\n    top                 = 72%\n    width               = 40%\n    height              = 22%\n    item_font           = \"Space Grotesk Regular 18\"\n    item_color          = \"#dbe7ff\"\n    selected_item_color = \"#ffffff\"\n    item_height         = 44\n    item_padding        = 12\n    item_spacing        = 4\n    selected_item_pixmap_style = \"box/sel_*.png\"\n    scrollbar           = false\n}\n\n+ progress_bar {\n    id           = \"__timeout__\"\n    left         = 30%\n    top          = 95%\n    width        = 40%\n    height       = 3\n    fg_color     = \"#cfe1ff\"\n    bg_color     = \"#2a3548\"\n    border_color = \"#9fbce6\"\n    text_color   = \"#9fbce6\"\n    text         = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n    font         = \"Space Grotesk Regular 18\"\n}\n",
     "refindText": "# Nimbus rEFInd Theme Companion\n# Provides native Left/Right horizontal OS dock navigation for UEFI systems\n\nbanner themes/nimbus/background.png\nbanner_scale fillscreen\n\n# Horizontal selection dock geometry\nbig_icon_size 128\nsmall_icon_size 48\n\n# Clean minimal UI\nhideui hints,badges\nshowtools shutdown,reboot,firmware\n"
   },
@@ -170,6 +479,81 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Share Tech Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "street/fonts/ShareTech-18.pf2",
+            "family": "Share Tech Mono",
+            "license": "OFL-1.1",
+            "notice": "street/fonts/licenses/ShareTechMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/sharetechmono/OFL.txt"
+          },
+          {
+            "file": "street/fonts/ShareTech-24.pf2",
+            "family": "Share Tech Mono",
+            "license": "OFL-1.1",
+            "notice": "street/fonts/licenses/ShareTechMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/sharetechmono/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/street-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/street-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/street-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/street-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text:    \"\"\ndesktop-image: \"background_ui.png\"\ndesktop-color: \"#0b0218\"\n\n+ boot_menu {\n    left                       = 52%\n    top                        = 16%\n    width                      = 44%\n    height                     = 56%\n    item_font                  = \"Share Tech Mono Regular 24\"\n    item_color                 = \"#f0d2ff\"\n    selected_item_color        = \"#ffffff\"\n    item_height                = 52\n    item_padding               = 14\n    item_spacing               = 6\n    selected_item_pixmap_style = \"box/sel_*.png\"\n    scrollbar                  = false\n}\n+ progress_bar {\n    id           = \"__timeout__\"\n    left         = 52%\n    top          = 96%\n    width        = 44%\n    height       = 3\n    fg_color     = \"#ff3df0\"\n    bg_color     = \"#1a0228\"\n    border_color = \"#00ffd5\"\n    text_color   = \"#00ffd5\"\n    text         = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n    font         = \"Share Tech Mono Regular 18\"\n}\n"
   },
   {
@@ -206,6 +590,90 @@ window.GRUB_THEME_CATALOG = [
     },
     "status": "maintenance",
     "refind": true,
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: DotGothic16. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "gas_station/fonts/DotGothic-24.pf2",
+            "family": "DotGothic16",
+            "license": "OFL-1.1",
+            "notice": "gas_station/fonts/licenses/DotGothic16-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/dotgothic16/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/gas_station-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/gas_station-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/gas_station-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/gas_station-grub-uefi-1024x768.png"
+        },
+        {
+          "engine": "refind-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/gas_station-refind-uefi-1920x1080.png"
+        },
+        {
+          "engine": "refind-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/gas_station-refind-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 16,
+        "top": 16,
+        "right": 16,
+        "bottom": 16
+      }
+    },
     "themeText": "title-text:    \"\"\ndesktop-image: \"background_ui.png\"\ndesktop-color: \"#2a1408\"\n\n+ boot_menu {\n    left                       = 6%\n    top                        = 45%\n    width                      = 35%\n    height                     = 36%\n    item_font                  = \"DotGothic16 Regular 24\"\n    item_color                 = \"#ffe2c2\"\n    selected_item_color        = \"#ffffff\"\n    item_height                = 60\n    item_padding               = 12\n    item_spacing               = 8\n    selected_item_pixmap_style = \"box/sel_*.png\"\n    scrollbar                  = false\n}\n\n+ progress_bar {\n    id           = \"__timeout__\"\n    left         = 6%\n    top          = 82%\n    width        = 35%\n    height       = 6\n    fg_color     = \"#ff7a18\"\n    bg_color     = \"#1a0a04\"\n    border_color = \"#ffb86b\"\n    text_color   = \"#ffb86b\"\n    text         = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n    font         = \"DotGothic16 Regular 24\"\n}\n",
     "refindText": "# Gas Station rEFInd Theme Companion\n# Native Horizontal Fuel Dock Selector\n\nbanner themes/gas_station/background.png\nbanner_scale fillscreen\n\nbig_icon_size 128\nsmall_icon_size 48\n\nhideui hints,badges\nshowtools shutdown,reboot,firmware\n"
   },
@@ -241,13 +709,88 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Orbitron. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "bmw/fonts/Orbitron-20.pf2",
+            "family": "Orbitron",
+            "license": "OFL-1.1",
+            "notice": "bmw/fonts/licenses/Orbitron-Bold-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/orbitron/OFL.txt"
+          },
+          {
+            "file": "bmw/fonts/Orbitron-28.pf2",
+            "family": "Orbitron",
+            "license": "OFL-1.1",
+            "notice": "bmw/fonts/licenses/Orbitron-Bold-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/orbitron/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/bmw-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/bmw-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/bmw-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/bmw-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text:    \"\"\ndesktop-image: \"background_ui.png\"\ndesktop-color: \"#03060c\"\n\n+ boot_menu {\n    left                       = 5%\n    top                        = 17%\n    width                      = 54%\n    height                     = 68%\n    item_font                  = \"Orbitron Regular 20\"\n    item_color                 = \"#9fc6ff\"\n    selected_item_color        = \"#ffffff\"\n    item_height                = 110\n    item_padding               = 20\n    item_spacing               = 4\n    selected_item_pixmap_style = \"box/sel_*.png\"\n    scrollbar                  = false\n}\n\n+ progress_bar {\n    id           = \"__timeout__\"\n    left         = 5%\n    top          = 97%\n    width        = 54%\n    height       = 4\n    fg_color     = \"#0095ff\"\n    bg_color     = \"#020810\"\n    border_color = \"#9fc6ff\"\n    text_color   = \"#9fc6ff\"\n    text         = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n    font         = \"Orbitron Regular 20\"\n}\n"
   },
   {
     "slug": "celebrate",
     "title": "Celebrate",
     "tagline": "Hand-drawn catalog framing a clean selection menu (companion rEFInd dock available).",
-    "background": "./celebrate/background_ui.png",
+    "background": "./celebrate/background.jpg",
     "palette": [
       "#d6d3cb",
       "#1a1a1a",
@@ -255,7 +798,7 @@ window.GRUB_THEME_CATALOG = [
       "#ffffff"
     ],
     "layout": "celebrate",
-    "layoutLabel": "Catalog frame",
+    "layoutLabel": "Upper menu with original artwork",
     "font": "Cinzel",
     "tags": [
       "minimal",
@@ -279,7 +822,92 @@ window.GRUB_THEME_CATALOG = [
     },
     "status": "maintenance",
     "refind": true,
-    "themeText": "title-text:    \"\"\ndesktop-image: \"background_ui.png\"\ndesktop-color: \"#d6d3cb\"\n\n+ label {\n    top    = 66%\n    left   = 0\n    width  = 100%\n    align  = \"center\"\n    text   = \"CELEBRATE · DIVERSITY\"\n    color  = \"#1a1a1a\"\n    font   = \"Cinzel Regular 24\"\n}\n\n+ boot_menu {\n    left                       = 28%\n    top                        = 72%\n    width                      = 44%\n    height                     = 20%\n    item_font                  = \"Cinzel Regular 24\"\n    item_color                 = \"#1a1a1a\"\n    selected_item_color        = \"#000000\"\n    item_height                = 48\n    item_padding               = 12\n    item_spacing               = 6\n    selected_item_pixmap_style = \"box/sel_*.png\"\n    scrollbar                  = false\n}\n\n+ progress_bar {\n    id           = \"__timeout__\"\n    left         = 28%\n    top          = 94%\n    width        = 44%\n    height       = 3\n    fg_color     = \"#1a1a1a\"\n    bg_color     = \"#c0bdb5\"\n    border_color = \"#5a5a5a\"\n    text_color   = \"#5a5a5a\"\n    text         = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n    font         = \"Cinzel Regular 24\"\n}\n",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Cinzel. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "celebrate/fonts/Cinzel-24.pf2",
+            "family": "Cinzel",
+            "license": "OFL-1.1",
+            "notice": "celebrate/fonts/licenses/Cinzel-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/cinzel/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "refind-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/celebrate-refind-uefi-1920x1080.png"
+        },
+        {
+          "engine": "refind-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/celebrate-refind-uefi-1024x768.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/celebrate-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/celebrate-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/celebrate-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/celebrate-grub-uefi-1024x768.png"
+        }
+      ],
+      "notes": "Live menu moved into the blank upper region of the original artwork to avoid baked-in text overlap."
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
+    "themeText": "title-text:    \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#d6d3cb\"\n\n+ label {\n    top    = 3%\n    left   = 0\n    width  = 100%\n    align  = \"center\"\n    text   = \"SELECT A SYSTEM\"\n    color  = \"#1a1a1a\"\n    font   = \"Cinzel Regular 24\"\n}\n\n+ boot_menu {\n    left                       = 8%\n    top                        = 9%\n    width                      = 84%\n    height                     = 23%\n    item_font                  = \"Cinzel Regular 24\"\n    item_color                 = \"#1a1a1a\"\n    selected_item_color        = \"#000000\"\n    item_height                = 48\n    item_padding               = 12\n    item_spacing               = 6\n    selected_item_pixmap_style = \"box/sel_*.png\"\n    scrollbar                  = false\n}\n\n+ progress_bar {\n    id           = \"__timeout__\"\n    left         = 8%\n    top          = 33%\n    width        = 84%\n    height       = 3\n    fg_color     = \"#1a1a1a\"\n    bg_color     = \"#c0bdb5\"\n    border_color = \"#5a5a5a\"\n    text_color   = \"#5a5a5a\"\n    text         = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n    font         = \"Cinzel Regular 24\"\n}\n",
     "refindText": "# Celebrate rEFInd Theme Companion\n# Native Horizontal Catalog Selector\n\nbanner themes/celebrate/refind/background.png\nbanner_scale fillscreen\n\nbig_icon_size 128\nsmall_icon_size 48\n\nhideui hints,badges\nshowtools shutdown,reboot,firmware\n"
   },
   {
@@ -317,6 +945,90 @@ window.GRUB_THEME_CATALOG = [
     },
     "status": "maintenance",
     "refind": true,
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: VT323. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "ben/fonts/VT323-28.pf2",
+            "family": "VT323",
+            "license": "OFL-1.1",
+            "notice": "ben/fonts/licenses/VT323-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/vt323/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/ben-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/ben-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/ben-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/ben-grub-uefi-1024x768.png"
+        },
+        {
+          "engine": "refind-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/ben-refind-uefi-1920x1080.png"
+        },
+        {
+          "engine": "refind-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/ben-refind-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 16,
+        "top": 16,
+        "right": 16,
+        "bottom": 16
+      }
+    },
     "themeText": "title-text:    \"\"\ndesktop-image: \"background_ui.png\"\ndesktop-color: \"#0a3a55\"\n\n+ label {\n    top    = 38%\n    left   = 6%\n    width  = 36%\n    align  = \"center\"\n    text   = \"OMNITRIX // SELECT FORM\"\n    color  = \"#7cff3a\"\n    font   = \"VT323 Regular 28\"\n}\n\n+ boot_menu {\n    left                       = 6%\n    top                        = 45%\n    width                      = 36%\n    height                     = 35%\n    item_font                  = \"VT323 Regular 28\"\n    item_color                 = \"#caffaa\"\n    selected_item_color        = \"#000000\"\n    item_height                = 52\n    item_padding               = 10\n    item_spacing               = 6\n    selected_item_pixmap_style = \"box/sel_*.png\"\n    scrollbar                  = false\n}\n\n+ progress_bar {\n    id           = \"__timeout__\"\n    left         = 6%\n    top          = 82%\n    width        = 36%\n    height       = 5\n    fg_color     = \"#7cff3a\"\n    bg_color     = \"#041a0a\"\n    border_color = \"#caffaa\"\n    text_color   = \"#caffaa\"\n    text         = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n    font         = \"VT323 Regular 28\"\n}\n",
     "refindText": "# Omnitrix rEFInd Theme Companion\n# Native Horizontal Alien Form Dock Selector\n\nbanner themes/ben/refind/background.png\nbanner_scale fillscreen\n\nbig_icon_size 128\nsmall_icon_size 48\n\nhideui hints,badges\nshowtools shutdown,reboot,firmware\n"
   },
@@ -352,6 +1064,74 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Archivo Black. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "noir/fonts/ArchivoBlack-24.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "noir/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/noir-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/noir-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/noir-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/noir-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text:    \"\"\ndesktop-image: \"background_ui.png\"\ndesktop-color: \"#000000\"\n\n+ boot_menu {\n    left                       = 9%\n    top                        = 14%\n    width                      = 55%\n    height                     = 68%\n    item_font                  = \"Archivo Black Regular 24\"\n    item_color                 = \"#c8c8c8\"\n    selected_item_color        = \"#000000\"\n    item_height                = 120\n    item_padding               = 20\n    item_spacing               = 0\n    selected_item_pixmap_style = \"box/sel_*.png\"\n    scrollbar                  = false\n}\n\n+ progress_bar {\n    id           = \"__timeout__\"\n    left         = 9%\n    top          = 96%\n    width        = 55%\n    height       = 3\n    fg_color     = \"#ffffff\"\n    bg_color     = \"#1a1a1a\"\n    border_color = \"#8a8a8a\"\n    text_color   = \"#8a8a8a\"\n    text         = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n    font         = \"Archivo Black Regular 24\"\n}\n"
   },
   {
@@ -385,7 +1165,89 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
-    "themeText": "title-text: \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"crop\"\ndesktop-color: \"#000000\"\n+ label {\n top = 8%\n left = 4%\n width = 28%\n text = \"ROAD KING\"\n align = \"left\"\n color = \"#a01222\"\n font = \"Orbitron Regular 20\"\n}\n+ label {\n top = 13%\n left = 4%\n width = 28%\n text = \"IGNITION / READY\"\n align = \"left\"\n color = \"#101018\"\n font = \"Orbitron Regular 20\"\n}\n+ boot_menu {\n left = 4%\n top = 21%\n width = 28%\n height = 39%\n item_font = \"Orbitron Regular 20\"\n item_color = \"#101018\"\n selected_item_color = \"#ffffff\"\n item_height = 58\n item_padding = 18\n item_spacing = 7\n menu_pixmap_style = \"box/frame_*.png\"\n selected_item_pixmap_style = \"box/sel_*.png\"\n scrollbar = false\n}\n+ label {\n top = 64%\n left = 4%\n width = 28%\n text = \"UP/DOWN  SELECT     ENTER  RIDE\"\n align = \"left\"\n color = \"#101018\"\n font = \"Orbitron Regular 20\"\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 4%\n top = 70%\n width = 28%\n height = 6\n fg_color = \"#a01222\"\n bg_color = \"#d8d1c4\"\n border_color = \"#101018\"\n text_color = \"#101018\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"Orbitron Regular 20\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Orbitron. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "motorcycle/fonts/Orbitron-16.pf2",
+            "family": "Orbitron",
+            "license": "OFL-1.1",
+            "notice": "motorcycle/fonts/licenses/Orbitron-Bold-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/orbitron/OFL.txt"
+          },
+          {
+            "file": "motorcycle/fonts/Orbitron-20.pf2",
+            "family": "Orbitron",
+            "license": "OFL-1.1",
+            "notice": "motorcycle/fonts/licenses/Orbitron-Bold-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/orbitron/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/motorcycle-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/motorcycle-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/motorcycle-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/motorcycle-grub-uefi-1024x768.png"
+        }
+      ],
+      "notes": "Menu typography and padding tuned for complete standard OS names at 1024×768 and 1920×1080. Unusually long custom entry names can still exceed the available panel width."
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 12,
+        "top": 12,
+        "right": 12,
+        "bottom": 12
+      },
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
+    "themeText": "title-text: \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"crop\"\ndesktop-color: \"#000000\"\n+ label {\n top = 8%\n left = 4%\n width = 28%\n text = \"ROAD KING\"\n align = \"left\"\n color = \"#a01222\"\n font = \"Orbitron Regular 16\"\n}\n+ label {\n top = 13%\n left = 4%\n width = 28%\n text = \"IGNITION / READY\"\n align = \"left\"\n color = \"#101018\"\n font = \"Orbitron Regular 16\"\n}\n+ boot_menu {\n left = 4%\n top = 21%\n width = 28%\n height = 39%\n item_font = \"Orbitron Regular 16\"\n item_color = \"#101018\"\n selected_item_color = \"#ffffff\"\n item_height = 58\n item_padding = 8\n item_spacing = 7\n menu_pixmap_style = \"box/frame_*.png\"\n selected_item_pixmap_style = \"box/sel_*.png\"\n icon_width = 0\n icon_height = 0\n item_icon_space = 0\n scrollbar = false\n}\n+ label {\n top = 64%\n left = 4%\n width = 28%\n text = \"UP/DOWN SELECT / ENTER\"\n align = \"left\"\n color = \"#101018\"\n font = \"Orbitron Regular 16\"\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 4%\n top = 70%\n width = 28%\n height = 6\n fg_color = \"#a01222\"\n bg_color = \"#d8d1c4\"\n border_color = \"#101018\"\n text_color = \"#101018\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"Orbitron Regular 16\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
   },
   {
     "slug": "spider",
@@ -418,7 +1280,90 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
-    "themeText": "title-text: \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#000000\"\n+ label {\n top = 13%\n left = 70%\n width = 24%\n text = \"SPIDER\"\n align = \"right\"\n color = \"#d82232\"\n font = \"Archivo Black Regular 24\"\n}\n+ label {\n top = 19%\n left = 70%\n width = 24%\n text = \"CHOOSE YOUR PATH\"\n align = \"right\"\n color = \"#dce8ff\"\n font = \"Archivo Black Regular 24\"\n}\n+ boot_menu {\n left = 67%\n top = 31%\n width = 27%\n height = 43%\n item_font = \"Archivo Black Regular 24\"\n item_color = \"#7189b2\"\n selected_item_color = \"#ffffff\"\n item_height = 68\n item_padding = 16\n item_spacing = 11\n selected_item_pixmap_style = \"box/sel_*.png\"\n scrollbar = false\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 78%\n top = 87%\n width = 16%\n height = 3\n fg_color = \"#d82232\"\n bg_color = \"#244d88\"\n border_color = \"#d82232\"\n text_color = \"#dce8ff\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"Archivo Black Regular 24\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Archivo Black. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "spider/fonts/ArchivoBlack-16.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "spider/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          },
+          {
+            "file": "spider/fonts/ArchivoBlack-18.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "spider/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          },
+          {
+            "file": "spider/fonts/ArchivoBlack-24.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "spider/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/spider-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/spider-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/spider-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/spider-grub-uefi-1024x768.png"
+        }
+      ],
+      "notes": "Menu typography and padding tuned for complete standard OS names at 1024×768 and 1920×1080. Unusually long custom entry names can still exceed the available panel width."
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
+    "themeText": "title-text: \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#000000\"\n+ label {\n top = 13%\n left = 70%\n width = 24%\n text = \"SPIDER\"\n align = \"right\"\n color = \"#d82232\"\n font = \"Archivo Black Regular 18\"\n}\n+ label {\n top = 19%\n left = 70%\n width = 24%\n text = \"CHOOSE YOUR PATH\"\n align = \"right\"\n color = \"#dce8ff\"\n font = \"Archivo Black Regular 18\"\n}\n+ boot_menu {\n left = 67%\n top = 31%\n width = 27%\n height = 43%\n item_font = \"Archivo Black Regular 16\"\n item_color = \"#7189b2\"\n selected_item_color = \"#ffffff\"\n item_height = 68\n item_padding = 8\n item_spacing = 11\n selected_item_pixmap_style = \"box/sel_*.png\"\n icon_width = 0\n icon_height = 0\n item_icon_space = 0\n scrollbar = false\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 78%\n top = 87%\n width = 16%\n height = 3\n fg_color = \"#d82232\"\n bg_color = \"#244d88\"\n border_color = \"#d82232\"\n text_color = \"#dce8ff\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"Archivo Black Regular 18\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
   },
   {
     "slug": "comic_spider",
@@ -451,6 +1396,74 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Archivo Black. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "comic_spider/fonts/ArchivoBlack-24.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "comic_spider/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/comic_spider-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/comic_spider-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/comic_spider-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/comic_spider-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"crop\"\ndesktop-color: \"#000000\"\n+ label {\n top = 12%\n left = 6%\n width = 42%\n text = \"ISSUE 001\"\n align = \"left\"\n color = \"#e02a34\"\n font = \"Archivo Black Regular 24\"\n}\n+ label {\n top = 19%\n left = 6%\n width = 42%\n text = \"THE AMAZING BOOT MENU\"\n align = \"left\"\n color = \"#ffffff\"\n font = \"Archivo Black Regular 24\"\n}\n+ boot_menu {\n left = 6%\n top = 33%\n width = 41%\n height = 32%\n item_font = \"Archivo Black Regular 24\"\n item_color = \"#8d8d8d\"\n selected_item_color = \"#ffffff\"\n item_height = 46\n item_padding = 20\n item_spacing = 6\n selected_item_pixmap_style = \"box/sel_*.png\"\n scrollbar = false\n}\n+ label {\n top = 68%\n left = 6%\n width = 41%\n text = \"CONTINUE THE STORY  >\"\n align = \"right\"\n color = \"#e02a34\"\n font = \"Archivo Black Regular 24\"\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 6%\n top = 75%\n width = 41%\n height = 10\n fg_color = \"#e02a34\"\n bg_color = \"#ffffff\"\n border_color = \"#ffffff\"\n text_color = \"#ffffff\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"Archivo Black Regular 24\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
   },
   {
@@ -484,7 +1497,89 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
-    "themeText": "title-text: \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"crop\"\ndesktop-color: \"#000000\"\n+ label {\n top = 8%\n left = 69%\n width = 26%\n text = \"M3 GTR / CONTROL\"\n align = \"left\"\n color = \"#d8e8ff\"\n font = \"Orbitron Regular 20\"\n}\n+ label {\n top = 13%\n left = 69%\n width = 26%\n text = \"ENGINE      ONLINE\"\n align = \"left\"\n color = \"#3b9cff\"\n font = \"Orbitron Regular 20\"\n}\n+ boot_menu {\n left = 69%\n top = 22%\n width = 26%\n height = 45%\n item_font = \"Orbitron Regular 20\"\n item_color = \"#96a9c6\"\n selected_item_color = \"#ffffff\"\n item_height = 50\n item_padding = 20\n item_spacing = 14\n menu_pixmap_style = \"box/frame_*.png\"\n selected_item_pixmap_style = \"box/sel_*.png\"\n scrollbar = false\n}\n+ label {\n top = 72%\n left = 69%\n width = 26%\n text = \"ABS  ON     DSC  ON     SPORT+\"\n align = \"left\"\n color = \"#3b9cff\"\n font = \"Orbitron Regular 20\"\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 69%\n top = 79%\n width = 26%\n height = 5\n fg_color = \"#3b9cff\"\n bg_color = \"#08101f\"\n border_color = \"#d8e8ff\"\n text_color = \"#d8e8ff\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"Orbitron Regular 20\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Orbitron. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "bmw_gtr/fonts/Orbitron-16.pf2",
+            "family": "Orbitron",
+            "license": "OFL-1.1",
+            "notice": "bmw_gtr/fonts/licenses/Orbitron-Bold-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/orbitron/OFL.txt"
+          },
+          {
+            "file": "bmw_gtr/fonts/Orbitron-20.pf2",
+            "family": "Orbitron",
+            "license": "OFL-1.1",
+            "notice": "bmw_gtr/fonts/licenses/Orbitron-Bold-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/orbitron/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/bmw_gtr-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/bmw_gtr-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/bmw_gtr-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/bmw_gtr-grub-uefi-1024x768.png"
+        }
+      ],
+      "notes": "Menu typography and padding tuned for complete standard OS names at 1024×768 and 1920×1080. Unusually long custom entry names can still exceed the available panel width."
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 12,
+        "top": 12,
+        "right": 12,
+        "bottom": 12
+      },
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
+    "themeText": "title-text: \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"crop\"\ndesktop-color: \"#000000\"\n+ label {\n top = 8%\n left = 69%\n width = 26%\n text = \"M3 GTR / CONTROL\"\n align = \"left\"\n color = \"#d8e8ff\"\n font = \"Orbitron Regular 16\"\n}\n+ label {\n top = 13%\n left = 69%\n width = 26%\n text = \"ENGINE      ONLINE\"\n align = \"left\"\n color = \"#3b9cff\"\n font = \"Orbitron Regular 16\"\n}\n+ boot_menu {\n left = 69%\n top = 22%\n width = 26%\n height = 45%\n item_font = \"Orbitron Regular 16\"\n item_color = \"#96a9c6\"\n selected_item_color = \"#ffffff\"\n item_height = 50\n item_padding = 6\n item_spacing = 14\n menu_pixmap_style = \"box/frame_*.png\"\n selected_item_pixmap_style = \"box/sel_*.png\"\n icon_width = 0\n icon_height = 0\n item_icon_space = 0\n scrollbar = false\n}\n+ label {\n top = 72%\n left = 69%\n width = 26%\n text = \"ABS ON  DSC ON  SPORT+\"\n align = \"left\"\n color = \"#3b9cff\"\n font = \"Orbitron Regular 16\"\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 69%\n top = 79%\n width = 26%\n height = 5\n fg_color = \"#3b9cff\"\n bg_color = \"#08101f\"\n border_color = \"#d8e8ff\"\n text_color = \"#d8e8ff\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"Orbitron Regular 16\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
   },
   {
     "slug": "money",
@@ -517,6 +1612,74 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Cinzel. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "money/fonts/Cinzel-20.pf2",
+            "family": "Cinzel",
+            "license": "OFL-1.1",
+            "notice": "money/fonts/licenses/Cinzel-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/cinzel/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/money-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/money-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/money-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/money-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"crop\"\ndesktop-color: \"#000000\"\n+ label {\n top = 28%\n left = 6%\n width = 35%\n text = \"FORTUNE\"\n align = \"center\"\n color = \"#d8be74\"\n font = \"Cinzel Regular 20\"\n}\n+ label {\n top = 34%\n left = 6%\n width = 35%\n text = \"A SYSTEM IS A CHOICE\"\n align = \"center\"\n color = \"#f2ead3\"\n font = \"Cinzel Regular 20\"\n}\n+ boot_menu {\n left = 6%\n top = 44%\n width = 35%\n height = 31%\n item_font = \"Cinzel Regular 20\"\n item_color = \"#c4b998\"\n selected_item_color = \"#111111\"\n item_height = 44\n item_padding = 22\n item_spacing = 6\n selected_item_pixmap_style = \"box/sel_*.png\"\n scrollbar = false\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 15%\n top = 78%\n width = 17%\n height = 3\n fg_color = \"#d8be74\"\n bg_color = \"#28251e\"\n border_color = \"#d8be74\"\n text_color = \"#d8be74\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"Cinzel Regular 20\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
   },
   {
@@ -550,7 +1713,83 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
-    "themeText": "title-text: \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#eeeeee\"\n+ label {\n top = 10%\n left = 72%\n width = 22%\n text = \"YoRHa\"\n align = \"right\"\n color = \"#202025\"\n font = \"Space Grotesk Regular 20\"\n}\n+ label {\n top = 15%\n left = 72%\n width = 22%\n text = \"BOOT SEQUENCE 2B\"\n align = \"right\"\n color = \"#77777c\"\n font = \"Space Grotesk Regular 20\"\n}\n+ boot_menu {\n left = 71%\n top = 29%\n width = 23%\n height = 39%\n item_font = \"Space Grotesk Regular 20\"\n item_color = \"#77777c\"\n selected_item_color = \"#ffffff\"\n item_height = 42\n item_padding = 16\n item_spacing = 18\n selected_item_pixmap_style = \"box/sel_*.png\"\n scrollbar = false\n}\n+ label {\n top = 73%\n left = 72%\n width = 22%\n text = \"SYSTEM CHECK / COMPLETE\"\n align = \"right\"\n color = \"#202025\"\n font = \"Space Grotesk Regular 20\"\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 72%\n top = 80%\n width = 22%\n height = 2\n fg_color = \"#202025\"\n bg_color = \"#b7b7b9\"\n border_color = \"#202025\"\n text_color = \"#202025\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"Space Grotesk Regular 20\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Space Grotesk. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "yorha/fonts/SpaceGrotesk-16.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "yorha/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          },
+          {
+            "file": "yorha/fonts/SpaceGrotesk-20.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "yorha/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/yorha-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/yorha-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/yorha-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/yorha-grub-uefi-1024x768.png"
+        }
+      ],
+      "notes": "Menu typography and padding tuned for complete standard OS names at 1024×768 and 1920×1080. Unusually long custom entry names can still exceed the available panel width."
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
+    "themeText": "title-text: \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#eeeeee\"\n+ label {\n top = 10%\n left = 72%\n width = 22%\n text = \"YoRHa\"\n align = \"right\"\n color = \"#202025\"\n font = \"Space Grotesk Regular 16\"\n}\n+ label {\n top = 15%\n left = 72%\n width = 22%\n text = \"BOOT SEQUENCE 2B\"\n align = \"right\"\n color = \"#303036\"\n font = \"Space Grotesk Regular 16\"\n}\n+ boot_menu {\n left = 71%\n top = 29%\n width = 23%\n height = 39%\n item_font = \"Space Grotesk Regular 16\"\n item_color = \"#303036\"\n selected_item_color = \"#ffffff\"\n item_height = 42\n item_padding = 8\n item_spacing = 18\n selected_item_pixmap_style = \"box/sel_*.png\"\n icon_width = 0\n icon_height = 0\n item_icon_space = 0\n scrollbar = false\n}\n+ label {\n top = 73%\n left = 72%\n width = 22%\n text = \"SYSTEM CHECK / COMPLETE\"\n align = \"right\"\n color = \"#202025\"\n font = \"Space Grotesk Regular 16\"\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 72%\n top = 80%\n width = 22%\n height = 2\n fg_color = \"#202025\"\n bg_color = \"#b7b7b9\"\n border_color = \"#202025\"\n text_color = \"#202025\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"Space Grotesk Regular 16\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
   },
   {
     "slug": "batman_signal",
@@ -583,7 +1822,83 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
-    "themeText": "title-text: \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"crop\"\ndesktop-color: \"#000000\"\n+ label {\n top = 20%\n left = 8%\n width = 31%\n text = \"GOTHAM\"\n align = \"left\"\n color = \"#e8940c\"\n font = \"Archivo Black Regular 24\"\n}\n+ label {\n top = 27%\n left = 8%\n width = 31%\n text = \"THE SIGNAL IS ACTIVE\"\n align = \"left\"\n color = \"#eeeeee\"\n font = \"Archivo Black Regular 24\"\n}\n+ boot_menu {\n left = 8%\n top = 38%\n width = 31%\n height = 36%\n item_font = \"Archivo Black Regular 24\"\n item_color = \"#777777\"\n selected_item_color = \"#111111\"\n item_height = 56\n item_padding = 16\n item_spacing = 6\n selected_item_pixmap_style = \"box/sel_*.png\"\n scrollbar = false\n}\n+ label {\n top = 76%\n left = 8%\n width = 31%\n text = \"ENTER / ANSWER THE CALL\"\n align = \"left\"\n color = \"#e8940c\"\n font = \"Archivo Black Regular 24\"\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 8%\n top = 90%\n width = 31%\n height = 8\n fg_color = \"#e8940c\"\n bg_color = \"#17120a\"\n border_color = \"#e8940c\"\n text_color = \"#eeeeee\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"Archivo Black Regular 24\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Archivo Black. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "batman_signal/fonts/ArchivoBlack-18.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "batman_signal/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          },
+          {
+            "file": "batman_signal/fonts/ArchivoBlack-24.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "batman_signal/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/batman_signal-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/batman_signal-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/batman_signal-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/batman_signal-grub-uefi-1024x768.png"
+        }
+      ],
+      "notes": "Menu typography and padding tuned for complete standard OS names at 1024×768 and 1920×1080. Unusually long custom entry names can still exceed the available panel width."
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
+    "themeText": "title-text: \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"crop\"\ndesktop-color: \"#000000\"\n+ label {\n top = 20%\n left = 8%\n width = 31%\n text = \"GOTHAM\"\n align = \"left\"\n color = \"#e8940c\"\n font = \"Archivo Black Regular 18\"\n}\n+ label {\n top = 27%\n left = 8%\n width = 31%\n text = \"THE SIGNAL IS ACTIVE\"\n align = \"left\"\n color = \"#eeeeee\"\n font = \"Archivo Black Regular 18\"\n}\n+ boot_menu {\n left = 8%\n top = 38%\n width = 31%\n height = 36%\n item_font = \"Archivo Black Regular 18\"\n item_color = \"#777777\"\n selected_item_color = \"#111111\"\n item_height = 56\n item_padding = 8\n item_spacing = 6\n selected_item_pixmap_style = \"box/sel_*.png\"\n icon_width = 0\n icon_height = 0\n item_icon_space = 0\n scrollbar = false\n}\n+ label {\n top = 76%\n left = 8%\n width = 31%\n text = \"ENTER / ANSWER THE CALL\"\n align = \"left\"\n color = \"#e8940c\"\n font = \"Archivo Black Regular 18\"\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 8%\n top = 90%\n width = 31%\n height = 8\n fg_color = \"#e8940c\"\n bg_color = \"#17120a\"\n border_color = \"#e8940c\"\n text_color = \"#eeeeee\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"Archivo Black Regular 18\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
   },
   {
     "slug": "whisky",
@@ -616,7 +1931,89 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
-    "themeText": "title-text: \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"crop\"\ndesktop-color: \"#170a04\"\n+ label {\n top = 10%\n left = 7%\n width = 34%\n text = \"THE RESERVE\"\n align = \"center\"\n color = \"#e6c688\"\n font = \"Cinzel Regular 20\"\n}\n+ label {\n top = 16%\n left = 7%\n width = 34%\n text = \"EST. 1898 / SELECT A VINTAGE\"\n align = \"center\"\n color = \"#b06c24\"\n font = \"Cinzel Regular 20\"\n}\n+ boot_menu {\n left = 7%\n top = 27%\n width = 34%\n height = 43%\n item_font = \"Cinzel Regular 20\"\n item_color = \"#bfa87e\"\n selected_item_color = \"#ffffff\"\n item_height = 62\n item_padding = 24\n item_spacing = 8\n menu_pixmap_style = \"box/frame_*.png\"\n selected_item_pixmap_style = \"box/sel_*.png\"\n scrollbar = false\n}\n+ label {\n top = 75%\n left = 7%\n width = 34%\n text = \"UP / DOWN     ENTER / POUR\"\n align = \"center\"\n color = \"#b06c24\"\n font = \"Cinzel Regular 20\"\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 14%\n top = 87%\n width = 20%\n height = 3\n fg_color = \"#e6c688\"\n bg_color = \"#30160b\"\n border_color = \"#b06c24\"\n text_color = \"#e6c688\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"Cinzel Regular 20\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Cinzel. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "whisky/fonts/Cinzel-18.pf2",
+            "family": "Cinzel",
+            "license": "OFL-1.1",
+            "notice": "whisky/fonts/licenses/Cinzel-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/cinzel/OFL.txt"
+          },
+          {
+            "file": "whisky/fonts/Cinzel-20.pf2",
+            "family": "Cinzel",
+            "license": "OFL-1.1",
+            "notice": "whisky/fonts/licenses/Cinzel-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/cinzel/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/whisky-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/whisky-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/whisky-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/whisky-grub-uefi-1024x768.png"
+        }
+      ],
+      "notes": "Menu typography and padding tuned for complete standard OS names at 1024×768 and 1920×1080. Unusually long custom entry names can still exceed the available panel width."
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 12,
+        "top": 12,
+        "right": 12,
+        "bottom": 12
+      },
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
+    "themeText": "title-text: \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"crop\"\ndesktop-color: \"#170a04\"\n+ label {\n top = 10%\n left = 7%\n width = 34%\n text = \"THE RESERVE\"\n align = \"center\"\n color = \"#e6c688\"\n font = \"Cinzel Regular 18\"\n}\n+ label {\n top = 16%\n left = 7%\n width = 34%\n text = \"EST. 1898 / SELECT VINTAGE\"\n align = \"center\"\n color = \"#b06c24\"\n font = \"Cinzel Regular 18\"\n}\n+ boot_menu {\n left = 7%\n top = 27%\n width = 34%\n height = 43%\n item_font = \"Cinzel Regular 18\"\n item_color = \"#bfa87e\"\n selected_item_color = \"#ffffff\"\n item_height = 62\n item_padding = 8\n item_spacing = 8\n menu_pixmap_style = \"box/frame_*.png\"\n selected_item_pixmap_style = \"box/sel_*.png\"\n icon_width = 0\n icon_height = 0\n item_icon_space = 0\n scrollbar = false\n}\n+ label {\n top = 75%\n left = 7%\n width = 34%\n text = \"UP / DOWN     ENTER / POUR\"\n align = \"center\"\n color = \"#b06c24\"\n font = \"Cinzel Regular 18\"\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 14%\n top = 87%\n width = 20%\n height = 3\n fg_color = \"#e6c688\"\n bg_color = \"#30160b\"\n border_color = \"#b06c24\"\n text_color = \"#e6c688\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"Cinzel Regular 18\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
   },
   {
     "slug": "batman_city",
@@ -649,6 +2046,74 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Archivo Black. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "batman_city/fonts/ArchivoBlack-24.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "batman_city/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/batman_city-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/batman_city-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/batman_city-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/batman_city-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.jpg\"\ndesktop-image-scale-method: \"crop\"\ndesktop-color: \"#000000\"\n+ label {\n top = 58%\n left = 5%\n width = 40%\n text = \"THE NIGHT WATCH\"\n align = \"left\"\n color = \"#ededed\"\n font = \"Archivo Black Regular 24\"\n}\n+ boot_menu {\n left = 5%\n top = 64%\n width = 40%\n height = 24%\n item_font = \"Archivo Black Regular 24\"\n item_color = \"#8d8d8d\"\n selected_item_color = \"#050505\"\n item_height = 38\n item_padding = 14\n item_spacing = 6\n selected_item_pixmap_style = \"box/sel_*.png\"\n scrollbar = false\n}\n+ label {\n top = 90%\n left = 5%\n width = 40%\n text = \"GOTHAM / 02:17\"\n align = \"right\"\n color = \"#ededed\"\n font = \"Archivo Black Regular 24\"\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 5%\n top = 95%\n width = 40%\n height = 2\n fg_color = \"#ededed\"\n bg_color = \"#222222\"\n border_color = \"#ededed\"\n text_color = \"#ededed\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"Archivo Black Regular 24\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
   },
   {
@@ -682,6 +2147,80 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "thugs/fonts/IBMPlexMono-24.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "thugs/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/thugs-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/thugs-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/thugs-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/thugs-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 12,
+        "top": 12,
+        "right": 12,
+        "bottom": 12
+      },
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#24112d\"\n+ label {\n top = 9%\n left = 5%\n width = 39%\n text = \"> AFTERLIFE_TERMINAL\"\n align = \"left\"\n color = \"#ead8df\"\n font = \"IBM Plex Mono Regular 24\"\n}\n+ label {\n top = 15%\n left = 5%\n width = 39%\n text = \"SESSION: ROOT / STATUS: UNDEAD\"\n align = \"left\"\n color = \"#b5687d\"\n font = \"IBM Plex Mono Regular 24\"\n}\n+ boot_menu {\n left = 5%\n top = 25%\n width = 39%\n height = 45%\n item_font = \"IBM Plex Mono Regular 24\"\n item_color = \"#b98f9c\"\n selected_item_color = \"#ffffff\"\n item_height = 54\n item_padding = 18\n item_spacing = 12\n menu_pixmap_style = \"box/frame_*.png\"\n selected_item_pixmap_style = \"box/sel_*.png\"\n scrollbar = false\n}\n+ label {\n top = 75%\n left = 5%\n width = 39%\n text = \"$ press_enter --to-rise\"\n align = \"left\"\n color = \"#ead8df\"\n font = \"IBM Plex Mono Regular 24\"\n}\n+ progress_bar {\n id = \"__timeout__\"\n left = 5%\n top = 88%\n width = 39%\n height = 5\n fg_color = \"#b5687d\"\n bg_color = \"#160b1c\"\n border_color = \"#ead8df\"\n text_color = \"#ead8df\"\n text = \"@TIMEOUT_NOTIFICATION_SHORT@\"\n font = \"IBM Plex Mono Regular 24\"\n}\n\n+ image {\n left = 0\n top = 0\n file = \"overlay.png\"\n}\n"
   },
   {
@@ -717,6 +2256,100 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Archivo Black, IBM Plex Mono, Space Grotesk. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "brutalist/fonts/ArchivoBlack-24.pf2",
+            "family": "Archivo Black",
+            "license": "OFL-1.1",
+            "notice": "brutalist/fonts/licenses/ArchivoBlack-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/archivoblack/OFL.txt"
+          },
+          {
+            "file": "brutalist/fonts/IBMPlexMono-18.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "brutalist/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "brutalist/fonts/SpaceGrotesk-20.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "brutalist/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/brutalist-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/brutalist-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/brutalist-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/brutalist-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/item_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#F6F2E9\"\n\n+ boot_menu {\n  left = 14%\n  top = 34%\n  width = 72%\n  height = 44%\n  item_font = \"Space Grotesk Regular 20\"\n  item_color = \"#0A0A0A\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 68\n  item_padding = 8\n  item_spacing = 14\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 15%\n  top = 84%\n  width = 70%\n  height = 8\n  fg_color = \"#EF233C\"\n  bg_color = \"#E4DDD0\"\n  border_color = \"#0A0A0A\"\n  text_color = \"#0A0A0A\"\n  text = \"\"\n  font = \"IBM Plex Mono Regular 18\"\n}\n"
   },
   {
@@ -752,6 +2385,93 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono, Space Grotesk. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "wiz/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "wiz/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "wiz/fonts/SpaceGrotesk-20.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "wiz/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/wiz-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/wiz-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/wiz-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/wiz-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/item_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/sel_*.png": {
+        "left": 10,
+        "top": 10,
+        "right": 10,
+        "bottom": 10
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#F7F9FF\"\n\n+ boot_menu {\n  left = 7%\n  top = 34%\n  width = 48%\n  height = 44%\n  item_font = \"Space Grotesk Regular 20\"\n  item_color = \"#0B132B\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 60\n  item_padding = 8\n  item_spacing = 10\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 6%\n  top = 81%\n  width = 50%\n  height = 8\n  fg_color = \"#0254EC\"\n  bg_color = \"#E2E9F8\"\n  border_color = \"#CBD8F5\"\n  text_color = \"#0B132B\"\n  text = \"\"\n  font = \"IBM Plex Mono Regular 16\"\n}\n"
   },
   {
@@ -788,6 +2508,93 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono, Space Grotesk. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "epaper/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "epaper/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "epaper/fonts/SpaceGrotesk-20.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "epaper/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/epaper-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/epaper-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/epaper-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/epaper-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/item_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#FFFFFF\"\n\n+ boot_menu {\n  left = 5%\n  top = 32%\n  width = 36%\n  height = 48%\n  item_font = \"Space Grotesk Regular 20\"\n  item_color = \"#000000\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 60\n  item_padding = 10\n  item_spacing = 10\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 5%\n  top = 84%\n  width = 36%\n  height = 6\n  fg_color = \"#000000\"\n  bg_color = \"#E5E5E5\"\n  border_color = \"#000000\"\n  text_color = \"#000000\"\n  text = \"\"\n  font = \"IBM Plex Mono Regular 16\"\n}\n"
   },
   {
@@ -824,6 +2631,93 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "blocks/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "blocks/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "blocks/fonts/IBMPlexMono-20.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "blocks/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/blocks-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/blocks-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/blocks-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/blocks-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/item_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#0E131B\"\n\n+ boot_menu {\n  left = 6%\n  top = 32%\n  width = 43%\n  height = 46%\n  item_font = \"IBM Plex Mono Regular 20\"\n  item_color = \"#D8E0EC\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 60\n  item_padding = 8\n  item_spacing = 12\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 6%\n  top = 82%\n  width = 43%\n  height = 8\n  fg_color = \"#A855F7\"\n  bg_color = \"#1B2331\"\n  border_color = \"#2E3A4E\"\n  text_color = \"#D8E0EC\"\n  text = \"\"\n  font = \"IBM Plex Mono Regular 16\"\n}\n"
   },
   {
@@ -859,6 +2753,93 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Liberation Sans. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "win95/fonts/LiberationSans-16.pf2",
+            "family": "Liberation Sans",
+            "license": "OFL-1.1",
+            "notice": "win95/fonts/licenses/Liberation-LICENSE.txt",
+            "source": "https://github.com/liberationfonts/liberation-fonts/blob/main/LICENSE"
+          },
+          {
+            "file": "win95/fonts/LiberationSans-20.pf2",
+            "family": "Liberation Sans",
+            "license": "OFL-1.1",
+            "notice": "win95/fonts/licenses/Liberation-LICENSE.txt",
+            "source": "https://github.com/liberationfonts/liberation-fonts/blob/main/LICENSE"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/win95-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/win95-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/win95-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/win95-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/item_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#008080\"\n\n+ boot_menu {\n  left = 27%\n  top = 27%\n  width = 46%\n  height = 38%\n  item_font = \"Liberation Sans Regular 20\"\n  item_color = \"#000000\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 50\n  item_padding = 10\n  item_spacing = 6\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 33%\n  top = 70%\n  width = 24%\n  height = 20\n  fg_color = \"#000080\"\n  bg_color = \"#FFFFFF\"\n  border_color = \"#808080\"\n  text_color = \"#000000\"\n  text = \"\"\n  font = \"Liberation Sans Regular 16\"\n}\n"
   },
   {
@@ -894,6 +2875,93 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: DejaVu Sans Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "Bitstream-Vera-and-Arev",
+        "files": [
+          {
+            "file": "cassette/fonts/DejaVuSansMono-16.pf2",
+            "family": "DejaVu Sans Mono",
+            "license": "Bitstream-Vera-and-Arev",
+            "notice": "cassette/fonts/licenses/DejaVu-LICENSE.txt",
+            "source": "https://dejavu-fonts.github.io/License.html"
+          },
+          {
+            "file": "cassette/fonts/DejaVuSansMono-20.pf2",
+            "family": "DejaVu Sans Mono",
+            "license": "Bitstream-Vera-and-Arev",
+            "notice": "cassette/fonts/licenses/DejaVu-LICENSE.txt",
+            "source": "https://dejavu-fonts.github.io/License.html"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/cassette-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/cassette-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/cassette-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/cassette-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/item_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 16,
+        "right": 8,
+        "bottom": 16
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#2C2E32\"\n\n+ boot_menu {\n  left = 24%\n  top = 63%\n  width = 52%\n  height = 28%\n  item_font = \"DejaVu Sans Mono Regular 20\"\n  item_color = \"#141414\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 52\n  item_padding = 14\n  item_spacing = 8\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 24%\n  top = 91%\n  width = 52%\n  height = 6\n  fg_color = \"#C83A22\"\n  bg_color = \"#DED8C6\"\n  border_color = \"#141414\"\n  text_color = \"#141414\"\n  text = \"\"\n  font = \"DejaVu Sans Mono Regular 16\"\n}\n"
   },
   {
@@ -929,6 +2997,93 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: DejaVu Sans Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "Bitstream-Vera-and-Arev",
+        "files": [
+          {
+            "file": "blueprint/fonts/DejaVuSansMono-16.pf2",
+            "family": "DejaVu Sans Mono",
+            "license": "Bitstream-Vera-and-Arev",
+            "notice": "blueprint/fonts/licenses/DejaVu-LICENSE.txt",
+            "source": "https://dejavu-fonts.github.io/License.html"
+          },
+          {
+            "file": "blueprint/fonts/DejaVuSansMono-20.pf2",
+            "family": "DejaVu Sans Mono",
+            "license": "Bitstream-Vera-and-Arev",
+            "notice": "blueprint/fonts/licenses/DejaVu-LICENSE.txt",
+            "source": "https://dejavu-fonts.github.io/License.html"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/blueprint-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/blueprint-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/blueprint-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/blueprint-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/item_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#0B3D91\"\n\n+ boot_menu {\n  left = 54%\n  top = 26%\n  width = 38%\n  height = 24%\n  item_font = \"DejaVu Sans Mono Regular 20\"\n  item_color = \"#D8E8FF\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 48\n  item_padding = 14\n  item_spacing = 6\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 54%\n  top = 51%\n  width = 38%\n  height = 6\n  fg_color = \"#FFFFFF\"\n  bg_color = \"#0B3D91\"\n  border_color = \"#E8F2FF\"\n  text_color = \"#FFFFFF\"\n  text = \"\"\n  font = \"DejaVu Sans Mono Regular 16\"\n}\n"
   },
   {
@@ -964,6 +3119,93 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono, Space Grotesk. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "nothing/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "nothing/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "nothing/fonts/SpaceGrotesk-20.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "nothing/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/nothing-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/nothing-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/nothing-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/nothing-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/item_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#09090B\"\n\n+ boot_menu {\n  left = 30%\n  top = 34%\n  width = 40%\n  height = 35%\n  item_font = \"Space Grotesk Regular 20\"\n  item_color = \"#A1A1AA\"\n  selected_item_color = \"#FFFFFF\"\n  item_height = 54\n  item_padding = 16\n  item_spacing = 10\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 36%\n  top = 73%\n  width = 28%\n  height = 6\n  fg_color = \"#D71921\"\n  bg_color = \"#1C1C22\"\n  border_color = \"#2E2E38\"\n  text_color = \"#F4F4F5\"\n  text = \"\"\n  font = \"IBM Plex Mono Regular 16\"\n}\n"
   },
   {
@@ -999,6 +3241,93 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "synth/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "synth/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "synth/fonts/IBMPlexMono-20.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "synth/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/synth-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/synth-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/synth-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/synth-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/item_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#E3E1DC\"\n\n+ boot_menu {\n  left = 18%\n  top = 22%\n  width = 64%\n  height = 33%\n  item_font = \"IBM Plex Mono Regular 20\"\n  item_color = \"#D4D4D8\"\n  selected_item_color = \"#141518\"\n  item_height = 52\n  item_padding = 14\n  item_spacing = 8\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 18%\n  top = 58%\n  width = 64%\n  height = 6\n  fg_color = \"#FF5500\"\n  bg_color = \"#26282E\"\n  border_color = \"#3F424B\"\n  text_color = \"#F4F4F5\"\n  text = \"\"\n  font = \"IBM Plex Mono Regular 16\"\n}\n"
   },
   {
@@ -1035,6 +3364,93 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono, Share Tech Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "amber/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "amber/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "amber/fonts/ShareTechMono-20.pf2",
+            "family": "Share Tech Mono",
+            "license": "OFL-1.1",
+            "notice": "amber/fonts/licenses/ShareTechMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/sharetechmono/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/amber-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/amber-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/amber-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/amber-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/item_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#0A0703\"\n\n+ boot_menu {\n  left = 12%\n  top = 27%\n  width = 76%\n  height = 42%\n  item_font = \"Share Tech Mono Regular 20\"\n  item_color = \"#CC8C00\"\n  selected_item_color = \"#0A0703\"\n  item_height = 58\n  item_padding = 18\n  item_spacing = 12\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 12%\n  top = 74%\n  width = 76%\n  height = 8\n  fg_color = \"#FFB000\"\n  bg_color = \"#1E1405\"\n  border_color = \"#FFB000\"\n  text_color = \"#FFB000\"\n  text = \"\"\n  font = \"IBM Plex Mono Regular 16\"\n}\n"
   },
   {
@@ -1070,6 +3486,93 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: Cinzel, IBM Plex Mono. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "kyoto/fonts/Cinzel-20.pf2",
+            "family": "Cinzel",
+            "license": "OFL-1.1",
+            "notice": "kyoto/fonts/licenses/Cinzel-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/cinzel/OFL.txt"
+          },
+          {
+            "file": "kyoto/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "kyoto/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/kyoto-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/kyoto-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/kyoto-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/kyoto-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/item_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#F2ECE0\"\n\n+ boot_menu {\n  left = 54%\n  top = 34%\n  width = 39%\n  height = 44%\n  item_font = \"Cinzel Regular 20\"\n  item_color = \"#4A4740\"\n  selected_item_color = \"#F2ECE0\"\n  item_height = 58\n  item_padding = 18\n  item_spacing = 12\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 54%\n  top = 82%\n  width = 39%\n  height = 6\n  fg_color = \"#C73A26\"\n  bg_color = \"#DED6C5\"\n  border_color = \"#171614\"\n  text_color = \"#171614\"\n  text = \"\"\n  font = \"IBM Plex Mono Regular 16\"\n}\n"
   },
   {
@@ -1105,6 +3608,93 @@ window.GRUB_THEME_CATALOG = [
       "selected": 0
     },
     "status": "working",
+    "attribution": {
+      "artwork": {
+        "status": "owner-confirmed",
+        "author": "KADHIRAVANEG",
+        "source": "Repository owner confirmation during project review, 2026-12-05",
+        "license": "Included in this project with the repository owner’s permission; no separate standard artwork license specified.",
+        "note": "Artwork credited to KADHIRAVANEG, based on the repository owner’s confirmation on 2026-12-05."
+      },
+      "fonts": {
+        "status": "verified",
+        "note": "Font-family licenses documented and notices bundled: IBM Plex Mono, Space Grotesk. Historical PF2 conversion ancestry is not independently verified.",
+        "source": "https://github.com/google/fonts",
+        "license": "OFL-1.1",
+        "files": [
+          {
+            "file": "neobrutal/fonts/IBMPlexMono-16.pf2",
+            "family": "IBM Plex Mono",
+            "license": "OFL-1.1",
+            "notice": "neobrutal/fonts/licenses/IBMPlexMono-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/ibmplexmono/OFL.txt"
+          },
+          {
+            "file": "neobrutal/fonts/SpaceGrotesk-20.pf2",
+            "family": "Space Grotesk",
+            "license": "OFL-1.1",
+            "notice": "neobrutal/fonts/licenses/SpaceGrotesk-OFL.txt",
+            "source": "https://raw.githubusercontent.com/google/fonts/4662aa00aa3cbe69de11428b65ead922c2ab9683/ofl/spacegrotesk/OFL.txt"
+          }
+        ]
+      }
+    },
+    "testing": {
+      "runs": [
+        {
+          "engine": "grub-bios",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/neobrutal-grub-bios-1920x1080.png"
+        },
+        {
+          "engine": "grub-bios",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/neobrutal-grub-bios-1024x768.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1920x1080",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/neobrutal-grub-uefi-1920x1080.png"
+        },
+        {
+          "engine": "grub-uefi",
+          "resolution": "1024x768",
+          "status": "captured",
+          "date": "2026-12-05",
+          "harnessVersion": 2,
+          "screenshot": "artifacts/qemu/neobrutal-grub-uefi-1024x768.png"
+        }
+      ]
+    },
+    "boxMetrics": {
+      "box/frame_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/item_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      },
+      "box/sel_*.png": {
+        "left": 8,
+        "top": 8,
+        "right": 8,
+        "bottom": 8
+      }
+    },
     "themeText": "title-text: \"\"\ndesktop-image: \"background.png\"\ndesktop-image-scale-method: \"stretch\"\ndesktop-color: \"#FFF9EC\"\n\n+ boot_menu {\n  left = 44%\n  top = 39%\n  width = 48%\n  height = 40%\n  item_font = \"Space Grotesk Regular 20\"\n  item_color = \"#0A0A0A\"\n  selected_item_color = \"#0A0A0A\"\n  item_height = 58\n  item_padding = 14\n  item_spacing = 10\n  menu_pixmap_style = \"box/frame_*.png\"\n  item_pixmap_style = \"box/item_*.png\"\n  selected_item_pixmap_style = \"box/sel_*.png\"\n  scrollbar = false\n}\n\n+ progress_bar {\n  id = \"__timeout__\"\n  left = 44%\n  top = 82%\n  width = 48%\n  height = 10\n  fg_color = \"#FFE14D\"\n  bg_color = \"#FFFFFF\"\n  border_color = \"#0A0A0A\"\n  text_color = \"#0A0A0A\"\n  text = \"\"\n  font = \"IBM Plex Mono Regular 16\"\n}\n"
   }
 ];

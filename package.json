@@ -1,0 +1,14 @@
+{
+  "name": "gorgeous-grub",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "bash tools/test-env.sh check",
+    "test:browser": "node tests/browser.cjs && node tests/hero-autoplay.cjs && node tests/color-mode.cjs",
+    "snapshot": "node tools/snapshot.cjs",
+    "catalog": "node tools/generate-catalog.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}

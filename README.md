@@ -463,5 +463,9 @@ You can test themes, scripts, and preview rendering locally without touching you
 ## License
 
 MIT for the code (`install.sh`, static site). See [LICENSE](./LICENSE).
-Background artwork belongs to respective artists — see each theme folder for attribution.
+Artwork is credited to KADHIRAVANEG based on the repository owner’s confirmation on 2026-12-05. Font-family notices are included with each theme; see [asset credits](docs/ASSET-CREDITS.md). The code’s MIT license and the separate font/artwork records are tracked in `themes.json`.
 PRs welcome.
+
+## Strengthen branch validation
+
+See [Testing and local preview](docs/TESTING.md) for isolated installer tests, complete browser snapshots, and BIOS/UEFI QEMU captures across all themes. The gallery includes engine filters, resolution previews, accessible entry controls, and explicit test evidence. Disable a managed rEFInd theme with `sudo ./install.sh --uninstall-refind`; this preserves unrelated settings and leaves assets on disk.

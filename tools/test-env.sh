@@ -33,7 +33,10 @@ cmd_check() {
 
   info "Validating themes and catalog..."
   bash tests/validate.sh
-  ok "All static validations passed."
+  python3 tests/compact-layout.py
+  python3 tests/installer.py
+  node tests/manifest.test.mjs
+  ok "Static validation and isolated installer tests passed."
 }
 
 cmd_serve() {
@@ -43,27 +46,7 @@ cmd_serve() {
 }
 
 cmd_snapshot() {
-  local theme="${1:-}"
-  [[ -n "$theme" ]] || die "usage: $0 snapshot <theme-slug>"
-  [[ -d "$theme" && -f "$theme/theme.txt" ]] || die "theme '$theme' not found"
-
-  local out_dir="artifacts/snapshots"
-  mkdir -p "$out_dir"
-  local out_file="$out_dir/${theme}.png"
-
-  info "Generating snapshot for theme '$theme'..."
-  local bg
-  bg="$(sed -nE 's/^[[:space:]]*desktop-image:[[:space:]]*"([^"]+)".*/\1/p' "$theme/theme.txt")"
-  if [[ -f "$theme/$bg" ]]; then
-    if [[ -f "$theme/overlay.png" ]] && command -v magick >/dev/null 2>&1; then
-      magick "$theme/$bg" "$theme/overlay.png" -composite -resize 1920x1080 "$out_file"
-    elif [[ -f "$theme/$bg" ]]; then
-      cp "$theme/$bg" "$out_file"
-    fi
-    ok "Snapshot generated at: $out_file"
-  else
-    die "Desktop background '$bg' not found in $theme"
-  fi
+  node tools/snapshot.cjs "${1:-}" "${2:-1920x1080}"
 }
 
 cmd_qemu() {
@@ -132,6 +115,7 @@ EOF
 
   cat << EOF >> "$tmp_dir/boot/grub/grub.cfg"
 set theme=/boot/grub/themes/$theme/theme.txt
+set gfxterm_font="Unifont Regular 16"
 terminal_output gfxterm
 
 set timeout=15
@@ -179,25 +163,9 @@ cmd_qemu_refind() {
   fi
   [[ -n "$ovmf_firmware" && -f "$ovmf_firmware" ]] || die "OVMF UEFI firmware not found. Install edk2-ovmf."
 
-  local refind_bin=""
-  local cand
-  for cand in /usr/share/refind/refind_x64.efi /tmp/usr/share/refind/refind_x64.efi; do
-    if [[ -f "$cand" ]]; then
-      refind_bin="$cand"
-      break
-    fi
-  done
-
-  if [[ -z "$refind_bin" ]]; then
-    info "Preparing standalone rEFInd binary for virtual testing..."
-    local cache_pkg="/tmp/refind_pkg.tar.zst"
-    if [[ ! -f "$cache_pkg" ]]; then
-      curl -sL "https://archlinux.org/packages/extra/x86_64/refind/download" > "$cache_pkg"
-    fi
-    tar -I zstd -xf "$cache_pkg" -C /tmp/ usr/share/refind/
-    refind_bin="/tmp/usr/share/refind/refind_x64.efi"
-  fi
-  [[ -f "$refind_bin" ]] || die "rEFInd binary not available"
+  local refind_assets="${GORGEOUS_REFIND_ASSETS:-/usr/share/refind}"
+  local refind_bin="$refind_assets/refind_x64.efi"
+  [[ -f "$refind_bin" ]] || die "rEFInd binary not found. Install rEFInd, or set GORGEOUS_REFIND_ASSETS to an extracted distro share/refind directory."
 
   local tmp_disk
   tmp_disk="$(mktemp -d)"
@@ -209,13 +177,9 @@ cmd_qemu_refind() {
   mkdir -p "$tmp_disk/EFI/BOOT/icons"
   cp "$refind_bin" "$tmp_disk/EFI/BOOT/bootx64.efi"
 
-  local icon_src
-  for icon_src in /usr/share/refind/icons /tmp/usr/share/refind/icons; do
-    if [[ -d "$icon_src" ]]; then
-      cp -r "$icon_src/." "$tmp_disk/EFI/BOOT/icons/"
-      break
-    fi
-  done
+  if [[ -d "$refind_assets/icons" ]]; then
+    cp -r "$refind_assets/icons/." "$tmp_disk/EFI/BOOT/icons/"
+  fi
 
   cp -rL "$theme/." "$tmp_disk/EFI/BOOT/themes/$theme/"
 
@@ -252,7 +216,7 @@ usage() {
 case "${1:-}" in
   check)        cmd_check ;;
   serve)        cmd_serve "${2:-8000}" ;;
-  snapshot)     cmd_snapshot "${2:-}" ;;
+  snapshot)     cmd_snapshot "${2:-}" "${3:-1920x1080}" ;;
   qemu)         cmd_qemu "${2:-}" ;;
   qemu-refind)  cmd_qemu_refind "${2:-nimbus}" ;;
   -h|--help)    usage ;;

@@ -1,22 +1,23 @@
 title-text:    ""
-desktop-image: "background_ui.png"
+desktop-image: "background.jpg"
+desktop-image-scale-method: "stretch"
 desktop-color: "#d6d3cb"
 
 + label {
-    top    = 66%
+    top    = 3%
     left   = 0
     width  = 100%
     align  = "center"
-    text   = "CELEBRATE · DIVERSITY"
+    text   = "SELECT A SYSTEM"
     color  = "#1a1a1a"
     font   = "Cinzel Regular 24"
 }
 
 + boot_menu {
-    left                       = 28%
-    top                        = 72%
-    width                      = 44%
-    height                     = 20%
+    left                       = 8%
+    top                        = 9%
+    width                      = 84%
+    height                     = 23%
     item_font                  = "Cinzel Regular 24"
     item_color                 = "#1a1a1a"
     selected_item_color        = "#000000"
@@ -29,9 +30,9 @@ desktop-color: "#d6d3cb"
 
 + progress_bar {
     id           = "__timeout__"
-    left         = 28%
-    top          = 94%
-    width        = 44%
+    left         = 8%
+    top          = 33%
+    width        = 84%
     height       = 3
     fg_color     = "#1a1a1a"
     bg_color     = "#c0bdb5"

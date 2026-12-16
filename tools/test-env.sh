@@ -5,6 +5,7 @@
 #   ./tools/test-env.sh check                # Run static linters & asset validators
 #   ./tools/test-env.sh serve [port]         # Start live preview HTTP server (default: 8000)
 #   ./tools/test-env.sh snapshot <theme>     # Render SVG/PNG layout snapshot to artifacts
+#   ./tools/test-env.sh compare              # Compare browser snapshots with QEMU captures
 #   ./tools/test-env.sh qemu <theme>         # Boot theme in interactive GRUB QEMU test VM (vertical)
 #   ./tools/test-env.sh qemu-refind <theme>  # Boot theme in interactive UEFI rEFInd QEMU test VM (horizontal dock)
 #
@@ -47,6 +48,10 @@ cmd_serve() {
 
 cmd_snapshot() {
   node tools/snapshot.cjs "${1:-}" "${2:-1920x1080}"
+}
+
+cmd_compare() {
+  python3 tools/compare-previews.py "$@"
 }
 
 cmd_qemu() {
@@ -121,19 +126,19 @@ terminal_output gfxterm
 set timeout=15
 set timeout_style=menu
 
-menuentry "Arch Linux (Test Entry)" {
+menuentry "Arch Linux (Test Entry)" --class arch --class gnu-linux --class os {
     echo "Booting Arch Linux..."
 }
-menuentry "Ubuntu 24.04 LTS" {
+menuentry "Ubuntu 24.04 LTS" --class ubuntu --class gnu-linux --class os {
     echo "Booting Ubuntu..."
 }
-menuentry "Fedora Workstation 41" {
+menuentry "Fedora Workstation 41" --class fedora --class gnu-linux --class os {
     echo "Booting Fedora..."
 }
-menuentry "Windows Boot Manager" {
+menuentry "Windows Boot Manager" --class windows --class os {
     echo "Chainloading Windows..."
 }
-menuentry "UEFI Firmware Settings" {
+menuentry "UEFI Firmware Settings" --class firmware --class efi {
     fwsetup
 }
 EOF
@@ -217,6 +222,7 @@ case "${1:-}" in
   check)        cmd_check ;;
   serve)        cmd_serve "${2:-8000}" ;;
   snapshot)     cmd_snapshot "${2:-}" "${3:-1920x1080}" ;;
+  compare)      shift; cmd_compare "$@" ;;
   qemu)         cmd_qemu "${2:-}" ;;
   qemu-refind)  cmd_qemu_refind "${2:-nimbus}" ;;
   -h|--help)    usage ;;

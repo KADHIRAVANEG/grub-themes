@@ -48,6 +48,19 @@ while IFS= read -r theme_file; do
     done
   done < <(sed -nE 's/^[[:space:]]*(menu_pixmap_style|item_pixmap_style|selected_item_pixmap_style)[[:space:]]*=[[:space:]]*"([^"]+)".*/\2/p' "$theme_file")
 
+  icon_width="$(sed -nE 's/^[[:space:]]*icon_width[[:space:]]*=[[:space:]]*([0-9]+).*/\1/p' "$theme_file" | head -n 1)"
+  if [[ -n "$icon_width" && "$icon_width" -gt 0 ]]; then
+    for icon in gnu-linux arch ubuntu fedora debian nixos windows firmware recovery; do
+      if [[ ! -f "$theme_dir/icons/$icon.png" ]]; then
+        printf 'missing class icon: %s -> icons/%s.png\n' "$theme_file" "$icon" >&2
+        errors=1
+      elif file "$theme_dir/icons/$icon.png" | grep -qE '16-bit|1-bit colormap|grayscale|gray\+alpha'; then
+        printf 'unsupported GRUB PNG encoding in icon: %s -> icons/%s.png\n' "$theme_file" "$icon" >&2
+        errors=1
+      fi
+    done
+  fi
+
   while IFS= read -r image_file; do
     if [[ ! -f "$theme_dir/$image_file" ]]; then
       printf 'missing GRUB image component: %s -> %s\n' "$theme_file" "$image_file" >&2

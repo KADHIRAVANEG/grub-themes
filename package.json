@@ -5,6 +5,7 @@
   "scripts": {
     "test": "bash tools/test-env.sh check",
     "test:browser": "node tests/browser.cjs && node tests/hero-autoplay.cjs && node tests/color-mode.cjs",
+    "test:visual": "python3 tools/compare-previews.py",
     "snapshot": "node tools/snapshot.cjs",
     "catalog": "node tools/generate-catalog.mjs"
   },

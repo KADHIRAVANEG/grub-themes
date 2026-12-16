@@ -12,6 +12,11 @@ my_theme/
 ├── background.png
 ├── fonts/
 │   └── MyFont-20.pf2
+├── icons/
+│   ├── gnu-linux.png
+│   ├── windows.png
+│   ├── firmware.png
+│   └── recovery.png
 └── box/
     ├── sel_c.png
     ├── sel_n.png
@@ -34,6 +39,8 @@ Do not bake menu UI, dimming, color grading, or generated artwork into a supplie
 + image {
     left = 0
     top = 0
+    width = 100%
+    height = 100%
     file = "overlay.png"
 }
 ```
@@ -80,6 +87,9 @@ Example:
     item_height = 54
     item_padding = 18
     item_spacing = 12
+    icon_width = 18
+    icon_height = 18
+    item_icon_space = 8
     menu_pixmap_style = "box/frame_*.png"
     item_pixmap_style = "box/item_*.png"
     selected_item_pixmap_style = "box/sel_*.png"
@@ -88,6 +98,10 @@ Example:
 ```
 
 All nine files referenced by a wildcard must exist. The validation script checks this.
+
+## Entry class icons
+
+GRUB chooses an icon from the `--class` values attached to a menu entry. Bundle icons for `gnu-linux`, `windows`, `firmware`, and `recovery`, plus any distro aliases the theme should recognize (for example `arch`, `ubuntu`, `fedora`, `debian`, `nixos`, `windows10`, `windows11`, `efi`, and `uefi`). Keep icon dimensions consistent with `icon_width` and `icon_height`. The validation and QEMU harness exercise these classes rather than drawing decorative substitutes.
 
 ## Fonts
 
@@ -104,7 +118,7 @@ Add the theme to `themes.json`. Important fields are:
 - `menu.selected`: selected preview row;
 - `status`: `working` or `maintenance`.
 
-The browser parser currently mirrors GRUB desktop images, multiple image and boot-menu components, labels, progress bars, menu frames, normal-item boxes, and selected-item boxes.
+The browser parser currently mirrors GRUB desktop images, multiple image and boot-menu components, labels, progress bars, menu frames, normal-item boxes, selected-item boxes, and class icons. Menu content is inset using the same nine-slice edge dimensions as GRUB.
 
 ## Regenerate and validate
 
@@ -112,7 +126,10 @@ Run these after changing a theme or manifest entry:
 
 ```bash
 node tools/generate-catalog.mjs
-bash tests/validate.sh
+npm test
+npm run test:browser
+npm run test:visual
+python3 tools/verify-qemu.py
 git diff --check
 ```
 
@@ -126,6 +143,8 @@ The validation checks backgrounds, referenced image components, styled-box slice
 - Menu occupies genuinely usable negative space in the artwork.
 - Text remains readable without dimming the entire background.
 - Normal and selected entries are distinguishable.
+- Entry class icons are readable and do not collide with labels.
+- Geometry works at 1024×768, 1366×768, 1920×1080, and 2560×1440.
 - Every referenced file is stored inside the theme directory.
 - Website preview comes from `theme.txt` and matches the GRUB composition.
 - `catalog.generated.js` is current.

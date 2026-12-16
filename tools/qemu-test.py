@@ -17,6 +17,20 @@ import time
 REPO = Path(__file__).resolve().parents[1]
 
 
+def entry_classes(entry):
+    value = entry.lower()
+    if 'windows' in value:
+        return ['windows', 'os']
+    if any(token in value for token in ['firmware', 'uefi', 'bios']):
+        return ['firmware', 'efi']
+    if any(token in value for token in ['advanced', 'recovery', 'rollback', 'snapshot']):
+        return ['recovery', 'gnu-linux', 'os']
+    for distro in ['ubuntu', 'fedora', 'debian', 'nixos', 'arch']:
+        if distro in value or (distro == 'arch' and 'cachyos' in value):
+            return [distro, 'gnu-linux', 'os']
+    return ['gnu-linux', 'os']
+
+
 def qmp_call(stream, execute, arguments=None):
     stream.write((json.dumps({"execute": execute, "arguments": arguments or {}}) + "\n").encode())
     stream.flush()
@@ -49,7 +63,8 @@ def capture(theme, resolution, engine, output, refind_assets=None):
                    f'echo GORGEOUS_READY_{theme["slug"]}', 'terminal_output gfxterm']
         for entry in theme['menu']['entries']:
             safe = entry.replace('"', '').replace('\\', '').replace('$', '')
-            config += [f'menuentry "{safe}" {{', '  echo "Preview only; no OS is installed in this VM"', '}']
+            classes = ' '.join(f'--class {name}' for name in entry_classes(entry))
+            config += [f'menuentry "{safe}" {classes} {{', '  echo "Preview only; no OS is installed in this VM"', '}']
         (grub / 'grub.cfg').write_text('\n'.join(config) + '\n')
         iso = work / 'theme.iso'
         build = subprocess.run(['grub-mkrescue', '-o', str(iso), str(work / 'iso')], capture_output=True, text=True)

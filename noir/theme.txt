@@ -3,6 +3,10 @@ desktop-image: "background_ui.png"
 desktop-color: "#000000"
 
 + boot_menu {
+    item_pixmap_style = "box/item_*.png"
+    icon_width = 18
+    icon_height = 18
+    item_icon_space = 8
     left                       = 9%
     top                        = 14%
     width                      = 55%

@@ -18,8 +18,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/miku-grub-bios-1920x1080.png",
-      "sha256": "ac0b65882e8685293bc1ec7798234563433c0bc20ade8e75ddb454b3ada8da77",
-      "selectedSha256": "51c18ebcc84bbf2365694b0f7195d58dca7413e17910ef04b91f9f9421cf33fa"
+      "sha256": "b223c82045035cc226d779d1b6800739e1d43d7fb87fcb24efc8527e27c903d6",
+      "selectedSha256": "e9ad1b507a864b952f7b30ccdd1131a6eecac03a6bc94914b7e15b7b0c1cf3d5"
     },
     {
       "slug": "miku",
@@ -29,8 +29,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/miku-grub-bios-1024x768.png",
-      "sha256": "3837f5050827b87bdf5438d7625bf26e727b333db49f6c77eef338269158a818",
-      "selectedSha256": "984eac9d52210004592dbe330637f93fdc1b3f86459c81ec185dd7eaef569cbe"
+      "sha256": "2745d9ae1e0c6b6bf96c12b3a921477d71b7cfdd293f57536921679eb3779349",
+      "selectedSha256": "9631751eef028cf5d2e13fcdee0b05983fad1386ca68c1a1e5bb11561f4480dd"
     },
     {
       "slug": "miku",
@@ -40,8 +40,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/miku-grub-uefi-1920x1080.png",
-      "sha256": "ac0b65882e8685293bc1ec7798234563433c0bc20ade8e75ddb454b3ada8da77",
-      "selectedSha256": "51c18ebcc84bbf2365694b0f7195d58dca7413e17910ef04b91f9f9421cf33fa"
+      "sha256": "b223c82045035cc226d779d1b6800739e1d43d7fb87fcb24efc8527e27c903d6",
+      "selectedSha256": "e9ad1b507a864b952f7b30ccdd1131a6eecac03a6bc94914b7e15b7b0c1cf3d5"
     },
     {
       "slug": "miku",
@@ -51,8 +51,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/miku-grub-uefi-1024x768.png",
-      "sha256": "3837f5050827b87bdf5438d7625bf26e727b333db49f6c77eef338269158a818",
-      "selectedSha256": "984eac9d52210004592dbe330637f93fdc1b3f86459c81ec185dd7eaef569cbe"
+      "sha256": "2745d9ae1e0c6b6bf96c12b3a921477d71b7cfdd293f57536921679eb3779349",
+      "selectedSha256": "9631751eef028cf5d2e13fcdee0b05983fad1386ca68c1a1e5bb11561f4480dd"
     },
     {
       "slug": "penguin",
@@ -62,8 +62,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/penguin-grub-bios-1920x1080.png",
-      "sha256": "ba8d8442661a24ad1b8d81578c2710b768b83d64c915734b5e5b37d123901710",
-      "selectedSha256": "64b368cf30ed8bfd48a19d4e7f487926ed532a20361f3edac87e3b8c536f51e4"
+      "sha256": "08dad7861daf02f14eb6578355a1e2bed5c652b73256952953239d6823d9d516",
+      "selectedSha256": "ebd551a51b24a934dd422f1148b2d2316ab6caed0a9b69c4a752583a2f4e0ff0"
     },
     {
       "slug": "penguin",
@@ -73,8 +73,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/penguin-grub-bios-1024x768.png",
-      "sha256": "84a3e2e988acf4e6fd9d4fe83a98be09955da494e33ce87adac65f4de9b28001",
-      "selectedSha256": "60b0c538ec8e139cf573b6e008f98f4d435cd40256c74f4eac0da5c86afe9d82"
+      "sha256": "65734555dcd155c48f12c3885493604b2ce0bf1cb49f248a08dc952bb635f9c4",
+      "selectedSha256": "3020ad23aa1a96bc953702d96fddaf31ddc95a21f7f66325988eee6924ba5d4f"
     },
     {
       "slug": "penguin",
@@ -84,8 +84,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/penguin-grub-uefi-1920x1080.png",
-      "sha256": "ba8d8442661a24ad1b8d81578c2710b768b83d64c915734b5e5b37d123901710",
-      "selectedSha256": "64b368cf30ed8bfd48a19d4e7f487926ed532a20361f3edac87e3b8c536f51e4"
+      "sha256": "08dad7861daf02f14eb6578355a1e2bed5c652b73256952953239d6823d9d516",
+      "selectedSha256": "ebd551a51b24a934dd422f1148b2d2316ab6caed0a9b69c4a752583a2f4e0ff0"
     },
     {
       "slug": "penguin",
@@ -95,8 +95,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/penguin-grub-uefi-1024x768.png",
-      "sha256": "84a3e2e988acf4e6fd9d4fe83a98be09955da494e33ce87adac65f4de9b28001",
-      "selectedSha256": "60b0c538ec8e139cf573b6e008f98f4d435cd40256c74f4eac0da5c86afe9d82"
+      "sha256": "65734555dcd155c48f12c3885493604b2ce0bf1cb49f248a08dc952bb635f9c4",
+      "selectedSha256": "3020ad23aa1a96bc953702d96fddaf31ddc95a21f7f66325988eee6924ba5d4f"
     },
     {
       "slug": "nes",
@@ -106,8 +106,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/nes-grub-bios-1920x1080.png",
-      "sha256": "7052b62528cef301f26c6c60bbb615b38854f5b09f0830dbe249889eb0c61e10",
-      "selectedSha256": "cb442dcc7d44430705d7035635679a683e4f31fd72cb910950401610bb7f8394"
+      "sha256": "69b23eb3035260e8d7784c5f2ce595fe3f5fdf7378f203b7fcf287b94a3a9648",
+      "selectedSha256": "5b307ba027beff55645b98bf62b637c0ed16248dda6ea110c8cc9bce4954dc31"
     },
     {
       "slug": "nes",
@@ -117,8 +117,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/nes-grub-bios-1024x768.png",
-      "sha256": "804910e9f62aa9a9ed1f6886fdf69ea4b5dcc4e0e256ae9283619b03ef7d92cd",
-      "selectedSha256": "ac7ce2224a01f3142e709a5df4c48b4daf93c374465c6e14a71f8388a52756d8"
+      "sha256": "fd4b47d9e7f5a32c103c74e8a81264d1706e7b371e208bcf6a453e97cec802aa",
+      "selectedSha256": "f26b87a261f92db78093455f0f657b887a6e9a55aa643cbfdde540266deecc9b"
     },
     {
       "slug": "nes",
@@ -128,8 +128,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/nes-grub-uefi-1920x1080.png",
-      "sha256": "7052b62528cef301f26c6c60bbb615b38854f5b09f0830dbe249889eb0c61e10",
-      "selectedSha256": "cb442dcc7d44430705d7035635679a683e4f31fd72cb910950401610bb7f8394"
+      "sha256": "69b23eb3035260e8d7784c5f2ce595fe3f5fdf7378f203b7fcf287b94a3a9648",
+      "selectedSha256": "5b307ba027beff55645b98bf62b637c0ed16248dda6ea110c8cc9bce4954dc31"
     },
     {
       "slug": "nes",
@@ -139,8 +139,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/nes-grub-uefi-1024x768.png",
-      "sha256": "804910e9f62aa9a9ed1f6886fdf69ea4b5dcc4e0e256ae9283619b03ef7d92cd",
-      "selectedSha256": "ac7ce2224a01f3142e709a5df4c48b4daf93c374465c6e14a71f8388a52756d8"
+      "sha256": "fd4b47d9e7f5a32c103c74e8a81264d1706e7b371e208bcf6a453e97cec802aa",
+      "selectedSha256": "f26b87a261f92db78093455f0f657b887a6e9a55aa643cbfdde540266deecc9b"
     },
     {
       "slug": "nimbus",
@@ -150,8 +150,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/nimbus-grub-bios-1920x1080.png",
-      "sha256": "388d91e8ec907d9af03ddd603879fdf2ef04a6e8489b626eb5f2d119b556f37f",
-      "selectedSha256": "907c3eb2985148b932cef771abfa1500763483ca6171831840658408fa75715f"
+      "sha256": "c0d6e19af2a8453b9be20fe198d8714b5a2e0fb8bbd85cd0fb10d37fbf7187c2",
+      "selectedSha256": "a8f1ef7f3a787d389e150d288c526433b76d919ac187c5c68ded26fc3a50faf9"
     },
     {
       "slug": "nimbus",
@@ -161,8 +161,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/nimbus-grub-bios-1024x768.png",
-      "sha256": "905b1e93c0f709a9641c6409ac07851413fa4fc3cc6d83d33381a32a31843610",
-      "selectedSha256": "6e5c7d0665bec8e5e78d6c9501ab993407beee4ecd86d095af4146a2b0c992c8"
+      "sha256": "87607620a1c39a0e6e5ed9c65490e503f5edcd52e962de31a576172d5b9483a5",
+      "selectedSha256": "d4d7a18c5355020f729f29e4e1f6829b5d10dd72dd6a1f69d9d51e0036dbe392"
     },
     {
       "slug": "nimbus",
@@ -172,8 +172,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/nimbus-grub-uefi-1920x1080.png",
-      "sha256": "388d91e8ec907d9af03ddd603879fdf2ef04a6e8489b626eb5f2d119b556f37f",
-      "selectedSha256": "907c3eb2985148b932cef771abfa1500763483ca6171831840658408fa75715f"
+      "sha256": "c0d6e19af2a8453b9be20fe198d8714b5a2e0fb8bbd85cd0fb10d37fbf7187c2",
+      "selectedSha256": "a8f1ef7f3a787d389e150d288c526433b76d919ac187c5c68ded26fc3a50faf9"
     },
     {
       "slug": "nimbus",
@@ -183,8 +183,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/nimbus-grub-uefi-1024x768.png",
-      "sha256": "905b1e93c0f709a9641c6409ac07851413fa4fc3cc6d83d33381a32a31843610",
-      "selectedSha256": "6e5c7d0665bec8e5e78d6c9501ab993407beee4ecd86d095af4146a2b0c992c8"
+      "sha256": "87607620a1c39a0e6e5ed9c65490e503f5edcd52e962de31a576172d5b9483a5",
+      "selectedSha256": "d4d7a18c5355020f729f29e4e1f6829b5d10dd72dd6a1f69d9d51e0036dbe392"
     },
     {
       "slug": "nimbus",
@@ -216,8 +216,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/street-grub-bios-1920x1080.png",
-      "sha256": "f2c653276c5981f3861a050311a69b80d6c3b5d6bc8f3834a9301ee6ce1a842b",
-      "selectedSha256": "d7f02f26548a8336e6be1fb1c260b30fe019b11001d59c8f68bfeeb9d66a9cf6"
+      "sha256": "cb70b5ff061b5c169fde2bb4f5de0c78071f7ee6768337f56139297b1740feed",
+      "selectedSha256": "2521524832e410d55174a42725b258f9ea3bef311696be173f555352d76919b1"
     },
     {
       "slug": "street",
@@ -227,8 +227,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/street-grub-bios-1024x768.png",
-      "sha256": "f083a622bda9bf7dd8b858f47d2fbb753c0fb11f8491d2cbc4549098d66a600d",
-      "selectedSha256": "b83649a89c4a256aa6740b7880796008116532fa99f2af8c8bc0331b4794f6a9"
+      "sha256": "2469061056a4165f628e3874831bcc895b759ce3da79d4fd2ed50e405fbd77bc",
+      "selectedSha256": "d3beffffd636c87091b5b621645d3d0234a5e61e3366fc37f403012d609153c2"
     },
     {
       "slug": "street",
@@ -238,8 +238,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/street-grub-uefi-1920x1080.png",
-      "sha256": "f2c653276c5981f3861a050311a69b80d6c3b5d6bc8f3834a9301ee6ce1a842b",
-      "selectedSha256": "d7f02f26548a8336e6be1fb1c260b30fe019b11001d59c8f68bfeeb9d66a9cf6"
+      "sha256": "cb70b5ff061b5c169fde2bb4f5de0c78071f7ee6768337f56139297b1740feed",
+      "selectedSha256": "2521524832e410d55174a42725b258f9ea3bef311696be173f555352d76919b1"
     },
     {
       "slug": "street",
@@ -249,8 +249,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/street-grub-uefi-1024x768.png",
-      "sha256": "f083a622bda9bf7dd8b858f47d2fbb753c0fb11f8491d2cbc4549098d66a600d",
-      "selectedSha256": "b83649a89c4a256aa6740b7880796008116532fa99f2af8c8bc0331b4794f6a9"
+      "sha256": "2469061056a4165f628e3874831bcc895b759ce3da79d4fd2ed50e405fbd77bc",
+      "selectedSha256": "d3beffffd636c87091b5b621645d3d0234a5e61e3366fc37f403012d609153c2"
     },
     {
       "slug": "gas_station",
@@ -260,8 +260,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/gas_station-grub-bios-1920x1080.png",
-      "sha256": "cbef4e4bd54b8aeeb5fc1dab7983a72180eab08c672019c08dc1d16c4ee5e88f",
-      "selectedSha256": "33da5a1ab3fe457d2c8cfd675c08996de3510dbb8833fa3a3c456084de978736"
+      "sha256": "760abb7ed50d3460ca8f686e6b40e9202744b5ca06b703671287e71e7ab15f80",
+      "selectedSha256": "727d23d38ffd941d848ea012316d59c053fafee01a7a42263e4143747ca4849b"
     },
     {
       "slug": "gas_station",
@@ -271,8 +271,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/gas_station-grub-bios-1024x768.png",
-      "sha256": "013ce43876e8ff38602f482dd3c676591ad9b4558f5b24ba2eb37f1de17df14b",
-      "selectedSha256": "2fdee8c75c28b3969b054f90f45aa693a460d333e0d8fe1fbf604bd6c0688b5f"
+      "sha256": "11bc92e724a4ae9df1db69e3d3ee5a483a237227b91e9554a0dc3954ce08769f",
+      "selectedSha256": "bb74647f0cb3ad8156492f4baa08a123664edaaf2364bca0b7d572179968300b"
     },
     {
       "slug": "gas_station",
@@ -282,8 +282,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/gas_station-grub-uefi-1920x1080.png",
-      "sha256": "cbef4e4bd54b8aeeb5fc1dab7983a72180eab08c672019c08dc1d16c4ee5e88f",
-      "selectedSha256": "33da5a1ab3fe457d2c8cfd675c08996de3510dbb8833fa3a3c456084de978736"
+      "sha256": "760abb7ed50d3460ca8f686e6b40e9202744b5ca06b703671287e71e7ab15f80",
+      "selectedSha256": "727d23d38ffd941d848ea012316d59c053fafee01a7a42263e4143747ca4849b"
     },
     {
       "slug": "gas_station",
@@ -293,8 +293,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/gas_station-grub-uefi-1024x768.png",
-      "sha256": "013ce43876e8ff38602f482dd3c676591ad9b4558f5b24ba2eb37f1de17df14b",
-      "selectedSha256": "2fdee8c75c28b3969b054f90f45aa693a460d333e0d8fe1fbf604bd6c0688b5f"
+      "sha256": "11bc92e724a4ae9df1db69e3d3ee5a483a237227b91e9554a0dc3954ce08769f",
+      "selectedSha256": "bb74647f0cb3ad8156492f4baa08a123664edaaf2364bca0b7d572179968300b"
     },
     {
       "slug": "gas_station",
@@ -326,8 +326,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/bmw-grub-bios-1920x1080.png",
-      "sha256": "4242fe0a78e5f59411d6309959afa49ffa37d21cbff8cea5b1d84d04464cac04",
-      "selectedSha256": "a83c351e5050b0976ea5d0853b4152127ed206d76eca4f301837c0be3e960e40"
+      "sha256": "932a2eb61c84bd0b97ed7605ec8ed0ad79108cd58f691892d6e171e303e5a94d",
+      "selectedSha256": "577fd4ba18cb584db34d06996c085403ffe386a86fae805411e806e0af1d718a"
     },
     {
       "slug": "bmw",
@@ -337,8 +337,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/bmw-grub-bios-1024x768.png",
-      "sha256": "e9028a266097f2f0c4e2ac4470d01a20386158971f58aa52d0b38c4c44a039fb",
-      "selectedSha256": "bd943276908ffeec057d70fb45c65b858486d08a46d405ad482a8e5d6c73fea4"
+      "sha256": "8d17100b5b3b28756333da3bad07c56c3c9d265f0b7fa19fbca6834f1d7c28ad",
+      "selectedSha256": "64e55ef3f5907f62b9f296606c71cee13c610fc0b456ebb684d6d71cd598b666"
     },
     {
       "slug": "bmw",
@@ -348,8 +348,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/bmw-grub-uefi-1920x1080.png",
-      "sha256": "4242fe0a78e5f59411d6309959afa49ffa37d21cbff8cea5b1d84d04464cac04",
-      "selectedSha256": "a83c351e5050b0976ea5d0853b4152127ed206d76eca4f301837c0be3e960e40"
+      "sha256": "932a2eb61c84bd0b97ed7605ec8ed0ad79108cd58f691892d6e171e303e5a94d",
+      "selectedSha256": "577fd4ba18cb584db34d06996c085403ffe386a86fae805411e806e0af1d718a"
     },
     {
       "slug": "bmw",
@@ -359,8 +359,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/bmw-grub-uefi-1024x768.png",
-      "sha256": "e9028a266097f2f0c4e2ac4470d01a20386158971f58aa52d0b38c4c44a039fb",
-      "selectedSha256": "bd943276908ffeec057d70fb45c65b858486d08a46d405ad482a8e5d6c73fea4"
+      "sha256": "8d17100b5b3b28756333da3bad07c56c3c9d265f0b7fa19fbca6834f1d7c28ad",
+      "selectedSha256": "64e55ef3f5907f62b9f296606c71cee13c610fc0b456ebb684d6d71cd598b666"
     },
     {
       "slug": "celebrate",
@@ -392,8 +392,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/celebrate-grub-bios-1920x1080.png",
-      "sha256": "b45edc0c7868b2c68abeee448692ed26f2a777e90b754607a8761730730cf9a1",
-      "selectedSha256": "88c6785c128b0815d4209df9980ebf9dbc9814a4adba1e4c369ed18052db2e02"
+      "sha256": "23135fd0a6c4c33968b0cb7bdc55603171c3b4d23db64f9953ade0438cb34f82",
+      "selectedSha256": "0d1e2a95841d1d3b6123b72b7fb6e237bfbdffe01c85689f0f8855d772022a7c"
     },
     {
       "slug": "celebrate",
@@ -403,8 +403,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/celebrate-grub-bios-1024x768.png",
-      "sha256": "134ea95589cb451130594218a2abcd7f9fc586ee0beb6bdbe797f51cecd673db",
-      "selectedSha256": "b0edaee5606b83a8efdd2d8d1c8d627d7b48d63acdaf3fd40d5235c639d1139d"
+      "sha256": "04e1fe45ba4bab08f2779c9ec0c03425469deef6d042dc8879e9c16ee5a79a60",
+      "selectedSha256": "665a582d49fe89167e1fe1471a2aec408e264edc81929ac094b7b9b9aa53ee2d"
     },
     {
       "slug": "celebrate",
@@ -414,8 +414,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/celebrate-grub-uefi-1920x1080.png",
-      "sha256": "b45edc0c7868b2c68abeee448692ed26f2a777e90b754607a8761730730cf9a1",
-      "selectedSha256": "88c6785c128b0815d4209df9980ebf9dbc9814a4adba1e4c369ed18052db2e02"
+      "sha256": "23135fd0a6c4c33968b0cb7bdc55603171c3b4d23db64f9953ade0438cb34f82",
+      "selectedSha256": "0d1e2a95841d1d3b6123b72b7fb6e237bfbdffe01c85689f0f8855d772022a7c"
     },
     {
       "slug": "celebrate",
@@ -425,8 +425,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/celebrate-grub-uefi-1024x768.png",
-      "sha256": "134ea95589cb451130594218a2abcd7f9fc586ee0beb6bdbe797f51cecd673db",
-      "selectedSha256": "b0edaee5606b83a8efdd2d8d1c8d627d7b48d63acdaf3fd40d5235c639d1139d"
+      "sha256": "04e1fe45ba4bab08f2779c9ec0c03425469deef6d042dc8879e9c16ee5a79a60",
+      "selectedSha256": "665a582d49fe89167e1fe1471a2aec408e264edc81929ac094b7b9b9aa53ee2d"
     },
     {
       "slug": "ben",
@@ -436,8 +436,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/ben-grub-bios-1920x1080.png",
-      "sha256": "1a4d9fff7ee41a73c8e160f8b48a282b47c4c26c372d10681fb5b922a3c4747d",
-      "selectedSha256": "9a22452ff723036b07ffdd6d7f1e878ad53b2982008fa66a08b73099273e415b"
+      "sha256": "23c36c87b75df8b8012aa932141dc79796418b8376dd496921efe2896306237f",
+      "selectedSha256": "81f8fb0b56866f7be78798a52ed225d7b5b4ed91dd76f37aff3a8fe83a0a5817"
     },
     {
       "slug": "ben",
@@ -447,8 +447,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/ben-grub-bios-1024x768.png",
-      "sha256": "03cbea8df2765d50d5b0d82ac30cc093e6e173566053f2d65b96ba0606c11fcc",
-      "selectedSha256": "1bcf6700e7a1fa420656c852d78ccd5db4fb544a94bdb8bbbf3410f32fd39289"
+      "sha256": "e3a6b9ab8b5a730283173f9da58d99fd4ea8feb4224628f210975a10c850b8c4",
+      "selectedSha256": "709b7d00a76eb9461b5f2c0b35a96ea1b91ef2067ea63d481919158cb795bbef"
     },
     {
       "slug": "ben",
@@ -458,8 +458,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/ben-grub-uefi-1920x1080.png",
-      "sha256": "1a4d9fff7ee41a73c8e160f8b48a282b47c4c26c372d10681fb5b922a3c4747d",
-      "selectedSha256": "9a22452ff723036b07ffdd6d7f1e878ad53b2982008fa66a08b73099273e415b"
+      "sha256": "23c36c87b75df8b8012aa932141dc79796418b8376dd496921efe2896306237f",
+      "selectedSha256": "81f8fb0b56866f7be78798a52ed225d7b5b4ed91dd76f37aff3a8fe83a0a5817"
     },
     {
       "slug": "ben",
@@ -469,8 +469,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/ben-grub-uefi-1024x768.png",
-      "sha256": "03cbea8df2765d50d5b0d82ac30cc093e6e173566053f2d65b96ba0606c11fcc",
-      "selectedSha256": "1bcf6700e7a1fa420656c852d78ccd5db4fb544a94bdb8bbbf3410f32fd39289"
+      "sha256": "e3a6b9ab8b5a730283173f9da58d99fd4ea8feb4224628f210975a10c850b8c4",
+      "selectedSha256": "709b7d00a76eb9461b5f2c0b35a96ea1b91ef2067ea63d481919158cb795bbef"
     },
     {
       "slug": "ben",
@@ -502,8 +502,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/noir-grub-bios-1920x1080.png",
-      "sha256": "442f96578c2cf905bd57c52c5aba74d6d15cba0e8b13d3ff24f4df841ed41e70",
-      "selectedSha256": "acfd4ddd8b568d3770f860a4e1d185963755e09dbce3476825d3de6b79304763"
+      "sha256": "6069d5820b74d0b6f883764e86adf0edda0008c8949166c88a388a39953a3d2a",
+      "selectedSha256": "272aa440859609ce46c3bb4b0d7b5a3f0591c3240d34f87651ae7112b4d44036"
     },
     {
       "slug": "noir",
@@ -513,8 +513,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/noir-grub-bios-1024x768.png",
-      "sha256": "57d2a69a3018746f54cf989bf2aa07b52392be3aabba1b1d30d3e61c23bc89da",
-      "selectedSha256": "1a657afa955516f1092f14db2dfb45e3c84c8a923ec7f539d7abd5855f3a2f81"
+      "sha256": "7fcda22641f80b9a1d83c3f5e86b52ab5ce2bc25f031ac2e4f405d607093c514",
+      "selectedSha256": "b24c2201023c96792a6eb6a94c32c4af6ebadfaf3deb1e89795acb81e351b501"
     },
     {
       "slug": "noir",
@@ -524,8 +524,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/noir-grub-uefi-1920x1080.png",
-      "sha256": "442f96578c2cf905bd57c52c5aba74d6d15cba0e8b13d3ff24f4df841ed41e70",
-      "selectedSha256": "acfd4ddd8b568d3770f860a4e1d185963755e09dbce3476825d3de6b79304763"
+      "sha256": "6069d5820b74d0b6f883764e86adf0edda0008c8949166c88a388a39953a3d2a",
+      "selectedSha256": "272aa440859609ce46c3bb4b0d7b5a3f0591c3240d34f87651ae7112b4d44036"
     },
     {
       "slug": "noir",
@@ -535,8 +535,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/noir-grub-uefi-1024x768.png",
-      "sha256": "57d2a69a3018746f54cf989bf2aa07b52392be3aabba1b1d30d3e61c23bc89da",
-      "selectedSha256": "1a657afa955516f1092f14db2dfb45e3c84c8a923ec7f539d7abd5855f3a2f81"
+      "sha256": "7fcda22641f80b9a1d83c3f5e86b52ab5ce2bc25f031ac2e4f405d607093c514",
+      "selectedSha256": "b24c2201023c96792a6eb6a94c32c4af6ebadfaf3deb1e89795acb81e351b501"
     },
     {
       "slug": "motorcycle",
@@ -546,8 +546,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/motorcycle-grub-bios-1920x1080.png",
-      "sha256": "08ae5899c8f97bfef2aa58863322ec976ae6f5dbfd320bf0d0ce9bc125b2f006",
-      "selectedSha256": "f2ae3b141daa96253f811e90ff1f51d3958babc882fb36c46f9cd73c06efbae3"
+      "sha256": "7abb8a719e17fedd0cd726173e17a87afa4ac9b59c1ed9c8f241424c6791b65d",
+      "selectedSha256": "1cafb63f1a804910e936fd2a1d4ef7b6b383cfb35084ca86c5985d9f937f94f9"
     },
     {
       "slug": "motorcycle",
@@ -557,8 +557,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/motorcycle-grub-bios-1024x768.png",
-      "sha256": "fa030c3f7ffcfc25ce7ffc1cc45b8e75c88477f8393ff9b7b0723abb67dfadce",
-      "selectedSha256": "a30d349814fb9816565208204105192b1bdb6ff22d4f3c50657f06f70bfa6018"
+      "sha256": "a4b2c1e66f3482e545a86706b803896978ce9c72b0447a27b6a83b53fc2e0e59",
+      "selectedSha256": "99bf648ca16e90f233793a5c7ffd9d51e02b9700ef12f2cb262cd37210b0b7c0"
     },
     {
       "slug": "motorcycle",
@@ -568,8 +568,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/motorcycle-grub-uefi-1920x1080.png",
-      "sha256": "08ae5899c8f97bfef2aa58863322ec976ae6f5dbfd320bf0d0ce9bc125b2f006",
-      "selectedSha256": "f2ae3b141daa96253f811e90ff1f51d3958babc882fb36c46f9cd73c06efbae3"
+      "sha256": "7abb8a719e17fedd0cd726173e17a87afa4ac9b59c1ed9c8f241424c6791b65d",
+      "selectedSha256": "1cafb63f1a804910e936fd2a1d4ef7b6b383cfb35084ca86c5985d9f937f94f9"
     },
     {
       "slug": "motorcycle",
@@ -579,8 +579,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/motorcycle-grub-uefi-1024x768.png",
-      "sha256": "fa030c3f7ffcfc25ce7ffc1cc45b8e75c88477f8393ff9b7b0723abb67dfadce",
-      "selectedSha256": "a30d349814fb9816565208204105192b1bdb6ff22d4f3c50657f06f70bfa6018"
+      "sha256": "a4b2c1e66f3482e545a86706b803896978ce9c72b0447a27b6a83b53fc2e0e59",
+      "selectedSha256": "99bf648ca16e90f233793a5c7ffd9d51e02b9700ef12f2cb262cd37210b0b7c0"
     },
     {
       "slug": "spider",
@@ -590,8 +590,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/spider-grub-bios-1920x1080.png",
-      "sha256": "612afdacd02b60662e736ca9f66315b67455d5d3937f8c739d53eb9b1b07ac71",
-      "selectedSha256": "23b31c4702e62c610831e57116599665d7a1b570160bb8538abe24f2dfd903c4"
+      "sha256": "71941ea0798a5352f27dc6a832bf5108210be84007d2d1d7d390740558c08287",
+      "selectedSha256": "21ecc6112661dd696dcbd45ea8d21faeca0f94bd3a5032aeabf32895ce2f8377"
     },
     {
       "slug": "spider",
@@ -601,8 +601,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/spider-grub-bios-1024x768.png",
-      "sha256": "8edc33f6f58d5e6e1b83b6c491dab608b55cce4ce2add3993bcf9b61f77ebfbc",
-      "selectedSha256": "21fb01a165d9e1313600765b46e0bade1a3325cb25b9c7d6f21f3597dbce4bd5"
+      "sha256": "b522405b9bef7c0c20c8b0863c5d0d8e1ed1f0887fa9d82e29cef58ed117a065",
+      "selectedSha256": "530388aa216429675579b779490e7c3f954ec0f2b5434232eb1f996fcc126fa6"
     },
     {
       "slug": "spider",
@@ -612,8 +612,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/spider-grub-uefi-1920x1080.png",
-      "sha256": "612afdacd02b60662e736ca9f66315b67455d5d3937f8c739d53eb9b1b07ac71",
-      "selectedSha256": "23b31c4702e62c610831e57116599665d7a1b570160bb8538abe24f2dfd903c4"
+      "sha256": "71941ea0798a5352f27dc6a832bf5108210be84007d2d1d7d390740558c08287",
+      "selectedSha256": "21ecc6112661dd696dcbd45ea8d21faeca0f94bd3a5032aeabf32895ce2f8377"
     },
     {
       "slug": "spider",
@@ -623,8 +623,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/spider-grub-uefi-1024x768.png",
-      "sha256": "8edc33f6f58d5e6e1b83b6c491dab608b55cce4ce2add3993bcf9b61f77ebfbc",
-      "selectedSha256": "21fb01a165d9e1313600765b46e0bade1a3325cb25b9c7d6f21f3597dbce4bd5"
+      "sha256": "b522405b9bef7c0c20c8b0863c5d0d8e1ed1f0887fa9d82e29cef58ed117a065",
+      "selectedSha256": "530388aa216429675579b779490e7c3f954ec0f2b5434232eb1f996fcc126fa6"
     },
     {
       "slug": "comic_spider",
@@ -634,8 +634,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/comic_spider-grub-bios-1920x1080.png",
-      "sha256": "9f85e4a6eacb3c40df2c4d070854ea1146d7c1d02c20c05af2c6ee8f558cecec",
-      "selectedSha256": "8251b7e0a0d84d340b26585bd73f27f46b72cd7b5101af33bb4ac7149c2ff40b"
+      "sha256": "b6208c7290146d732f1b0b1b742f3fa9d894b88e814adaf53523671bc2d14aa8",
+      "selectedSha256": "299aa6739c91ee3c64d6be87c26f10f4e352fb3e8f41a810f71cf3634349bc61"
     },
     {
       "slug": "comic_spider",
@@ -645,8 +645,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/comic_spider-grub-bios-1024x768.png",
-      "sha256": "cf295907f90d1bc0fce11105b47ea62813e513cab522d5e4ab3f089aa581b335",
-      "selectedSha256": "01fbcde750666bc43c2642f2deed90832b016a384b2d215368b8b935afd969bf"
+      "sha256": "4fb203afc823de7f2db6ce5ee4e4325aa379ea3b761ef58876c764f9e6041666",
+      "selectedSha256": "72cb7c562296021b1af47452c124994ddef34499d53730d060f1906ea5838498"
     },
     {
       "slug": "comic_spider",
@@ -656,8 +656,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/comic_spider-grub-uefi-1920x1080.png",
-      "sha256": "9f85e4a6eacb3c40df2c4d070854ea1146d7c1d02c20c05af2c6ee8f558cecec",
-      "selectedSha256": "8251b7e0a0d84d340b26585bd73f27f46b72cd7b5101af33bb4ac7149c2ff40b"
+      "sha256": "b6208c7290146d732f1b0b1b742f3fa9d894b88e814adaf53523671bc2d14aa8",
+      "selectedSha256": "299aa6739c91ee3c64d6be87c26f10f4e352fb3e8f41a810f71cf3634349bc61"
     },
     {
       "slug": "comic_spider",
@@ -667,8 +667,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/comic_spider-grub-uefi-1024x768.png",
-      "sha256": "cf295907f90d1bc0fce11105b47ea62813e513cab522d5e4ab3f089aa581b335",
-      "selectedSha256": "01fbcde750666bc43c2642f2deed90832b016a384b2d215368b8b935afd969bf"
+      "sha256": "4fb203afc823de7f2db6ce5ee4e4325aa379ea3b761ef58876c764f9e6041666",
+      "selectedSha256": "72cb7c562296021b1af47452c124994ddef34499d53730d060f1906ea5838498"
     },
     {
       "slug": "bmw_gtr",
@@ -678,8 +678,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/bmw_gtr-grub-bios-1920x1080.png",
-      "sha256": "0452ae89802c20ccfe8b7ec4aba3c307ce7232914e08313a57c2247cefe3b03d",
-      "selectedSha256": "63d64e1e108a4d8d7bc3857c9cef74a7cc5bc67b65d36f052af85d439dcb8fc0"
+      "sha256": "b8b3bbafdd684b868c34f84b032c3e2f80b65f1a405165231102987e4296ddb9",
+      "selectedSha256": "c923ade64846ad0f22a935b2a2920b9cecd4aa951bd3db4d0746f3d391faef01"
     },
     {
       "slug": "bmw_gtr",
@@ -689,8 +689,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/bmw_gtr-grub-bios-1024x768.png",
-      "sha256": "000e1d78b45a61114c292e90281c79d4508af36d148b3ce5e9281d99576e14cc",
-      "selectedSha256": "5c45473850692cb3aff25eb7f65ee099324ccb78e484101745fc4f4b37aa7f68"
+      "sha256": "c44785831058ec6a9e55067392c70038d689eb8fd598a708169c9edcaf1bdf4c",
+      "selectedSha256": "effeabfa4bf4482c779a09d824e0e0b14b24f92c571c03f9dcf81edd9a210d8b"
     },
     {
       "slug": "bmw_gtr",
@@ -700,8 +700,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/bmw_gtr-grub-uefi-1920x1080.png",
-      "sha256": "0452ae89802c20ccfe8b7ec4aba3c307ce7232914e08313a57c2247cefe3b03d",
-      "selectedSha256": "63d64e1e108a4d8d7bc3857c9cef74a7cc5bc67b65d36f052af85d439dcb8fc0"
+      "sha256": "b8b3bbafdd684b868c34f84b032c3e2f80b65f1a405165231102987e4296ddb9",
+      "selectedSha256": "c923ade64846ad0f22a935b2a2920b9cecd4aa951bd3db4d0746f3d391faef01"
     },
     {
       "slug": "bmw_gtr",
@@ -711,8 +711,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/bmw_gtr-grub-uefi-1024x768.png",
-      "sha256": "000e1d78b45a61114c292e90281c79d4508af36d148b3ce5e9281d99576e14cc",
-      "selectedSha256": "5c45473850692cb3aff25eb7f65ee099324ccb78e484101745fc4f4b37aa7f68"
+      "sha256": "c44785831058ec6a9e55067392c70038d689eb8fd598a708169c9edcaf1bdf4c",
+      "selectedSha256": "effeabfa4bf4482c779a09d824e0e0b14b24f92c571c03f9dcf81edd9a210d8b"
     },
     {
       "slug": "money",
@@ -722,8 +722,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/money-grub-bios-1920x1080.png",
-      "sha256": "df9008da97c29a9b29d3aa209a532579b868c5dbb5ce9dc1f417ca942e45c697",
-      "selectedSha256": "9564464fa6afce740ffae302720031c9ea042ecdf6ae9a83b3e4f901b7c09256"
+      "sha256": "713da5402e384977a85345a45fe8e9a87c9a424c76267319b904ac13cb782b90",
+      "selectedSha256": "a2b435d32bbf4d9bf5e18e04931a0bfac20b4c6597661560ee645c5f62b406c5"
     },
     {
       "slug": "money",
@@ -733,8 +733,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/money-grub-bios-1024x768.png",
-      "sha256": "634ad94937854de86108f36f65fab36b4381bd3ebdc6d3b75ed3babbd2823392",
-      "selectedSha256": "13a6e942e8fdb7b308b88024a4cfeaeffd28233d82224b5885470b83e732c508"
+      "sha256": "0dcf18c34e99c6b9dd15990ac2952ae7bc178175cffc4b69b8ec7075b98dce3e",
+      "selectedSha256": "1021d012d103c6bd035c65309197eb30d0ede8f388c8a2645813103c9666ba2b"
     },
     {
       "slug": "money",
@@ -744,8 +744,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/money-grub-uefi-1920x1080.png",
-      "sha256": "df9008da97c29a9b29d3aa209a532579b868c5dbb5ce9dc1f417ca942e45c697",
-      "selectedSha256": "9564464fa6afce740ffae302720031c9ea042ecdf6ae9a83b3e4f901b7c09256"
+      "sha256": "713da5402e384977a85345a45fe8e9a87c9a424c76267319b904ac13cb782b90",
+      "selectedSha256": "a2b435d32bbf4d9bf5e18e04931a0bfac20b4c6597661560ee645c5f62b406c5"
     },
     {
       "slug": "money",
@@ -755,8 +755,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/money-grub-uefi-1024x768.png",
-      "sha256": "634ad94937854de86108f36f65fab36b4381bd3ebdc6d3b75ed3babbd2823392",
-      "selectedSha256": "13a6e942e8fdb7b308b88024a4cfeaeffd28233d82224b5885470b83e732c508"
+      "sha256": "0dcf18c34e99c6b9dd15990ac2952ae7bc178175cffc4b69b8ec7075b98dce3e",
+      "selectedSha256": "1021d012d103c6bd035c65309197eb30d0ede8f388c8a2645813103c9666ba2b"
     },
     {
       "slug": "yorha",
@@ -766,8 +766,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/yorha-grub-bios-1920x1080.png",
-      "sha256": "dff2167343ff63ead32c455c7f768845d6254d43b98e0e87be7aebb32d353153",
-      "selectedSha256": "a6e32e82f4b701d3f6b86cbf7718becd0951ebbcd01d65bf0af158632c2b0779"
+      "sha256": "2673bc552789f1ee41cdede7e180abb0b58189897cd3351523cc0fee6c042979",
+      "selectedSha256": "8bfd95009d6e8627a9b7dc040ce269c9b5aa6e14e7c846c741af41bb0ea0796a"
     },
     {
       "slug": "yorha",
@@ -777,8 +777,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/yorha-grub-bios-1024x768.png",
-      "sha256": "dd2741be1f8191678fdc9c30aef149993cc5ec83f1824d020aa0483b3af0a1cb",
-      "selectedSha256": "623f928154699547d1c4ce27d176e34cce1b9a9475c6d2581fcd919fdc85c5c7"
+      "sha256": "1e13e7a04ed6b039c238128c42fece602b4ed355ebac70bd9f19e995fe6a9c26",
+      "selectedSha256": "9ec2670414ea001e3e11b1d46268ad15bc07b7e3281ff9ce928c7a70a4cbccd5"
     },
     {
       "slug": "yorha",
@@ -788,8 +788,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/yorha-grub-uefi-1920x1080.png",
-      "sha256": "dff2167343ff63ead32c455c7f768845d6254d43b98e0e87be7aebb32d353153",
-      "selectedSha256": "a6e32e82f4b701d3f6b86cbf7718becd0951ebbcd01d65bf0af158632c2b0779"
+      "sha256": "2673bc552789f1ee41cdede7e180abb0b58189897cd3351523cc0fee6c042979",
+      "selectedSha256": "8bfd95009d6e8627a9b7dc040ce269c9b5aa6e14e7c846c741af41bb0ea0796a"
     },
     {
       "slug": "yorha",
@@ -799,8 +799,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/yorha-grub-uefi-1024x768.png",
-      "sha256": "dd2741be1f8191678fdc9c30aef149993cc5ec83f1824d020aa0483b3af0a1cb",
-      "selectedSha256": "623f928154699547d1c4ce27d176e34cce1b9a9475c6d2581fcd919fdc85c5c7"
+      "sha256": "1e13e7a04ed6b039c238128c42fece602b4ed355ebac70bd9f19e995fe6a9c26",
+      "selectedSha256": "9ec2670414ea001e3e11b1d46268ad15bc07b7e3281ff9ce928c7a70a4cbccd5"
     },
     {
       "slug": "batman_signal",
@@ -810,8 +810,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/batman_signal-grub-bios-1920x1080.png",
-      "sha256": "965f081c16556df9fc87cf5a081f629ba3c93c6456c5e7ba54c6f7c4bf2c4a64",
-      "selectedSha256": "c3223ee22e5631b32578ffb0963b9036b6ff8c665633d7b8e4bca9f4035440f5"
+      "sha256": "b775b26d1b94f2c656c3e0e4bf5ff70dbbb8c051398b8dbbf5dea55b9392358c",
+      "selectedSha256": "8126bd38417a5b6b7fe33bedc00235241078ba3eb23f899db731dcdbade03de3"
     },
     {
       "slug": "batman_signal",
@@ -821,8 +821,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/batman_signal-grub-bios-1024x768.png",
-      "sha256": "e53d31d248729c330fd24687349c9672d1c11bb8c4c52e8916062c92d7b84c2f",
-      "selectedSha256": "49b11413718775ec78bfcd3f0e8be36116a2b9e45bfe73f2d6cb13fd79f923fd"
+      "sha256": "27c36eab525767b4a42409754bb7e6b088361df8809340ff0560cc2ad0bf0a17",
+      "selectedSha256": "8f534f2dbbcb65f73fd2d8ec09fffe54bdd7bfb2254e2d10958a72a55673190f"
     },
     {
       "slug": "batman_signal",
@@ -832,8 +832,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/batman_signal-grub-uefi-1920x1080.png",
-      "sha256": "965f081c16556df9fc87cf5a081f629ba3c93c6456c5e7ba54c6f7c4bf2c4a64",
-      "selectedSha256": "c3223ee22e5631b32578ffb0963b9036b6ff8c665633d7b8e4bca9f4035440f5"
+      "sha256": "b775b26d1b94f2c656c3e0e4bf5ff70dbbb8c051398b8dbbf5dea55b9392358c",
+      "selectedSha256": "8126bd38417a5b6b7fe33bedc00235241078ba3eb23f899db731dcdbade03de3"
     },
     {
       "slug": "batman_signal",
@@ -843,8 +843,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/batman_signal-grub-uefi-1024x768.png",
-      "sha256": "e53d31d248729c330fd24687349c9672d1c11bb8c4c52e8916062c92d7b84c2f",
-      "selectedSha256": "49b11413718775ec78bfcd3f0e8be36116a2b9e45bfe73f2d6cb13fd79f923fd"
+      "sha256": "27c36eab525767b4a42409754bb7e6b088361df8809340ff0560cc2ad0bf0a17",
+      "selectedSha256": "8f534f2dbbcb65f73fd2d8ec09fffe54bdd7bfb2254e2d10958a72a55673190f"
     },
     {
       "slug": "whisky",
@@ -854,8 +854,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/whisky-grub-bios-1920x1080.png",
-      "sha256": "7dd8bc5a68f26d6567589cee326d8f4e402c159c8d8919cec74d9c18ba0e1a79",
-      "selectedSha256": "4e1f100899b475e8d265afd89d24cd7903bafbf54bee35febedfb226aa846907"
+      "sha256": "fb747e5325e662fcabbc271c0d379ebdbfd4e217dcfde1c777a5a769924772f3",
+      "selectedSha256": "40d86b8dcc86340593a5625a41501b1f87913d034001ae6a98ac48962116ed32"
     },
     {
       "slug": "whisky",
@@ -865,8 +865,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/whisky-grub-bios-1024x768.png",
-      "sha256": "f6de3e9ec142cf929c26d9cc35eb602715740f1df456f703c8cb6f38929f117c",
-      "selectedSha256": "2caecf5a87f5a55a0e29b3ca2eeafffb223e8e5ae668583957e2cfd41c45288a"
+      "sha256": "32a9850c000e0e5d851bc67f06956c5cfb1fa62da34e24fccff44c6806043005",
+      "selectedSha256": "c08cd31ed4b089a0f1771dc48e26a05a243c1b68747e76479ac4c718c5634231"
     },
     {
       "slug": "whisky",
@@ -876,8 +876,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/whisky-grub-uefi-1920x1080.png",
-      "sha256": "7dd8bc5a68f26d6567589cee326d8f4e402c159c8d8919cec74d9c18ba0e1a79",
-      "selectedSha256": "4e1f100899b475e8d265afd89d24cd7903bafbf54bee35febedfb226aa846907"
+      "sha256": "fb747e5325e662fcabbc271c0d379ebdbfd4e217dcfde1c777a5a769924772f3",
+      "selectedSha256": "40d86b8dcc86340593a5625a41501b1f87913d034001ae6a98ac48962116ed32"
     },
     {
       "slug": "whisky",
@@ -887,8 +887,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/whisky-grub-uefi-1024x768.png",
-      "sha256": "f6de3e9ec142cf929c26d9cc35eb602715740f1df456f703c8cb6f38929f117c",
-      "selectedSha256": "2caecf5a87f5a55a0e29b3ca2eeafffb223e8e5ae668583957e2cfd41c45288a"
+      "sha256": "32a9850c000e0e5d851bc67f06956c5cfb1fa62da34e24fccff44c6806043005",
+      "selectedSha256": "c08cd31ed4b089a0f1771dc48e26a05a243c1b68747e76479ac4c718c5634231"
     },
     {
       "slug": "batman_city",
@@ -898,8 +898,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/batman_city-grub-bios-1920x1080.png",
-      "sha256": "c08ff59e209f7bcf092769a05ed6ab8574f8f756acbbc3b3389a3d9455943c08",
-      "selectedSha256": "80b237383412a54c3338e04e647e9bcbdb893e0d1e72345181499b83631cca24"
+      "sha256": "114e0bbffb46fc05f47e29094d31604c1915610d0f537ea61d454a600d3e1179",
+      "selectedSha256": "f81533420efeaf8a1643e115ff1ab06f52f1b1bdc948cf669b3b7e49b38cd8b7"
     },
     {
       "slug": "batman_city",
@@ -909,8 +909,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/batman_city-grub-bios-1024x768.png",
-      "sha256": "0bc4eb492a699ce3bcf015804a1675aa54ea3f20812e87ee52df6e8bc9332dce",
-      "selectedSha256": "77f9b7d1cbf27711057c8fff46aba4e03755ed377c9abe5a1c326d60e47473f7"
+      "sha256": "513de3a957e15bfc12adb682238466310528200b959d54dfe63a515f880c89b1",
+      "selectedSha256": "6b90e7d1f10cbe736f3960f2ec2af238912edda96c34e671abafd7ab0c358045"
     },
     {
       "slug": "batman_city",
@@ -920,8 +920,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/batman_city-grub-uefi-1920x1080.png",
-      "sha256": "c08ff59e209f7bcf092769a05ed6ab8574f8f756acbbc3b3389a3d9455943c08",
-      "selectedSha256": "80b237383412a54c3338e04e647e9bcbdb893e0d1e72345181499b83631cca24"
+      "sha256": "114e0bbffb46fc05f47e29094d31604c1915610d0f537ea61d454a600d3e1179",
+      "selectedSha256": "f81533420efeaf8a1643e115ff1ab06f52f1b1bdc948cf669b3b7e49b38cd8b7"
     },
     {
       "slug": "batman_city",
@@ -931,8 +931,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/batman_city-grub-uefi-1024x768.png",
-      "sha256": "0bc4eb492a699ce3bcf015804a1675aa54ea3f20812e87ee52df6e8bc9332dce",
-      "selectedSha256": "77f9b7d1cbf27711057c8fff46aba4e03755ed377c9abe5a1c326d60e47473f7"
+      "sha256": "513de3a957e15bfc12adb682238466310528200b959d54dfe63a515f880c89b1",
+      "selectedSha256": "6b90e7d1f10cbe736f3960f2ec2af238912edda96c34e671abafd7ab0c358045"
     },
     {
       "slug": "thugs",
@@ -942,8 +942,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/thugs-grub-bios-1920x1080.png",
-      "sha256": "ae8b5eaff9071a4650f4102e73a19dca2942ac860831d2e1fd334715a146da55",
-      "selectedSha256": "802d3108197c3ae7c74a84392b95a8bc1f4751c36af44795fc339307258e36d2"
+      "sha256": "60982b26f56f3ec997ede6fe349f56f23df90a859653c486194904e40e255599",
+      "selectedSha256": "92aba90ffeb54e990ffb31698739ebd5ca90657df933beda4cda2a961a00281c"
     },
     {
       "slug": "thugs",
@@ -953,8 +953,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/thugs-grub-bios-1024x768.png",
-      "sha256": "dfce2f5141d2bdc660fd71d356134b41a85ba12b2f4ca8f2c9e7573e7eee6423",
-      "selectedSha256": "66f8c4057c10ad41bb9d7fba089c915fcfba6e52341e4bee32a763ed22b680aa"
+      "sha256": "80e3cfe75f7524fa12fc5a9617dc00dcc73d883479c5336b6472b31f593d4117",
+      "selectedSha256": "9ef7c3c61b01f7912c21bf8cd366c792bc55edb94b8e2faf44509d1006b7b77e"
     },
     {
       "slug": "thugs",
@@ -964,8 +964,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/thugs-grub-uefi-1920x1080.png",
-      "sha256": "ae8b5eaff9071a4650f4102e73a19dca2942ac860831d2e1fd334715a146da55",
-      "selectedSha256": "802d3108197c3ae7c74a84392b95a8bc1f4751c36af44795fc339307258e36d2"
+      "sha256": "60982b26f56f3ec997ede6fe349f56f23df90a859653c486194904e40e255599",
+      "selectedSha256": "92aba90ffeb54e990ffb31698739ebd5ca90657df933beda4cda2a961a00281c"
     },
     {
       "slug": "thugs",
@@ -975,8 +975,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/thugs-grub-uefi-1024x768.png",
-      "sha256": "dfce2f5141d2bdc660fd71d356134b41a85ba12b2f4ca8f2c9e7573e7eee6423",
-      "selectedSha256": "66f8c4057c10ad41bb9d7fba089c915fcfba6e52341e4bee32a763ed22b680aa"
+      "sha256": "80e3cfe75f7524fa12fc5a9617dc00dcc73d883479c5336b6472b31f593d4117",
+      "selectedSha256": "9ef7c3c61b01f7912c21bf8cd366c792bc55edb94b8e2faf44509d1006b7b77e"
     },
     {
       "slug": "brutalist",
@@ -986,8 +986,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/brutalist-grub-bios-1920x1080.png",
-      "sha256": "ecbf55964246b8359b9a55af245805bcc0f56b2123a1e7966b81c18d7ae4503b",
-      "selectedSha256": "3c8a61292144c1d8fd808439a2cfcd03c6ec8bdc7f3ff05499344bb609a77fed"
+      "sha256": "ed41e1516fb1c74f5b97a3a9d170304b6cac421321951f485270c1bb46501394",
+      "selectedSha256": "1f9d79c131ed049a95344738f08c350cea19ebc87dce839250da0866fde78a35"
     },
     {
       "slug": "brutalist",
@@ -997,8 +997,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/brutalist-grub-bios-1024x768.png",
-      "sha256": "a59bfb0f323ebe521e35f1ec54c81e7b43353d22cf0b9ad283e3d6c08dc23465",
-      "selectedSha256": "22429fd3ee219c3f6edd84c9ca1368215ddc745feb280159cb9eb6a904d61943"
+      "sha256": "ba881c49c1ae5daeca869fdc5e9ac6c0fdaa816cf056be5e7c924c7ada7f6d14",
+      "selectedSha256": "df5801c113a2ab2e2da4384817970b271bd5e794260413b4d33f15c4ec95bd6d"
     },
     {
       "slug": "brutalist",
@@ -1008,8 +1008,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/brutalist-grub-uefi-1920x1080.png",
-      "sha256": "ecbf55964246b8359b9a55af245805bcc0f56b2123a1e7966b81c18d7ae4503b",
-      "selectedSha256": "3c8a61292144c1d8fd808439a2cfcd03c6ec8bdc7f3ff05499344bb609a77fed"
+      "sha256": "ed41e1516fb1c74f5b97a3a9d170304b6cac421321951f485270c1bb46501394",
+      "selectedSha256": "1f9d79c131ed049a95344738f08c350cea19ebc87dce839250da0866fde78a35"
     },
     {
       "slug": "brutalist",
@@ -1019,8 +1019,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/brutalist-grub-uefi-1024x768.png",
-      "sha256": "a59bfb0f323ebe521e35f1ec54c81e7b43353d22cf0b9ad283e3d6c08dc23465",
-      "selectedSha256": "22429fd3ee219c3f6edd84c9ca1368215ddc745feb280159cb9eb6a904d61943"
+      "sha256": "ba881c49c1ae5daeca869fdc5e9ac6c0fdaa816cf056be5e7c924c7ada7f6d14",
+      "selectedSha256": "df5801c113a2ab2e2da4384817970b271bd5e794260413b4d33f15c4ec95bd6d"
     },
     {
       "slug": "wiz",
@@ -1030,8 +1030,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/wiz-grub-bios-1920x1080.png",
-      "sha256": "686e39ac012d5fc0fbcf1ad20bc184ee808fc398d86bb484164e3e2de15ecee4",
-      "selectedSha256": "fb72a32a0bd25c12da167d3670c88750189a3c2c220f50037f5f5a36193f5ec9"
+      "sha256": "fdfb5f0aa6eef86068d1bee9fbeb8cdc6d1c35bb02ae9c4c4984eb928103098b",
+      "selectedSha256": "00f3d6b933d422622ef5eacb8efadd4bb766abcf2f225588d9926c358ff955d9"
     },
     {
       "slug": "wiz",
@@ -1041,8 +1041,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/wiz-grub-bios-1024x768.png",
-      "sha256": "e3882d2e4258173eaee888e50fe678d961a5bad0d670c05e889272723c0b1806",
-      "selectedSha256": "bc874067671b03da4c100097b98ec69000784c5bf183d6e991408acbbfbb9dad"
+      "sha256": "7e1db139386bcb4f606a264f0a4b313fa76e03a88daba60c9360049ddd53c8ba",
+      "selectedSha256": "6ed6aee5642725ba5bdc4bc919feecfa5a3b254a2933f79e7b97762c65a42a4b"
     },
     {
       "slug": "wiz",
@@ -1052,8 +1052,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/wiz-grub-uefi-1920x1080.png",
-      "sha256": "686e39ac012d5fc0fbcf1ad20bc184ee808fc398d86bb484164e3e2de15ecee4",
-      "selectedSha256": "fb72a32a0bd25c12da167d3670c88750189a3c2c220f50037f5f5a36193f5ec9"
+      "sha256": "fdfb5f0aa6eef86068d1bee9fbeb8cdc6d1c35bb02ae9c4c4984eb928103098b",
+      "selectedSha256": "00f3d6b933d422622ef5eacb8efadd4bb766abcf2f225588d9926c358ff955d9"
     },
     {
       "slug": "wiz",
@@ -1063,8 +1063,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/wiz-grub-uefi-1024x768.png",
-      "sha256": "e3882d2e4258173eaee888e50fe678d961a5bad0d670c05e889272723c0b1806",
-      "selectedSha256": "bc874067671b03da4c100097b98ec69000784c5bf183d6e991408acbbfbb9dad"
+      "sha256": "7e1db139386bcb4f606a264f0a4b313fa76e03a88daba60c9360049ddd53c8ba",
+      "selectedSha256": "6ed6aee5642725ba5bdc4bc919feecfa5a3b254a2933f79e7b97762c65a42a4b"
     },
     {
       "slug": "epaper",
@@ -1074,8 +1074,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/epaper-grub-bios-1920x1080.png",
-      "sha256": "54eaf1fd3a6adccc7652068e9495b6118f75d3d6943b36ec3242e926c4e0fb3a",
-      "selectedSha256": "b7cf29cf6473e3cc2b7adeb22f7264ddfcad0c9a7bccc399c1d6c51d7c043d41"
+      "sha256": "af2dee2b4a8e145c4b72879ff2c3487f48507b08781c95c1b9eb3822af29c932",
+      "selectedSha256": "c03063a2fc4495524a0ae24a82d33f9f52a9d2282b0933dc6231d47c6edccdd3"
     },
     {
       "slug": "epaper",
@@ -1085,8 +1085,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/epaper-grub-bios-1024x768.png",
-      "sha256": "c13cccbbcf2848da265db75f4814004e5c89b6bc285424fad684596bfe36cd40",
-      "selectedSha256": "d9c246500ed4d142169767b945552fe818f668ef7eae4f988fd2d080cc8a779a"
+      "sha256": "68e8433f3c2b27d75f377b65d7ea317d468d2dea214fd1d7dbe2fba3d814fab6",
+      "selectedSha256": "5ac6e9a9e9bc166f6800eb6a713d54de8d86b09fd59363fa64ee4c7acf170400"
     },
     {
       "slug": "epaper",
@@ -1096,8 +1096,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/epaper-grub-uefi-1920x1080.png",
-      "sha256": "54eaf1fd3a6adccc7652068e9495b6118f75d3d6943b36ec3242e926c4e0fb3a",
-      "selectedSha256": "b7cf29cf6473e3cc2b7adeb22f7264ddfcad0c9a7bccc399c1d6c51d7c043d41"
+      "sha256": "af2dee2b4a8e145c4b72879ff2c3487f48507b08781c95c1b9eb3822af29c932",
+      "selectedSha256": "c03063a2fc4495524a0ae24a82d33f9f52a9d2282b0933dc6231d47c6edccdd3"
     },
     {
       "slug": "epaper",
@@ -1107,8 +1107,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/epaper-grub-uefi-1024x768.png",
-      "sha256": "c13cccbbcf2848da265db75f4814004e5c89b6bc285424fad684596bfe36cd40",
-      "selectedSha256": "d9c246500ed4d142169767b945552fe818f668ef7eae4f988fd2d080cc8a779a"
+      "sha256": "68e8433f3c2b27d75f377b65d7ea317d468d2dea214fd1d7dbe2fba3d814fab6",
+      "selectedSha256": "5ac6e9a9e9bc166f6800eb6a713d54de8d86b09fd59363fa64ee4c7acf170400"
     },
     {
       "slug": "blocks",
@@ -1118,8 +1118,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/blocks-grub-bios-1920x1080.png",
-      "sha256": "d4fa33ba8d6af1ba1b0892237a664b85063c1d9124c132da50e9dbf7c36af9ff",
-      "selectedSha256": "51de53eabcee80be8c8f2bb778389085fea63254ac0aab7698bfe824dead4998"
+      "sha256": "a5944a55c59336195f32b757bbe449d8296b0d76b3f18466203a13e4af7d28e6",
+      "selectedSha256": "ea87ef963249084aa966964115d30e8f5b2b11b0d70fa77a26d130a1409032d4"
     },
     {
       "slug": "blocks",
@@ -1129,8 +1129,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/blocks-grub-bios-1024x768.png",
-      "sha256": "c52d180c8334c4b93d2fd020c56c537c0c3870c19b1b716ce7eeb0c59839a317",
-      "selectedSha256": "eaed0212ef290fa42c64a4b3125de06ab6bacc59b5ab772c5c35e9028e5b5fd7"
+      "sha256": "bf17494879188cafbb7700741e56facf39e930056c15d32ca875b216ea24ad4c",
+      "selectedSha256": "2ab96cb6f50f5fb2536fb62a28be47fa7a797bf39219430aa3d215ba20814c33"
     },
     {
       "slug": "blocks",
@@ -1140,8 +1140,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/blocks-grub-uefi-1920x1080.png",
-      "sha256": "d4fa33ba8d6af1ba1b0892237a664b85063c1d9124c132da50e9dbf7c36af9ff",
-      "selectedSha256": "51de53eabcee80be8c8f2bb778389085fea63254ac0aab7698bfe824dead4998"
+      "sha256": "a5944a55c59336195f32b757bbe449d8296b0d76b3f18466203a13e4af7d28e6",
+      "selectedSha256": "ea87ef963249084aa966964115d30e8f5b2b11b0d70fa77a26d130a1409032d4"
     },
     {
       "slug": "blocks",
@@ -1151,8 +1151,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/blocks-grub-uefi-1024x768.png",
-      "sha256": "c52d180c8334c4b93d2fd020c56c537c0c3870c19b1b716ce7eeb0c59839a317",
-      "selectedSha256": "eaed0212ef290fa42c64a4b3125de06ab6bacc59b5ab772c5c35e9028e5b5fd7"
+      "sha256": "bf17494879188cafbb7700741e56facf39e930056c15d32ca875b216ea24ad4c",
+      "selectedSha256": "2ab96cb6f50f5fb2536fb62a28be47fa7a797bf39219430aa3d215ba20814c33"
     },
     {
       "slug": "win95",
@@ -1162,8 +1162,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/win95-grub-bios-1920x1080.png",
-      "sha256": "e9b9693b327e317e951132c4d5e35aa2d976d0a3141f3a9d7123616f5e1dcff0",
-      "selectedSha256": "24986cc14f4e8c568076502595ea6e96bf6d6676d560fa96ea72cc3c9b926833"
+      "sha256": "8efe5cacfb6727c753d3f8eb04f2c77093fdd01f0f1aee9968661ddd4994251a",
+      "selectedSha256": "45447e3f3cdb142344896a16ca44f1136dd553c1cfd76b6b222dee7bdab2acaa"
     },
     {
       "slug": "win95",
@@ -1173,8 +1173,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/win95-grub-bios-1024x768.png",
-      "sha256": "a55401a974df4e568edd9156f9457106366fa22d87671923eb545ff0d0c94e85",
-      "selectedSha256": "8d205b2ec1ee7450eb1c55b2a4d84cbee5dbc9ea5d6b7d754de5a7ac48d377a6"
+      "sha256": "aaae3e764b5250564aa01a98b352e9573aefb6de4cd7bb6ee3f8b950c274ab1d",
+      "selectedSha256": "57d4599e98b1a3279775785b404312a16901ed495808d363d14d77d69134476f"
     },
     {
       "slug": "win95",
@@ -1184,8 +1184,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/win95-grub-uefi-1920x1080.png",
-      "sha256": "e9b9693b327e317e951132c4d5e35aa2d976d0a3141f3a9d7123616f5e1dcff0",
-      "selectedSha256": "24986cc14f4e8c568076502595ea6e96bf6d6676d560fa96ea72cc3c9b926833"
+      "sha256": "8efe5cacfb6727c753d3f8eb04f2c77093fdd01f0f1aee9968661ddd4994251a",
+      "selectedSha256": "45447e3f3cdb142344896a16ca44f1136dd553c1cfd76b6b222dee7bdab2acaa"
     },
     {
       "slug": "win95",
@@ -1195,8 +1195,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/win95-grub-uefi-1024x768.png",
-      "sha256": "a55401a974df4e568edd9156f9457106366fa22d87671923eb545ff0d0c94e85",
-      "selectedSha256": "8d205b2ec1ee7450eb1c55b2a4d84cbee5dbc9ea5d6b7d754de5a7ac48d377a6"
+      "sha256": "aaae3e764b5250564aa01a98b352e9573aefb6de4cd7bb6ee3f8b950c274ab1d",
+      "selectedSha256": "57d4599e98b1a3279775785b404312a16901ed495808d363d14d77d69134476f"
     },
     {
       "slug": "cassette",
@@ -1206,8 +1206,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/cassette-grub-bios-1920x1080.png",
-      "sha256": "7b880599e4a0db0c6002fe15997ee03f42fd75e7753243be32cd2b5dbfe92784",
-      "selectedSha256": "256b657c673787caf856eee9a4f1e0352f03e07afd7b9c6ebdc1d9542ccb659f"
+      "sha256": "f3ab42103bbce23563166cad1e5c29834cbde6755ff183032d9b5fd282ff30d7",
+      "selectedSha256": "778d476c1aca3ebcd8871f08d40d0b2ae5c25a7926352d71e009d8cfcbecec84"
     },
     {
       "slug": "cassette",
@@ -1217,8 +1217,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/cassette-grub-bios-1024x768.png",
-      "sha256": "fc800285f72c794689819041b8319a36b6ad8ced5782fc6dea166f46618bd642",
-      "selectedSha256": "9d36d84028daaaf3ba21a84ec4b9527158fd7b333743a278b1fd834c686a2d4b"
+      "sha256": "316677b708c7d011e7853becce4ebb7772422e07249e24e969502d28aa3f80ec",
+      "selectedSha256": "a73cb078b69387754dc7ca1484ce0db84b6bd7df3b0cf90d5acdb6130a4efd21"
     },
     {
       "slug": "cassette",
@@ -1228,8 +1228,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/cassette-grub-uefi-1920x1080.png",
-      "sha256": "7b880599e4a0db0c6002fe15997ee03f42fd75e7753243be32cd2b5dbfe92784",
-      "selectedSha256": "256b657c673787caf856eee9a4f1e0352f03e07afd7b9c6ebdc1d9542ccb659f"
+      "sha256": "f3ab42103bbce23563166cad1e5c29834cbde6755ff183032d9b5fd282ff30d7",
+      "selectedSha256": "778d476c1aca3ebcd8871f08d40d0b2ae5c25a7926352d71e009d8cfcbecec84"
     },
     {
       "slug": "cassette",
@@ -1239,8 +1239,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/cassette-grub-uefi-1024x768.png",
-      "sha256": "fc800285f72c794689819041b8319a36b6ad8ced5782fc6dea166f46618bd642",
-      "selectedSha256": "9d36d84028daaaf3ba21a84ec4b9527158fd7b333743a278b1fd834c686a2d4b"
+      "sha256": "316677b708c7d011e7853becce4ebb7772422e07249e24e969502d28aa3f80ec",
+      "selectedSha256": "a73cb078b69387754dc7ca1484ce0db84b6bd7df3b0cf90d5acdb6130a4efd21"
     },
     {
       "slug": "blueprint",
@@ -1250,8 +1250,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/blueprint-grub-bios-1920x1080.png",
-      "sha256": "1dbd800ae93bdb47cc06dd2dfd82ee571abd336372cbcb22c385734e48a2c6f8",
-      "selectedSha256": "f56066e2188ec2e7e85c6ef533e7a4545924dfe7302d3eae509afb11476f6e66"
+      "sha256": "7f57be6de34205f3d23c1e8e62d2002bedc173a10bd9ff8a9e71cd1308121e13",
+      "selectedSha256": "6602bf6e255138906cecb8b23d8a507743d052404a8453d48137f04571f65a27"
     },
     {
       "slug": "blueprint",
@@ -1261,8 +1261,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/blueprint-grub-bios-1024x768.png",
-      "sha256": "749eb67f72d9147b305680885d6896bc81526431a030d786a99c2bf4c66e16eb",
-      "selectedSha256": "30929519c9043df00fd2e0d8b4135502ac0493bc7816d177fa76434d48c8e2e4"
+      "sha256": "52fc546c79c00f7f01beaf6663c8398c0a8daeb0c7ed70a9afcac8f15edf7c93",
+      "selectedSha256": "cb276b0667a3d0c79b8235ae9c94679799f3eef1da601e1a6a5410d73fd9af18"
     },
     {
       "slug": "blueprint",
@@ -1272,8 +1272,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/blueprint-grub-uefi-1920x1080.png",
-      "sha256": "1dbd800ae93bdb47cc06dd2dfd82ee571abd336372cbcb22c385734e48a2c6f8",
-      "selectedSha256": "f56066e2188ec2e7e85c6ef533e7a4545924dfe7302d3eae509afb11476f6e66"
+      "sha256": "7f57be6de34205f3d23c1e8e62d2002bedc173a10bd9ff8a9e71cd1308121e13",
+      "selectedSha256": "6602bf6e255138906cecb8b23d8a507743d052404a8453d48137f04571f65a27"
     },
     {
       "slug": "blueprint",
@@ -1283,8 +1283,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/blueprint-grub-uefi-1024x768.png",
-      "sha256": "749eb67f72d9147b305680885d6896bc81526431a030d786a99c2bf4c66e16eb",
-      "selectedSha256": "30929519c9043df00fd2e0d8b4135502ac0493bc7816d177fa76434d48c8e2e4"
+      "sha256": "52fc546c79c00f7f01beaf6663c8398c0a8daeb0c7ed70a9afcac8f15edf7c93",
+      "selectedSha256": "cb276b0667a3d0c79b8235ae9c94679799f3eef1da601e1a6a5410d73fd9af18"
     },
     {
       "slug": "nothing",
@@ -1294,8 +1294,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/nothing-grub-bios-1920x1080.png",
-      "sha256": "b7deeab7d38648978675e3e2c689ff0038cd62827405c7bb61331adac9903bf0",
-      "selectedSha256": "ef782938880ef582def0bba0de483c624cef054d4b72759a4abdeb9ca257497f"
+      "sha256": "a27bb8869b0561b1403f9d46ebf2383460b4a1504ed679b1e225389883c0bc9b",
+      "selectedSha256": "61eebad271d659e64dd1f8318ccdb0deed774d77d51cc18fa7f678bedc6e4d90"
     },
     {
       "slug": "nothing",
@@ -1305,8 +1305,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/nothing-grub-bios-1024x768.png",
-      "sha256": "a49583ab5b525f109438d80204e667b00073bfaa07a8c75884d8d07b14a88638",
-      "selectedSha256": "43618f8e31cdf510300ae8dc7ccaf269a5773dd28e7e1b94162eee409a565dcf"
+      "sha256": "8b9a66d79a16f893bcd6a9b183274385cb6c43b822fbd70dbc9e887d4e4e1e5e",
+      "selectedSha256": "1a1420e7362fa6e8520ede9a451884f9efdd7a14ac6356340cd0ef4e0618a13c"
     },
     {
       "slug": "nothing",
@@ -1316,8 +1316,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/nothing-grub-uefi-1920x1080.png",
-      "sha256": "b7deeab7d38648978675e3e2c689ff0038cd62827405c7bb61331adac9903bf0",
-      "selectedSha256": "ef782938880ef582def0bba0de483c624cef054d4b72759a4abdeb9ca257497f"
+      "sha256": "a27bb8869b0561b1403f9d46ebf2383460b4a1504ed679b1e225389883c0bc9b",
+      "selectedSha256": "61eebad271d659e64dd1f8318ccdb0deed774d77d51cc18fa7f678bedc6e4d90"
     },
     {
       "slug": "nothing",
@@ -1327,8 +1327,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/nothing-grub-uefi-1024x768.png",
-      "sha256": "a49583ab5b525f109438d80204e667b00073bfaa07a8c75884d8d07b14a88638",
-      "selectedSha256": "43618f8e31cdf510300ae8dc7ccaf269a5773dd28e7e1b94162eee409a565dcf"
+      "sha256": "8b9a66d79a16f893bcd6a9b183274385cb6c43b822fbd70dbc9e887d4e4e1e5e",
+      "selectedSha256": "1a1420e7362fa6e8520ede9a451884f9efdd7a14ac6356340cd0ef4e0618a13c"
     },
     {
       "slug": "synth",
@@ -1338,8 +1338,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/synth-grub-bios-1920x1080.png",
-      "sha256": "5c297ecbd4e03dd9a551b978c01ee07a724d5dc661b40601ef0fd8f21b27414e",
-      "selectedSha256": "0e800d3f2ebc8eaaabe31bbdb99c07837294980184b662c96a1ada83a33caf5b"
+      "sha256": "bb3c1c9feffb3f89b9d28b7a2abacd1b09edc2f87c7dd7af2504234036ecd43a",
+      "selectedSha256": "1ad6740c9b3bb97a068d286990723b815fb9a0d9123b86944454952612559718"
     },
     {
       "slug": "synth",
@@ -1349,8 +1349,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/synth-grub-bios-1024x768.png",
-      "sha256": "e1af1afb3e8d0f6e8dab37de3b78dd57399ecac7b629aa465ef202f4c23cb347",
-      "selectedSha256": "41e189b37fab2218040981da9cecb8700adc4104481bed1e669e68dad3787dfc"
+      "sha256": "ef9f0732fe29dbd0fce80b1cd37141bc42a2fdc1c616d988d46a3158a055f6ed",
+      "selectedSha256": "f26470d281ef27ee650a0c53a33ce81af5b8e4c4b47fa1053ff2fe7b0d8c884d"
     },
     {
       "slug": "synth",
@@ -1360,8 +1360,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/synth-grub-uefi-1920x1080.png",
-      "sha256": "5c297ecbd4e03dd9a551b978c01ee07a724d5dc661b40601ef0fd8f21b27414e",
-      "selectedSha256": "0e800d3f2ebc8eaaabe31bbdb99c07837294980184b662c96a1ada83a33caf5b"
+      "sha256": "bb3c1c9feffb3f89b9d28b7a2abacd1b09edc2f87c7dd7af2504234036ecd43a",
+      "selectedSha256": "1ad6740c9b3bb97a068d286990723b815fb9a0d9123b86944454952612559718"
     },
     {
       "slug": "synth",
@@ -1371,8 +1371,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/synth-grub-uefi-1024x768.png",
-      "sha256": "e1af1afb3e8d0f6e8dab37de3b78dd57399ecac7b629aa465ef202f4c23cb347",
-      "selectedSha256": "41e189b37fab2218040981da9cecb8700adc4104481bed1e669e68dad3787dfc"
+      "sha256": "ef9f0732fe29dbd0fce80b1cd37141bc42a2fdc1c616d988d46a3158a055f6ed",
+      "selectedSha256": "f26470d281ef27ee650a0c53a33ce81af5b8e4c4b47fa1053ff2fe7b0d8c884d"
     },
     {
       "slug": "amber",
@@ -1382,8 +1382,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/amber-grub-bios-1920x1080.png",
-      "sha256": "b16b6ca466662f1e93db81e8c27d53a70ba3a0fdc5898fc27f26c88e44d56d81",
-      "selectedSha256": "537adabd788988bb473360ac6f9c0c8b96ceeededf8389ce018037570f5b5ca4"
+      "sha256": "1518f279bafd544f3287417031662c4eb6fdee91dacf6a1d0fe3c975f0b36f80",
+      "selectedSha256": "6d5bdf839dbc051b749028421a1ad264c5f4c18fd09e6dd9fe21633992bf68f1"
     },
     {
       "slug": "amber",
@@ -1393,8 +1393,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/amber-grub-bios-1024x768.png",
-      "sha256": "b3ed8cfbc25eb504a4177b546bf54c598443a8d08195c4e312560714b9783a1d",
-      "selectedSha256": "de62613b8526c11fe5444e9919c88f53e53be1c049bee9f2a76df9b37a063dc7"
+      "sha256": "cad57d60cee2a0c51d2ad563a1befe2e33d447fcd5cd50c94581ceda66f7f77d",
+      "selectedSha256": "eee22ad7f2f546c0479158bfb2209ead6c63cf8cee20592a4fa1cdce18ea3098"
     },
     {
       "slug": "amber",
@@ -1404,8 +1404,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/amber-grub-uefi-1920x1080.png",
-      "sha256": "b16b6ca466662f1e93db81e8c27d53a70ba3a0fdc5898fc27f26c88e44d56d81",
-      "selectedSha256": "537adabd788988bb473360ac6f9c0c8b96ceeededf8389ce018037570f5b5ca4"
+      "sha256": "1518f279bafd544f3287417031662c4eb6fdee91dacf6a1d0fe3c975f0b36f80",
+      "selectedSha256": "6d5bdf839dbc051b749028421a1ad264c5f4c18fd09e6dd9fe21633992bf68f1"
     },
     {
       "slug": "amber",
@@ -1415,8 +1415,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/amber-grub-uefi-1024x768.png",
-      "sha256": "b3ed8cfbc25eb504a4177b546bf54c598443a8d08195c4e312560714b9783a1d",
-      "selectedSha256": "de62613b8526c11fe5444e9919c88f53e53be1c049bee9f2a76df9b37a063dc7"
+      "sha256": "cad57d60cee2a0c51d2ad563a1befe2e33d447fcd5cd50c94581ceda66f7f77d",
+      "selectedSha256": "eee22ad7f2f546c0479158bfb2209ead6c63cf8cee20592a4fa1cdce18ea3098"
     },
     {
       "slug": "kyoto",
@@ -1426,8 +1426,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/kyoto-grub-bios-1920x1080.png",
-      "sha256": "9ddf76df26bf2807a022017e3880ccb869ecfa086dc5e98799b6b7d2a943b0ba",
-      "selectedSha256": "9223349167d6d352a52432ca84d74d151ada07a2eadf7c57953df581df883980"
+      "sha256": "c35901ea275378e8541b64dca481445e10bea7e821bf66ce63c8fd7b3448ae43",
+      "selectedSha256": "a409c3b6854e655e6e1653649b8cb64e0f6db305ce7cd6abaece82f06fc61af8"
     },
     {
       "slug": "kyoto",
@@ -1437,8 +1437,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/kyoto-grub-bios-1024x768.png",
-      "sha256": "972b7e68560ca68789b30c04e3d004e6f6b0708351d1f8913d1ba663bb8f9649",
-      "selectedSha256": "2158bea27ca6decb37096415f57ed25987a59dd9dc5178b28a8b609395c62516"
+      "sha256": "50c65b1d1c348b2b5530f8e049d53af473cd6cefc9a09db92129d3b5758fbdff",
+      "selectedSha256": "12f2c3f6e9f4d095749a5f9f8acfe54ea16b7c52512770ffadc5dbf3aede131c"
     },
     {
       "slug": "kyoto",
@@ -1448,8 +1448,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/kyoto-grub-uefi-1920x1080.png",
-      "sha256": "9ddf76df26bf2807a022017e3880ccb869ecfa086dc5e98799b6b7d2a943b0ba",
-      "selectedSha256": "9223349167d6d352a52432ca84d74d151ada07a2eadf7c57953df581df883980"
+      "sha256": "c35901ea275378e8541b64dca481445e10bea7e821bf66ce63c8fd7b3448ae43",
+      "selectedSha256": "a409c3b6854e655e6e1653649b8cb64e0f6db305ce7cd6abaece82f06fc61af8"
     },
     {
       "slug": "kyoto",
@@ -1459,8 +1459,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/kyoto-grub-uefi-1024x768.png",
-      "sha256": "972b7e68560ca68789b30c04e3d004e6f6b0708351d1f8913d1ba663bb8f9649",
-      "selectedSha256": "2158bea27ca6decb37096415f57ed25987a59dd9dc5178b28a8b609395c62516"
+      "sha256": "50c65b1d1c348b2b5530f8e049d53af473cd6cefc9a09db92129d3b5758fbdff",
+      "selectedSha256": "12f2c3f6e9f4d095749a5f9f8acfe54ea16b7c52512770ffadc5dbf3aede131c"
     },
     {
       "slug": "neobrutal",
@@ -1470,8 +1470,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/neobrutal-grub-bios-1920x1080.png",
-      "sha256": "a92f0b3a8d35ee1877fd9aa6ce7e45c42b6fc71d7cb7fd70d47bae6e6fb0a31c",
-      "selectedSha256": "eb34f0bef9c6d60e3d1b83462968eded6b0fdafe985a3a4e801be2ccc1478a35"
+      "sha256": "e74e799b41829a07a6a1034fb5f0b9885f5473cd3e6bd9936bbb4da9c091bdd6",
+      "selectedSha256": "ad99462286695101c927a7153bb35b23f382b72e9a78e20481435c74dc206694"
     },
     {
       "slug": "neobrutal",
@@ -1481,8 +1481,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/neobrutal-grub-bios-1024x768.png",
-      "sha256": "e18cc3042ffd5dd52654774b943505d2260c34c713c63321b9df7eeee4241abe",
-      "selectedSha256": "1445248453c715bb5d570c98cec4221408f89bc2a0cba051a0ddf312de4ff723"
+      "sha256": "f730cc7d055dc9d9c1248f372c22dae850c9b993fb33e4296f313a9a0a9139ec",
+      "selectedSha256": "2d4e64cebc2332ee4e5e6b8fddcc771dcc4306107b58993fd6c164a2b959bdfd"
     },
     {
       "slug": "neobrutal",
@@ -1492,8 +1492,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/neobrutal-grub-uefi-1920x1080.png",
-      "sha256": "a92f0b3a8d35ee1877fd9aa6ce7e45c42b6fc71d7cb7fd70d47bae6e6fb0a31c",
-      "selectedSha256": "eb34f0bef9c6d60e3d1b83462968eded6b0fdafe985a3a4e801be2ccc1478a35"
+      "sha256": "e74e799b41829a07a6a1034fb5f0b9885f5473cd3e6bd9936bbb4da9c091bdd6",
+      "selectedSha256": "ad99462286695101c927a7153bb35b23f382b72e9a78e20481435c74dc206694"
     },
     {
       "slug": "neobrutal",
@@ -1503,8 +1503,8 @@
       "date": "2026-12-05",
       "harnessVersion": 2,
       "screenshot": "artifacts/qemu/neobrutal-grub-uefi-1024x768.png",
-      "sha256": "e18cc3042ffd5dd52654774b943505d2260c34c713c63321b9df7eeee4241abe",
-      "selectedSha256": "1445248453c715bb5d570c98cec4221408f89bc2a0cba051a0ddf312de4ff723"
+      "sha256": "f730cc7d055dc9d9c1248f372c22dae850c9b993fb33e4296f313a9a0a9139ec",
+      "selectedSha256": "2d4e64cebc2332ee4e5e6b8fddcc771dcc4306107b58993fd6c164a2b959bdfd"
     }
   ]
 }

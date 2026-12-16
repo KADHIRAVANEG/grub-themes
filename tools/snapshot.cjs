@@ -6,7 +6,7 @@ const { launch, repo } = require('./browser.cjs');
   const slug = process.argv[2];
   const resolution = process.argv[3] || '1920x1080';
   const themes = JSON.parse(fs.readFileSync(path.join(repo, 'themes.json'), 'utf8'));
-  if (!themes.some(t => t.slug === slug) || !/^(1920x1080|1280x720|1024x768)$/.test(resolution)) throw Error('Usage: snapshot <theme> [1920x1080|1280x720|1024x768]');
+  if (!themes.some(t => t.slug === slug) || !/^(2560x1440|1920x1080|1366x768|1280x720|1024x768)$/.test(resolution)) throw Error('Usage: snapshot <theme> [2560x1440|1920x1080|1366x768|1280x720|1024x768]');
   const browser = await launch();
   try {
     const [width, height] = resolution.split('x').map(Number);

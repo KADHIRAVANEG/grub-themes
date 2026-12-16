@@ -90,6 +90,19 @@ function styledBoxHtml(theme, pattern, x, y, width, height) {
   }).join("")).join("");
 }
 
+function grubEntryIcon(entry) {
+  const value = String(entry).toLowerCase();
+  if (/windows|win\s?1[01]/.test(value)) return "windows";
+  if (/firmware|uefi|bios/.test(value)) return "firmware";
+  if (/advanced|recovery|rollback|snapshot/.test(value)) return "recovery";
+  if (/ubuntu/.test(value)) return "ubuntu";
+  if (/fedora/.test(value)) return "fedora";
+  if (/debian/.test(value)) return "debian";
+  if (/nixos|nix\s?os/.test(value)) return "nixos";
+  if (/arch|cachyos/.test(value)) return "arch";
+  return "gnu-linux";
+}
+
 function actualPreviewHtml(theme, lazy = false, overrideSelected = null, progressRatio = 0.62, scope = "grid") {
   const [canvasWidth, canvasHeight] = (scope === "sim" ? state.resolution : "1920x1080").split("x").map(Number);
   const selectedIndex = overrideSelected !== null ? overrideSelected : (theme.menu.selected || 0);
@@ -101,6 +114,11 @@ function actualPreviewHtml(theme, lazy = false, overrideSelected = null, progres
     const top = grubCoordinate(menu.top, canvasHeight);
     const width = grubCoordinate(menu.width, canvasWidth, canvasWidth / 2);
     const height = grubCoordinate(menu.height, canvasHeight, canvasHeight / 2);
+    const frameMetric = theme.boxMetrics?.[menu.menu_pixmap_style] || { left: 0, right: 0, top: 0, bottom: 0 };
+    const contentLeft = left + frameMetric.left;
+    const contentTop = top + frameMetric.top;
+    const contentWidth = Math.max(0, width - frameMetric.left - frameMetric.right);
+    const contentHeight = Math.max(0, height - frameMetric.top - frameMetric.bottom);
     const itemHeight = Number.parseFloat(menu.item_height) || 52;
     const spacing = Number.parseFloat(menu.item_spacing) || 0;
     const padding = Number.parseFloat(menu.item_padding) || 0;
@@ -108,24 +126,38 @@ function actualPreviewHtml(theme, lazy = false, overrideSelected = null, progres
     const fontSize = Number.parseFloat(configuredFont.match(/(\d+)(?!.*\d)/)?.[1]) || 16;
     const normalColor = menu.item_color || "#ffffff";
     const selectedColor = menu.selected_item_color === "inherit" ? normalColor : (menu.selected_item_color || normalColor);
-    const capacity = Math.max(1, Math.floor((height + spacing) / (itemHeight + spacing)));
+    const iconWidth = Number.parseFloat(menu.icon_width) || 0;
+    const iconHeight = Number.parseFloat(menu.icon_height) || iconWidth;
+    const iconSpace = Number.parseFloat(menu.item_icon_space) || 0;
+    const rowPatterns = [menu.item_pixmap_style, menu.selected_item_pixmap_style].filter(Boolean);
+    const rowEdgeHeight = rowPatterns.reduce((largest, pattern) => {
+      const metric = theme.boxMetrics?.[pattern];
+      return Math.max(largest, metric ? metric.top + metric.bottom : 16);
+    }, 0);
+    const rowHeight = itemHeight + rowEdgeHeight;
+    const capacity = Math.max(1, Math.floor((contentHeight + spacing) / (rowHeight + spacing)));
     const firstVisible = Math.max(0, selected - capacity + 1);
     const entriesToRender = theme.menu.entries.slice(firstVisible, firstVisible + capacity)
-      .map((entry, offset) => ({ entry, index: firstVisible + offset, y: top + offset * (itemHeight + spacing) }));
+      .map((entry, offset) => ({ entry, index: firstVisible + offset, y: contentTop + offset * (rowHeight + spacing) }));
 
     const rows = entriesToRender.map(({ entry, index, y }) => {
       const rowStyle = index === selected ? menu.selected_item_pixmap_style : menu.item_pixmap_style;
-      const rowBox = styledBoxHtml(theme, rowStyle, left, y, width, itemHeight);
+      const rowBox = styledBoxHtml(theme, rowStyle, contentLeft, y, contentWidth, rowHeight);
       const hitTarget = isInteractive
-        ? `<rect data-entry-index="${index}" x="${left}" y="${y}" width="${width}" height="${itemHeight}" fill="transparent" style="cursor:pointer"/>`
+        ? `<rect data-entry-index="${index}" x="${contentLeft}" y="${y}" width="${contentWidth}" height="${rowHeight}" fill="transparent" style="cursor:pointer"/>`
         : "";
       const rowFont = index === selected ? (menu.selected_item_font || configuredFont) : configuredFont;
       const rowFontSize = Number.parseFloat(rowFont.match(/(\d+)(?!.*\d)/)?.[1]) || fontSize;
       const rowFontFamily = rowFont.replace(/\s+(?:Regular|Bold|Italic)?\s*\d+$/i, "");
-      return `${rowBox}<text x="${left + padding}" y="${y + itemHeight * 0.67}" fill="${escapeHtml(index === selected ? selectedColor : normalColor)}" font-family="${escapeHtml(rowFontFamily)}, monospace" font-size="${rowFontSize}">${escapeHtml(entry)}</text>${hitTarget}`;
+      const iconName = grubEntryIcon(entry);
+      const icon = iconWidth > 0
+        ? `<image href="./${encodeURIComponent(theme.slug)}/icons/${iconName}.png" x="${contentLeft + padding}" y="${y + (rowHeight - iconHeight) / 2}" width="${iconWidth}" height="${iconHeight}" preserveAspectRatio="xMidYMid meet"/>`
+        : "";
+      const textX = contentLeft + padding + (iconWidth > 0 ? iconWidth + iconSpace : 0);
+      return `${rowBox}${icon}<text x="${textX}" y="${y + rowHeight / 2 + rowFontSize * 0.34}" fill="${escapeHtml(index === selected ? selectedColor : normalColor)}" font-family="${escapeHtml(rowFontFamily)}, monospace" font-size="${rowFontSize}">${escapeHtml(entry)}</text>${hitTarget}`;
     }).join("");
     const frame = styledBoxHtml(theme, menu.menu_pixmap_style, left, top, width, height);
-    return `${frame}<g clip-path="url(#${clipId}-${layerIndex})">${rows}</g><clipPath id="${clipId}-${layerIndex}"><rect x="${left}" y="${top}" width="${width}" height="${height}"/></clipPath>`;
+    return `${frame}<g clip-path="url(#${clipId}-${layerIndex})">${rows}</g><clipPath id="${clipId}-${layerIndex}"><rect x="${contentLeft}" y="${contentTop}" width="${contentWidth}" height="${contentHeight}"/></clipPath>`;
   });
   const imageLayers = (theme.images || []).map((component) => {
     if (!component.file) return "";

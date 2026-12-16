@@ -29,8 +29,10 @@ const { launch, repo } = require('../tools/browser.cjs');
   await page.locator('#btn-copy-cmd').focus();
   await page.keyboard.press('Enter');
   assert.equal(await page.evaluate(() => simulatorState.isBooted), false);
-  await page.getByLabel('GRUB preview resolution').selectOption('1024x768');
-  assert.equal(await page.locator('#sim-screen-container svg').getAttribute('viewBox'), '0 0 1024 768');
+  for (const resolution of ['1024x768', '1366x768', '1920x1080', '2560x1440']) {
+   await page.getByLabel('GRUB preview resolution').selectOption(resolution);
+   assert.equal(await page.locator('#sim-screen-container svg').getAttribute('viewBox'), `0 0 ${resolution.replace('x', ' ')}`);
+  }
   await page.getByRole('group',{name:'Preview boot entries'}).getByRole('button').nth(2).click();
   assert.equal(await page.getByRole('group',{name:'Preview boot entries'}).getByRole('button').nth(2).getAttribute('aria-pressed'), 'true');
   await page.getByRole('button',{name:'rEFInd Dock'}).click();
@@ -56,6 +58,19 @@ const { launch, repo } = require('../tools/browser.cjs');
       return html.indexOf('overlay.png') < html.indexOf('<text');
     }));
   assert.ok(overlaysBehindText, 'decorative overlays must not cover live text');
+  const iconsAndOverflow = await page.evaluate(() => {
+    const theme = structuredClone(state.themes.find(t => t.slug === 'miku'));
+    theme.menu.entries = ['FIRST-HIDDEN', ...Array.from({length:13}, (_, i) => `Linux entry ${i + 1}`), 'Recovery tools', 'Ubuntu', 'Windows Boot Manager', 'UEFI Firmware', 'Linux rescue', 'LAST-VISIBLE'];
+    const html = actualPreviewHtml(theme, false, theme.menu.entries.length - 1, 0.5, 'sim');
+    return {
+      hidesFirst: !html.includes('FIRST-HIDDEN'),
+      showsLast: html.includes('LAST-VISIBLE'),
+      linuxIcon: html.includes('/icons/gnu-linux.png'),
+      recoveryIcon: html.includes('/icons/recovery.png'),
+      firmwareIcon: html.includes('/icons/firmware.png')
+    };
+  });
+  assert.deepEqual(iconsAndOverflow, {hidesFirst:true, showsLast:true, linuxIcon:true, recoveryIcon:true, firmwareIcon:true});
   const rendering = await page.evaluate(() => {
     const theme = structuredClone(state.themes[0]);
     theme.themeText = 'desktop-image: "background.png"\n+ label {\n text = "Before menu"\n}\n+ boot_menu {\n width = 50%\n height = 50%\n item_font = "Mono Regular 16"\n selected_item_font = "Selected Regular 30"\n}\n+ label {\n text = "After menu"\n}';

@@ -13,6 +13,10 @@ desktop-color: "#0a3a55"
 }
 
 + boot_menu {
+    item_pixmap_style = "box/item_*.png"
+    icon_width = 18
+    icon_height = 18
+    item_icon_space = 8
     left                       = 6%
     top                        = 45%
     width                      = 36%

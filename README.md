@@ -302,7 +302,7 @@ sudo ./install.sh -h               # help
 
 ## Theme architecture and preview accuracy
 
-The browser does not use a separately designed mock-up. It parses the same `theme.txt` installed by GRUB and renders its desktop image, image layers, labels, boot-menu layers, styled boxes, item spacing, fonts, colors, and timeout bar. `catalog.generated.js` embeds those files so the gallery also works when `index.html` is opened directly with a `file://` URL.
+The browser does not use a separately designed mock-up. It parses the same `theme.txt` installed by GRUB and renders its desktop image, image layers, labels, boot-menu layers, styled boxes, item spacing, class icons, fonts, colors, and timeout bar. Menu-frame and row-slice dimensions are included in the browser geometry so the preview follows GRUB's real nine-slice layout. `catalog.generated.js` embeds those files so the gallery also works when `index.html` is opened directly with a `file://` URL.
 
 The new themes separate artwork into two layers:
 
@@ -310,6 +310,8 @@ The new themes separate artwork into two layers:
 - `overlay.png` is a transparent 1920×1080 interface layer referenced by a GRUB `image` component.
 
 GRUB presents entries as a vertical list (`↑` / `↓`). Dramatically different designs are created around that list with interface overlays, styled boxes, multiple menu layers, labels, images, frames, spacing, and selection assets. For native horizontal icon docks (`←` / `→`), use the companion rEFInd mode (`sudo ./install.sh -r <theme>`). Standard GRUB themes do not play GIF or video backgrounds.
+
+Every theme includes normal and selected row artwork plus 18×18 class icons for Linux distributions, Windows, firmware, and recovery entries. Geometry is checked at 1024×768, 1366×768, 1920×1080, and 2560×1440. The supplied background files remain unchanged; interface artwork stays in separate transparent overlays and styled-box assets.
 
 ---
 
@@ -364,6 +366,15 @@ After changing `themes.json` or any `theme.txt`, regenerate the offline catalog:
 
 ```bash
 node tools/generate-catalog.mjs
+```
+
+For a complete code-level check without installing anything:
+
+```bash
+npm test
+npm run test:browser
+npm run test:visual
+python3 tools/verify-qemu.py
 ```
 
 Alternatively, serve it over HTTP:

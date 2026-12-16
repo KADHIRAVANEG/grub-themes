@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Verify recorded framebuffers and retain a compact, reproducible evidence index."""
+import argparse
 import hashlib
 import json
 import subprocess
@@ -7,6 +8,9 @@ from pathlib import Path
 from PIL import Image, ImageChops
 
 root = Path(__file__).resolve().parents[1]
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--update', action='store_true', help='replace the reviewed hash baseline after visual review')
+args = parser.parse_args()
 themes = json.loads((root / 'themes.json').read_text())
 runs = []
 for theme in themes:
@@ -31,5 +35,18 @@ for theme in themes:
 report = {'meaning': 'Captured menus and changed selections; not OS-boot certification. Font-family license notices and owner-confirmed artwork credits are recorded in themes.json.',
           'environment': {'qemu': subprocess.check_output(['qemu-system-x86_64', '--version'], text=True).splitlines()[0], 'grub': subprocess.check_output(['grub-mkrescue', '--version'], text=True).strip(), 'refind': 'Local package provenance: docs/TESTING.md', 'acceleration': 'TCG', 'vga': 'std'},
           'themeCount': len(themes), 'captureCount': len(runs), 'runs': runs}
-(root / 'docs/qemu-results.json').write_text(json.dumps(report, indent=2) + '\n')
-print(f'VERDICT: PASS — {len(themes)} themes, {len(runs)} captures, exact resolutions and changed selections verified')
+baseline_path = root / 'docs/qemu-results.json'
+if args.update:
+    baseline_path.write_text(json.dumps(report, indent=2) + '\n')
+    action = 'updated after visual review'
+else:
+    baseline = json.loads(baseline_path.read_text())
+    expected = {(run['slug'], run['engine'], run['resolution']): (run['sha256'], run['selectedSha256'])
+                for run in baseline['runs']}
+    actual = {(run['slug'], run['engine'], run['resolution']): (run['sha256'], run['selectedSha256'])
+              for run in runs}
+    if actual != expected:
+        changed = sorted(set(actual) ^ set(expected) | {key for key in set(actual) & set(expected) if actual[key] != expected[key]})
+        raise SystemExit('QEMU screenshot regression; visually review and run verify-qemu.py --update: ' + ', '.join('/'.join(key) for key in changed))
+    action = 'matches reviewed hash baseline'
+print(f'VERDICT: PASS — {len(themes)} themes, {len(runs)} captures, exact resolutions, changed selections, {action}')

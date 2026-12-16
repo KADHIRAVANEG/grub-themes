@@ -4,6 +4,9 @@ desktop-image-scale-method: "stretch"
 desktop-color: "#008080"
 
 + boot_menu {
+    icon_width = 18
+    icon_height = 18
+    item_icon_space = 8
   left = 27%
   top = 27%
   width = 46%

@@ -26,7 +26,8 @@ npm run test:browser
 ```
 
 Snapshots capture the browser's complete theme preview including labels,
-selection, and menu frames. They are browser approximations, not GRUB output.
+selection, menu frames, normal rows, class icons, and GRUB frame insets. They
+are browser approximations, not GRUB output.
 The gallery and tests also work through `file://` using the generated catalog.
 Fonts are served from bundled TTF files rather than requesting Google Fonts.
 
@@ -41,7 +42,9 @@ Requirements: QEMU, grub-mkrescue and its BIOS/UEFI modules, xorriso, Pillow,
 `/usr/share/grub/unicode.pf2`, and OVMF for UEFI.
 
 ```bash
-python3 tools/qemu-test.py all --engines grub-bios grub-uefi --record --resume
+python3 tools/qemu-test.py all --engines grub-bios grub-uefi --resume
+python3 tools/contact-sheets.py
+python3 tools/verify-qemu.py
 node tools/generate-catalog.mjs
 ```
 
@@ -51,12 +54,29 @@ skips successful runs with the current harness version. Each VM uses TCG,
 no network, a temporary rescue ISO, and no host disks. Output is under
 `artifacts/qemu/`, including initial and changed-selection screenshots, logs,
 and a JSON report. Readiness requires the requested framebuffer size, visible
-pixels, and a changed framebuffer after the selection key.
+pixels, and a changed framebuffer after the selection key. Test entries carry
+realistic GRUB `--class` values, so the captures also exercise each theme's
+Linux, Windows, firmware, and recovery icons.
 
 Capture status is deliberately **captured**, not **reviewed**. A screenshot and
 responsive menu do not prove OS boot, firmware compatibility on physical
 hardware, correct colors on all monitors, or readability of every entry.
 Review actual screenshots at both resolutions before claiming those properties.
+
+`python3 tools/verify-qemu.py` verifies exact dimensions, changed selections,
+and the reviewed screenshot hashes stored in `docs/qemu-results.json`. After a
+new matrix has been visually inspected, intentionally replace that baseline
+with `python3 tools/verify-qemu.py --update`.
+
+To detect drift between the local website and the reviewed GRUB output, first
+generate browser snapshots for all themes and then run:
+
+```bash
+npm run test:visual
+```
+
+The normalized image comparison is a regression guard, not a claim that a web
+browser and GRUB rasterize fonts identically.
 
 `./tools/test-env.sh qemu <slug>` remains available for interactive testing.
 
@@ -94,11 +114,12 @@ It was extracted under ignored test artifacts, not installed on the host.
 
 ## Compact menu checks and credits
 
-`bash tools/test-env.sh check` also checks actual PF2 glyph advances for the
-six compact themes. This covers standard manifest entries and fixed labels
-at both 1024px and 1920px; it does not promise unlimited custom entry length.
-The changed themes disable empty icon space, tighten padding, and bundle
-compact PF2 fonts. Generation parameters: `tools/compact-fonts.json`.
+`bash tools/test-env.sh check` also checks actual PF2 glyph advances and canvas
+geometry for every theme at 1024×768, 1366×768, 1920×1080, and 2560×1440.
+It covers standard manifest entries, fixed labels, menu frames, row frames,
+padding, and icon space; it does not promise unlimited custom entry length.
+Compact themes bundle narrower PF2 fonts where required. Generation parameters:
+`tools/compact-fonts.json`.
 
 Font-family notices travel with every installed theme. See
 [Asset credits](ASSET-CREDITS.md) for upstream sources, embedded TTF metadata,
